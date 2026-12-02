@@ -1,0 +1,1499 @@
+{
+  "schema_version": 1,
+  "record_type": "experiment-run",
+  "run_id": "checkpoint-publication-20261202",
+  "experiment_id": "gf16-multiplicative-complexity",
+  "experiment_revision": 1,
+  "status": "pass",
+  "measurement_status": "mixed",
+  "agent": {
+    "model": {
+      "provider": "OpenAI",
+      "display_name": "Codex",
+      "canonical_id": null,
+      "identity_status": "alias-only"
+    },
+    "harness": {
+      "name": "Codex desktop",
+      "version": null
+    },
+    "reasoning": {
+      "effort": null,
+      "mode": null
+    },
+    "goal_sha256": "cc2e3189619fa89e5eb8786471e0d49e347279a7021ecc51540b3aa6592fa0c1",
+    "instruction_hashes": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "c4b62df7ec10112228a0891adc6d6f8167c8601f772ba262a9ea962bd7281478"
+      },
+      {
+        "path": "experiments/registry.json",
+        "sha256": "989fb1d589d766f37b91860464d01eec30ef24d52c8473be66feb2801261de14"
+      },
+      {
+        "path": "experiments/gf16-multiplicative-complexity/PLAN.md",
+        "sha256": "c0f2f5189c8ecf2dbc3bac14dec4689d44bfb037cd25daf7d0d4989a7bdfbe8d"
+      }
+    ],
+    "subagents": [
+      {
+        "name": "/root/checkpoint_inventory",
+        "parent": "/root",
+        "model": {
+          "provider": "OpenAI",
+          "display_name": "Codex",
+          "canonical_id": null,
+          "identity_status": "alias-only"
+        },
+        "usage": null,
+        "cost": null
+      }
+    ],
+    "notes": "No per-attempt canonical model/harness/reasoning/usage/cost telemetry exposed. Same-team independent algorithms, not external review."
+  },
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "source": "unavailable"
+  },
+  "time": {
+    "agent_wall_seconds": null,
+    "human_seconds": null,
+    "build_seconds": null,
+    "simulation_seconds": null,
+    "hardware_seconds": null,
+    "software_audit_seconds": 17.910935207968578,
+    "source": "mixed",
+    "notes": "Actual command wall times retained; other telemetry unavailable."
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "rate_date": null,
+    "source": "unavailable"
+  },
+  "execution": {
+    "candidate_commit": "1dbf14b1c1d88d70da97f17a882d811a50168c1b",
+    "base_commit": "eb731aa53fecadd3c3d0e5d6fb499bf07bd56771",
+    "source_note": "Checkpoint code and context committed at 1dbf14b and pushed; tag points at that exact commit. A later bookkeeping commit records publication and cleanup only.",
+    "python_version": "Python 3.14.7",
+    "actual_stage_receipts": {
+      "scalar-producer": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 0.32700375001877546,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:45.027498+00:00",
+        "sha256": {
+          "census.json": "274391dc35c6b4ec3e66e3db8c2c139c366c96923183dc030cf528f29ad199bb",
+          "frontier.json": "72ee4ef97f697a43668bb4fdb66f4c5885c6719f5ff4934672efc100e8d53288",
+          "frontier.tsv": "9094d31d02716f51f5b52276a1e681a14c55e587eaea05c2ac36984b1bb3d4fa",
+          "stdout.log": "915a5f53b2122ae4909daa4a3fac3faec4f01569e294a28ba44443fc0c815b30",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "964da5e340ba81135c4b7d475a6e27af5559b37500df5525b1e81c96c063a9ec"
+        }
+      },
+      "scalar-independent": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 1.4863191251643002,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:46.518134+00:00",
+        "sha256": {
+          "census.json": "18c57ce801eb69303d7860c0d13448dff03e2dba1d56fbf12d8ba88da6dd3365",
+          "frontier.json": "cb0713804c12c7978f99ba7c5d12d3b21f7a39bee08d3a608353988e03f86372",
+          "frontier.tsv": "59e316a2bffa79efb50483f98b82a3b23b1f9c89fc7b670cec450be4a7a0d695",
+          "stdout.log": "37aa74175382542d99e64031e874eb6ce544c10e0695e2551374c555bad3657d",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "5a7007e092a83ebe586c79a7e145d70e0f2e609f2ace9a5442b0d48eadcfd662"
+        }
+      },
+      "pair-producer": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 1.5524330828338861,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:48.074897+00:00",
+        "sha256": {
+          "pairs.jsonl": "6bd3487362aa25666f50f3670b0e4becb07e350605c5778bbd37db8dee587e9f",
+          "pairs.jsonl.summary.json": "9bef19f51625e13a9983bc3a27a1e009ce1f6ce3cd018d925426241aa4995266",
+          "stdout.log": "dc4dd49ba1b589909cb22b932530294cd1abb6d40f3f32d1aa925848b4e0a9b5",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "9115030e7aa658d5f39ee0e400139f4b854cd39dc9f23f8309b7717336bd6e2d"
+        }
+      },
+      "pair-independent": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 2.4112028339877725,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:50.489797+00:00",
+        "sha256": {
+          "pairs.jsonl": "48d0010ffd2d54914382687cb6224990a106c1785d7d9b85707ef79df01e3ce3",
+          "stdout.log": "d3011c3228c4d2d886d1d5412ac86cfb5d8366ca561d4225a93fc2797a5c5525",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "1add83894e8fe7fdbc621ccd14637001246a5ba4e89d67709fcd4cf27ef4985e"
+        }
+      },
+      "every-case-audit": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 0.17017987510189414,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:50.663554+00:00",
+        "sha256": {
+          "comparison.json": "d4de529d285caa7b8384cbcde12ea7dddf3364081b0df53801f9a0f2d0ab1a72",
+          "stdout.log": "be9332a6f96dc1ef224d71a4e487d60cf59be8afd78be36ebde10e8e62b8c89f",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "64787857fb298ef99f7db9df73b532dd276d7f8a3c6fcbfe49e94f18739b63c9"
+        }
+      }
+    },
+    "additional_commands": {
+      "producer-census": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/enumerate_rank4_three_gate_prefixes.py",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/producer-census.json",
+          "--frontier-out",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.30398645903915167
+      },
+      "archive-create": {
+        "argv": [
+          "python3",
+          "tools/artifact_bundle.py",
+          "create",
+          "--root",
+          ".",
+          "--manifest",
+          "runs/gf16-rank4-prefix-20261025/bundle-source.json",
+          "--out",
+          ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.13315687514841557
+      },
+      "schema": {
+        "argv": [
+          "./tools/experiment",
+          "validate-run",
+          "experiments/gf16-multiplicative-complexity/records/rank4-prefix-completed-20261025.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.08979724999517202
+      },
+      "analytic-peel-controls": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/verify_rank3_two_gate_peel.py",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/analytic-peel-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.4724272908642888
+      },
+      "pair-regressions": {
+        "argv": [
+          "python3",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_frontier_pair_comparison.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.28338395804166794
+      },
+      "pair-producer": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.tsv",
+          "runs/gf16-rank4-prefix-20261025/pair-producer.jsonl"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.491153874900192
+      },
+      "controls-producer": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+          "--self-test",
+          "runs/gf16-rank4-prefix-20261025/producer-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.03223320795223117
+      },
+      "unit-regressions": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 3.801018209196627
+      },
+      "archive-verify": {
+        "argv": [
+          "python3",
+          "tools/artifact_bundle.py",
+          "verify",
+          ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.0793715831823647
+      },
+      "pair-independent": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.tsv",
+          "runs/gf16-rank4-prefix-20261025/pair-independent.jsonl"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 2.334761541802436
+      },
+      "independent-analytic-controls": {
+        "argv": [
+          "python3",
+          "-B",
+          "runs/gf16-rank4-review-controls-20261025/check_reduction_controls.py",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/independent-analytic-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.08540274994447827
+      },
+      "controls-independent": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+          "--controls",
+          "runs/gf16-rank4-prefix-20261025/independent-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.02439941605553031
+      },
+      "protected-lab": {
+        "argv": [
+          "./lab/status"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.412429417017847
+      },
+      "complete-campaign": {
+        "argv": [
+          "python3",
+          "tools/campaign.py",
+          "run",
+          "--recipe",
+          "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          "runs/gf16-rank4-prefix-campaign-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.254031749907881
+      },
+      "pair-comparison": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/compare_norm_frontier_pair_scans.py",
+          "--input",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.json",
+          "--producer",
+          "runs/gf16-rank4-prefix-20261025/pair-producer.jsonl",
+          "--independent",
+          "runs/gf16-rank4-prefix-20261025/pair-independent.jsonl",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/pair-comparison.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.10120166605338454
+      },
+      "linked-state": {
+        "argv": [
+          "python3",
+          "tools/campaign.py",
+          "status",
+          "--recipe",
+          "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          "runs/gf16-rank4-prefix-campaign-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.08768758364021778
+      },
+      "archive-replayed-state": {
+        "argv": [
+          "python3",
+          ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+          "status",
+          "--root",
+          ".aisl/restores/gf16-rank4-prefix-20261025",
+          "--recipe",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.09617729065939784
+      },
+      "archive-replay-resume": {
+        "argv": [
+          "python3",
+          ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+          "run",
+          "--root",
+          ".aisl/restores/gf16-rank4-prefix-20261025",
+          "--recipe",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 5.769732707645744
+      },
+      "archive-restore": {
+        "argv": [
+          "python3",
+          "tools/artifact_bundle.py",
+          "restore",
+          ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz",
+          "--dest",
+          ".aisl/restores/gf16-rank4-prefix-20261025"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.0872953343205154
+      },
+      "archive-replay": {
+        "argv": [
+          "python3",
+          ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+          "run",
+          "--root",
+          ".aisl/restores/gf16-rank4-prefix-20261025",
+          "--recipe",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 1,
+        "wall_seconds": 1.9732061671093106
+      }
+    },
+    "commands": {
+      "schema": {
+        "argv": [
+          "./tools/experiment",
+          "check"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.19595583295449615,
+        "stdout_sha256": "b910f9af288643a6f0f579293a1d951c2f6e20938be309db186be7959f5ebfb7",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peel-controls": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/verify_rank3_two_gate_peel.py",
+          "--out",
+          "runs/checkpoint-20261202/peel-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.25233545794617385,
+        "stdout_sha256": "5baf15bfd2e678c8dc01161abceb191de1c399c4156da7f2c8512e1e5934a3d1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "rank4-census": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/verify_rank4_three_gate_prefixes.py",
+          "--producer-inventory",
+          "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/census.json",
+          "--producer-frontier",
+          "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/frontier.json",
+          "--out",
+          "runs/checkpoint-20261202/rank4-census.json",
+          "--frontier-out",
+          "runs/checkpoint-20261202/rank4-frontier.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.7381885839859024,
+        "stdout_sha256": "84eeb083ecd6d9bb4865869ac99b18b2b3f1d3ca4f956e0cdeb5a246c9c9bcf1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "archive-tests-fixed": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_artifact_bundle.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.06325300002936274,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "8a58f9a8f6a9f03c49e8434527eba55c9d4ec4073a0fbe0c71942a10afe6a9c4"
+      },
+      "full-audit": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/finalize_frontier_campaign.py",
+          "--campaign",
+          "experiments/gf16-multiplicative-complexity/campaigns/frontier-pairs.json",
+          "--out",
+          "runs/checkpoint-20261202/full-comparison.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 17.910935207968578,
+        "stdout_sha256": "f13ac4a39edd8c136c9608af082cc97cfaec18acde7df4ecbb7bde2c1c6fcba2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.9300462499959394,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "6bf025d9a81fb0ecb838e6c7a13b99db885f0500f8780148099c1092283a9e4f"
+      },
+      "two-and-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_two_and*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.7573083749739453,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "0fb1eb6b1b920a7463d7293656c354cd100fe97efed3a637247db9ed965d2513"
+      },
+      "restore-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_restore_checkpoint.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.18720858404412866,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "88f70a02566e257c3003ef3686819afac09f0b8477805f037c3fd48b5a0fcde6"
+      },
+      "protected-lab": {
+        "argv": [
+          "./lab/status"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.398184207966551,
+        "stdout_sha256": "0f63bded82e1fde28a2ef01ae6a2089623284cbb4b987fd68dec0059211391c1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "pair-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_frontier_pair_comparison.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.12557583395391703,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "a45849a51c9f2b45b577c56ca3baf3449fc7a3a4292036f921ac474f955eaf29"
+      },
+      "stage-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_sbox_stage_splice.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.7432104999898002,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "f27c06e1d3a594382c78d7f74a4dcde732d13b4a4741505df4e88ae617ee0801"
+      },
+      "finalizer-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_frontier_finalization.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.2846433749655262,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "3f8ed35a13bf7c3e9cc4ecd588f85381d712baa825fab7ab56f81db27a836208"
+      }
+    },
+    "publication_commands": {
+      "schema": {
+        "argv": [
+          "./tools/experiment",
+          "check"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.19595583295449615,
+        "stdout_sha256": "b910f9af288643a6f0f579293a1d951c2f6e20938be309db186be7959f5ebfb7",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peel-controls": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/verify_rank3_two_gate_peel.py",
+          "--out",
+          "runs/checkpoint-20261202/peel-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.25233545794617385,
+        "stdout_sha256": "5baf15bfd2e678c8dc01161abceb191de1c399c4156da7f2c8512e1e5934a3d1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-19": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/aes-build-04.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 4.094033916015178,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-18": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/aes-build-03.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 11.334220166900195,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "rank4-census": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/verify_rank4_three_gate_prefixes.py",
+          "--producer-inventory",
+          "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/census.json",
+          "--producer-frontier",
+          "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/frontier.json",
+          "--out",
+          "runs/checkpoint-20261202/rank4-census.json",
+          "--frontier-out",
+          "runs/checkpoint-20261202/rank4-frontier.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.7381885839859024,
+        "stdout_sha256": "84eeb083ecd6d9bb4865869ac99b18b2b3f1d3ca4f956e0cdeb5a246c9c9bcf1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-07": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-07.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 27.557798916008323,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "commit-schema": {
+        "argv": [
+          "./tools/experiment",
+          "validate-run",
+          "experiments/gf16-multiplicative-complexity/records/checkpoint-validation-20261202.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.04819879191927612,
+        "stdout_sha256": "b910f9af288643a6f0f579293a1d951c2f6e20938be309db186be7959f5ebfb7",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-00": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-00.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 4.0248643750092015,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "archive-tests-fixed": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_artifact_bundle.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.06325300002936274,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "8a58f9a8f6a9f03c49e8434527eba55c9d4ec4073a0fbe0c71942a10afe6a9c4"
+      },
+      "full-audit": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/finalize_frontier_campaign.py",
+          "--campaign",
+          "experiments/gf16-multiplicative-complexity/campaigns/frontier-pairs.json",
+          "--out",
+          "runs/checkpoint-20261202/full-comparison.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 17.910935207968578,
+        "stdout_sha256": "f13ac4a39edd8c136c9608af082cc97cfaec18acde7df4ecbb7bde2c1c6fcba2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-15": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/aes-build-00.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 12.548285332974046,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-12": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-12.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 10.716396957985125,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-24": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/checkpoint-session.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.8219900000840425,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-23": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/archives/gf16-rank4-prefix-20261025.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.7873164170887321,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "tests-final": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 2.2227490830700845,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "9c56c3a5512845df08a96aca409dfdf4b11e63044ae85065efada4f1d88635d9"
+      },
+      "tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.9300462499959394,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "6bf025d9a81fb0ecb838e6c7a13b99db885f0500f8780148099c1092283a9e4f"
+      },
+      "post-cleanup-registry": {
+        "argv": [
+          "./tools/experiment",
+          "check"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.046423958032391965,
+        "stdout_sha256": "b910f9af288643a6f0f579293a1d951c2f6e20938be309db186be7959f5ebfb7",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "two-and-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_two_and*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.7573083749739453,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "0fb1eb6b1b920a7463d7293656c354cd100fe97efed3a637247db9ed965d2513"
+      },
+      "upload-13": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-13.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 9.56070758390706,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-14": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/restores-00.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 9.831958540948108,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-01": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-01.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 2.209272207925096,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-06": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-06.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 11.815418542013504,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-22": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/archives/gf16-frontier-finalization-20261023.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 10.58728124992922,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "release-create": {
+        "argv": [
+          "gh",
+          "release",
+          "create",
+          "checkpoint-2026-12-02",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab",
+          "--target",
+          "1dbf14b1c1d88d70da97f17a882d811a50168c1b",
+          "--prerelease",
+          "--latest=false",
+          "--title",
+          "Research checkpoint \u2014 2026-12-02",
+          "--notes-file",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/runs/checkpoint-20261202/release-notes.md"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.4784459579968825,
+        "stdout_sha256": "72e9b77a26941b9d9e7221047a347019125f9008af713eaaba394ce8e6284ab7",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-16": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/aes-build-01.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 13.433667166973464,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-11": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-11.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 3.4819553749402985,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-index": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/checkpoint-assets-20261202.json",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 2.2256102500250563,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-04": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-04.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 25.766627999953926,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-03": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-03.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.13838337501511,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "restore-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_restore_checkpoint.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.18720858404412866,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "88f70a02566e257c3003ef3686819afac09f0b8477805f037c3fd48b5a0fcde6"
+      },
+      "upload-20": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/aes-build-05.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 2.2447214169660583,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-02": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-02.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 8.950914665940218,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-05": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-05.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 7.323834625072777,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "restore-integration": {
+        "argv": [
+          "python3",
+          "tools/restore_checkpoint.py",
+          "--index",
+          "experiments/gf16-multiplicative-complexity/records/checkpoint-assets-20261202.json",
+          "--assets-dir",
+          ".aisl/checkpoint-20261202",
+          "--repo",
+          "."
+        ],
+        "exit_code": 0,
+        "wall_seconds": 24.933715250110254,
+        "stdout_sha256": "0dad8d89cb34f14d49ab1fa5e157a07c3fb6bb3d52b9a37b3eadf7198c34c60b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-10": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-10.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 3.0655307919951156,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "protected-lab": {
+        "argv": [
+          "./lab/status"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.398184207966551,
+        "stdout_sha256": "0f63bded82e1fde28a2ef01ae6a2089623284cbb4b987fd68dec0059211391c1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-17": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/aes-build-02.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 15.097326457966119,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-21": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/external-context-00.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 2.4199902079999447,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "pair-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_frontier_pair_comparison.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.12557583395391703,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "a45849a51c9f2b45b577c56ca3baf3449fc7a3a4292036f921ac474f955eaf29"
+      },
+      "stage-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_sbox_stage_splice.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.7432104999898002,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "f27c06e1d3a594382c78d7f74a4dcde732d13b4a4741505df4e88ae617ee0801"
+      },
+      "finalizer-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_frontier_finalization.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.2846433749655262,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "3f8ed35a13bf7c3e9cc4ecd588f85381d712baa825fab7ab56f81db27a836208"
+      },
+      "upload-08": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-08.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 11.350870624999516,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "final-diff-check": {
+        "argv": [
+          "git",
+          "diff",
+          "--check"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.06846808304544538,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "checkpoint-record-schema": {
+        "argv": [
+          "./tools/experiment",
+          "validate-run",
+          "experiments/gf16-multiplicative-complexity/records/checkpoint-validation-20261202.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.0534380420576781,
+        "stdout_sha256": "b910f9af288643a6f0f579293a1d951c2f6e20938be309db186be7959f5ebfb7",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "upload-09": {
+        "argv": [
+          "gh",
+          "release",
+          "upload",
+          "checkpoint-2026-12-02",
+          "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/.aisl/checkpoint-20261202/runs-09.tar.gz",
+          "--repo",
+          "spandan-kumar/ai-silicon-lab"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 3.243351332959719,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "result": {
+    "status": "checkpoint-published-and-scoped-cleanup-complete",
+    "scientific_pins_rehashed": 73,
+    "historical_seals_rechecked": 2,
+    "fresh_full_audit_counts_agree": true,
+    "fresh_scalar_census_and_algebra_controls_pass": true,
+    "prior_art_freshness": "October ledgers remain historical; not considered fresh December campaign gates.",
+    "global_solution": false,
+    "novelty": "unverified",
+    "physical_metrics": null,
+    "release_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/tag/checkpoint-2026-12-02",
+    "recovery_archives_verified_remotely": 25,
+    "remote_asset_checks": [
+      {
+        "name": "aes-build-00.tar.gz",
+        "size": 34443031,
+        "digest": "sha256:c8092a727dbc189d83ae06744128fc017632b0136a8eb7e6d69e25ab9579fd2f",
+        "id": 820225477
+      },
+      {
+        "name": "aes-build-01.tar.gz",
+        "size": 36632459,
+        "digest": "sha256:32a4ec5a51fadc46cdd6d3b5baa22d303aa2ae619ee2fd47de9ce791653a3fc2",
+        "id": 820226059
+      },
+      {
+        "name": "aes-build-02.tar.gz",
+        "size": 42366550,
+        "digest": "sha256:4cce7b22659b00c94fa45396b18b79064a7a956dfdda0f781f13c21fdd26ff8b",
+        "id": 820226695
+      },
+      {
+        "name": "aes-build-03.tar.gz",
+        "size": 28654798,
+        "digest": "sha256:ee3ddaffa93bae5c2b26edfc97f1805e1ccfdf7dedec67afeb2b1fe1c7f90274",
+        "id": 820227504
+      },
+      {
+        "name": "aes-build-04.tar.gz",
+        "size": 6305570,
+        "digest": "sha256:2ff3ad176249ec3f457bfc06fe9e3dd60663b5be096faf19791a56afdfcb1545",
+        "id": 820228010
+      },
+      {
+        "name": "aes-build-05.tar.gz",
+        "size": 8695,
+        "digest": "sha256:261b8ff811f13d64b26761a37885c39674af43834dc254153c26dd5c5687b198",
+        "id": 820228237
+      },
+      {
+        "name": "checkpoint-assets-20261202.json",
+        "size": 26229,
+        "digest": "sha256:a31007a5e03266af8b0f6481ea5d410d193134bb7a540f44d10410dccbdc7a2b",
+        "id": 820229328
+      },
+      {
+        "name": "checkpoint-session.tar.gz",
+        "size": 30524,
+        "digest": "sha256:49931bbfc7817cbca8da305b14495109adffe6d3a5c6c3d4ca6b4c006fa4ad98",
+        "id": 820229187
+      },
+      {
+        "name": "external-context-00.tar.gz",
+        "size": 68663,
+        "digest": "sha256:9c07cd78386edb23976889da121205d3be4e539f659180ea8b14db98161d6dc1",
+        "id": 820228345
+      },
+      {
+        "name": "gf16-frontier-finalization-20261023.tar.gz",
+        "size": 23554773,
+        "digest": "sha256:a4afb61a92314758d045851629bc9295b7fd221b53245b803b990beec2466086",
+        "id": 820228463
+      },
+      {
+        "name": "gf16-rank4-prefix-20261025.tar.gz",
+        "size": 143162,
+        "digest": "sha256:3da28abbaaacc472f341ea3573e4eb1f9f65ae39befe2097476e825ece89225c",
+        "id": 820229118
+      },
+      {
+        "name": "restores-00.tar.gz",
+        "size": 23738063,
+        "digest": "sha256:8724fb816f0c3a3da50ffc4a899317db6b81beaab862e154cae10503eafae334",
+        "id": 820224861
+      },
+      {
+        "name": "runs-00.tar.gz",
+        "size": 5789950,
+        "digest": "sha256:f34924329ccd8cc47957d9b50c9a97f6e23033fb8a40924176a1a5ca5879012e",
+        "id": 820217397
+      },
+      {
+        "name": "runs-01.tar.gz",
+        "size": 629907,
+        "digest": "sha256:8a935a2b6695875e0ec0da088948682fab68c4d11d1834aa4ad69832871d0a28",
+        "id": 820217592
+      },
+      {
+        "name": "runs-02.tar.gz",
+        "size": 22431002,
+        "digest": "sha256:02930686beabe4a230be0f3f77d1f011b7e72676087d803d8ce8da8e60e43dbe",
+        "id": 820217736
+      },
+      {
+        "name": "runs-03.tar.gz",
+        "size": 10868205,
+        "digest": "sha256:bd3103ce55ad17efabad65597219331131add8057a4da00b89ce0d2a34433881",
+        "id": 820218183
+      },
+      {
+        "name": "runs-04.tar.gz",
+        "size": 75263790,
+        "digest": "sha256:5e8a43fc8b24634174f4e10d388c542d0ad8cd0e4619ede81acf7fa6ba244d46",
+        "id": 820218388
+      },
+      {
+        "name": "runs-05.tar.gz",
+        "size": 16833813,
+        "digest": "sha256:68d8842f79af078586733b47cd7ae64fc2b82c00e09cb7dd250966c7bcf8dd29",
+        "id": 820219815
+      },
+      {
+        "name": "runs-06.tar.gz",
+        "size": 28242618,
+        "digest": "sha256:1a4c4e3bf16e6af57f6aaf34202c87593efd54e86443ed20e7850bd53d70c111",
+        "id": 820220286
+      },
+      {
+        "name": "runs-07.tar.gz",
+        "size": 81919234,
+        "digest": "sha256:ed6323d865a0922bc884f8235ecaa01a3d43df8e047bcbaf377a3fe04f9d425b",
+        "id": 820220891
+      },
+      {
+        "name": "runs-08.tar.gz",
+        "size": 29173760,
+        "digest": "sha256:6eeaf6a165e68fc25283a2523fd6c76d01ee473c34d045f3c8f54c98d61f25f6",
+        "id": 820222550
+      },
+      {
+        "name": "runs-09.tar.gz",
+        "size": 1242550,
+        "digest": "sha256:128c256736269f05d1eaed4913467e3d41171b7e587491e97771f7f7a81c067d",
+        "id": 820223326
+      },
+      {
+        "name": "runs-10.tar.gz",
+        "size": 3326116,
+        "digest": "sha256:390c96cc1531c29c39180a37f94571d994ddff426ad9d4e062a6ec0d2d4e0909",
+        "id": 820223462
+      },
+      {
+        "name": "runs-11.tar.gz",
+        "size": 1649355,
+        "digest": "sha256:9ca43485c81e4232812ecdf6539240d0f70baf9ab72bb07832a0955a04373fc7",
+        "id": 820223640
+      },
+      {
+        "name": "runs-12.tar.gz",
+        "size": 28157151,
+        "digest": "sha256:af99d4846e72d756d9a8273c48c92512d5e7dd449ba839fb8eba7dff9008c576",
+        "id": 820223800
+      },
+      {
+        "name": "runs-13.tar.gz",
+        "size": 24437659,
+        "digest": "sha256:eaf0e0a45ff283049ceb3ff1350defdaa2ffd8cd1c7a65267f9e42f3a952399e",
+        "id": 820224371
+      }
+    ],
+    "archive_index_sha256": "a31007a5e03266af8b0f6481ea5d410d193134bb7a540f44d10410dccbdc7a2b",
+    "removed_cache_file_bytes": 3546621395,
+    "removed_targets": 112,
+    "scientific_runs_deleted": false,
+    "protected_roots_modified": false,
+    "archive_writer_regression": "Long names initially generated rejected PAX entries; failed archive retained, writer changed to GNU long-name records and new roundtrip test passes.",
+    "tests": {
+      "shared_tools": 27,
+      "finalizer": 6,
+      "pair_comparator": 2,
+      "two_and": 8,
+      "stage": 5,
+      "note": "48 unittest cases plus actual numerical, algebra, archive and restore integration checks. No full Doom or AES RTL benchmark rerun is claimed."
+    },
+    "restore_integration": "24,084 existing files exactly matched; zero overwritten/new files; no downloaded code executed.",
+    "credential_pattern_scan": {
+      "status": "pass",
+      "files": 27048,
+      "flagged_paths": [],
+      "scope": "Conservative recognizable credential patterns only, not an exhaustive secret scanner."
+    }
+  },
+  "evidence": [
+    {
+      "kind": "recovery",
+      "path": "RESUME.md",
+      "description": "Current research question, actual remainder and recovery entry point."
+    },
+    {
+      "kind": "assets",
+      "path": "experiments/gf16-multiplicative-complexity/records/checkpoint-assets-20261202.json",
+      "description": "Hash-pinned release assets; publication state verified separately."
+    },
+    {
+      "kind": "cleanup",
+      "path": "experiments/gf16-multiplicative-complexity/records/cleanup-20261202.json",
+      "description": "Exact removed paths and measured file byte counts; all recoverable from verified GitHub archives."
+    }
+  ]
+}

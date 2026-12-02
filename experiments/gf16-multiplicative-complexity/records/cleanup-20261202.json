@@ -1,0 +1,575 @@
+{
+  "status": "pass",
+  "removed": [
+    {
+      "path": ".aisl/restores/gf16-frontier-finalization-20261023",
+      "bytes": 334731006,
+      "files": 81
+    },
+    {
+      "path": ".aisl/restores/gf16-rank4-prefix-20261025",
+      "bytes": 895860,
+      "files": 88
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/KAT_AES.zip",
+      "bytes": 726299,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes256_iterative_sim",
+      "bytes": 532320,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes256_key_schedule_sim",
+      "bytes": 351768,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes256_parallel_sim",
+      "bytes": 714064,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes_gcm_balanced_sim",
+      "bytes": 749248,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes_gcm_balanced_ultrawide_sim",
+      "bytes": 749248,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes_gcm_balanced_wide_sim",
+      "bytes": 749216,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes_gcm_balanced_xwide_sim",
+      "bytes": 749456,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes_gcm_iterative_sim",
+      "bytes": 748992,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes_gcm_parallel_sim",
+      "bytes": 848400,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes_gcm_ultrawide_sim",
+      "bytes": 848400,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes_gcm_wide_sim",
+      "bytes": 848448,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/aes_sbox_sim",
+      "bytes": 331488,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-balanced-wider",
+      "bytes": 13894205,
+      "files": 7
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-balanced-xwide",
+      "bytes": 8325999,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-smoke",
+      "bytes": 12472157,
+      "files": 7
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-sweep",
+      "bytes": 39146311,
+      "files": 16
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth",
+      "bytes": 361714221,
+      "files": 34
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth-decrypt-overlap",
+      "bytes": 10794334,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth-decrypt-overlap-karatsuba",
+      "bytes": 280233081,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth-dual-baseline",
+      "bytes": 10407559,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth-karatsuba",
+      "bytes": 137905122,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth-karatsuba-correct",
+      "bytes": 135883977,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth-overlap",
+      "bytes": 10167804,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth-overlap-both",
+      "bytes": 10762786,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth-overlap-both-karatsuba",
+      "bytes": 280274557,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/asic-synth-overlap-karatsuba",
+      "bytes": 137663654,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/cocoalma-a29-failed",
+      "bytes": 1933121,
+      "files": 6
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/dual-hardened-repeat13",
+      "bytes": 10785094,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/dual-hardened-repeat13.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/dual-hardened-repeat13.stdout.log",
+      "bytes": 116,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/exploration",
+      "bytes": 761463916,
+      "files": 60
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/gate-balanced-wide-exploratory.txt",
+      "bytes": 23249,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/gate-verify",
+      "bytes": 60350,
+      "files": 3
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/gate-verify-decrypt-overlap",
+      "bytes": 60045,
+      "files": 3
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/gate-verify-decrypt-overlap-karatsuba",
+      "bytes": 60925,
+      "files": 3
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/gate-verify-overlap-both",
+      "bytes": 59751,
+      "files": 3
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/gate-verify-overlap-both-karatsuba",
+      "bytes": 60631,
+      "files": 3
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/gcmtestvectors.zip",
+      "bytes": 9154174,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/generated",
+      "bytes": 393406,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/logs",
+      "bytes": 184141,
+      "files": 12
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-formal-smoke",
+      "bytes": 577892,
+      "files": 11
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-formal-smoke-a29",
+      "bytes": 510869,
+      "files": 9
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-fullverif",
+      "bytes": 868911,
+      "files": 6
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-fullverif-classic",
+      "bytes": 747640,
+      "files": 5
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-gate-smoke",
+      "bytes": 547764,
+      "files": 11
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-schedule-candidate",
+      "bytes": 58706,
+      "files": 2
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-schedule-classic",
+      "bytes": 47566,
+      "files": 2
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-schedule-exact-candidate",
+      "bytes": 1552163,
+      "files": 34
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-schedule-exact-classic",
+      "bytes": 1375662,
+      "files": 33
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-schedule-sweep",
+      "bytes": 11076513,
+      "files": 281
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-security",
+      "bytes": 37674,
+      "files": 2
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-smoke",
+      "bytes": 765184,
+      "files": 19
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-smoke-a29",
+      "bytes": 492670,
+      "files": 7
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-study",
+      "bytes": 4600484,
+      "files": 82
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-tool-mapping-20260920",
+      "bytes": 559016,
+      "files": 26
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-tool-mapping-20260920.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-tool-mapping-20260920.stdout.log",
+      "bytes": 1214,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-tool-proof-20260920.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-tool-proof-20260920.stdout.log",
+      "bytes": 226,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-tool-replay-20260920",
+      "bytes": 1043255,
+      "files": 10
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-tool-replay-20260920.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/masked-sbox-tool-replay-20260920.stdout.log",
+      "bytes": 16471,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/measure-schedule-candidate.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/measure-schedule-candidate.stdout.log",
+      "bytes": 1037,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/measure-schedule-classic.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/measure-schedule-classic.stdout.log",
+      "bytes": 1035,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/measure_schedule.py",
+      "bytes": 2253,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/nist_subset.json",
+      "bytes": 56462,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/obj_iterative",
+      "bytes": 674583,
+      "files": 15
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/openssl_baseline",
+      "bytes": 35024,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/port-hardening-check.stderr.log",
+      "bytes": 16236,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/port-hardening-check.stdout.log",
+      "bytes": 289127,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/repeatability",
+      "bytes": 367560,
+      "files": 16
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/results-preview.json",
+      "bytes": 93601,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/sbox-circuit-smoke",
+      "bytes": 104868,
+      "files": 10
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/sbox-circuit-study",
+      "bytes": 514648,
+      "files": 45
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-exact-candidate.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-exact-candidate.stdout.log",
+      "bytes": 16309,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-exact-classic.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-exact-classic.stdout.log",
+      "bytes": 15172,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-fullverif-candidate.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-fullverif-candidate.stdout.log",
+      "bytes": 230,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-fullverif-classic.stderr.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-fullverif-classic.stdout.log",
+      "bytes": 228,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-tools-measure-help.log",
+      "bytes": 557,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-tools-optimize-help.log",
+      "bytes": 510,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule-tools-verify-help.log",
+      "bytes": 1181,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule_exact.py",
+      "bytes": 3873,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule_probe.py",
+      "bytes": 5416,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/schedule_sweep.py",
+      "bytes": 2017,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/self-equivalence-smoke-20260920",
+      "bytes": 11479,
+      "files": 2
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth",
+      "bytes": 320703140,
+      "files": 34
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-balanced-wider",
+      "bytes": 40890841,
+      "files": 7
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-balanced-xwide",
+      "bytes": 26560820,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-canright",
+      "bytes": 54102408,
+      "files": 7
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-decrypt-overlap",
+      "bytes": 30606035,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-decrypt-overlap-karatsuba",
+      "bytes": 36545486,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-ghash-sweep",
+      "bytes": 125111967,
+      "files": 16
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-karatsuba",
+      "bytes": 2465,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-karatsuba-correct",
+      "bytes": 32541401,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-karatsuba-v2",
+      "bytes": 42968009,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-nist-slp",
+      "bytes": 45379403,
+      "files": 7
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-overlap",
+      "bytes": 29965881,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-overlap-both",
+      "bytes": 30656556,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-overlap-both-karatsuba",
+      "bytes": 36690315,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/synth-overlap-karatsuba",
+      "bytes": 35915163,
+      "files": 4
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/technology",
+      "bytes": 6692032,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/verify_schedule.py",
+      "bytes": 3140,
+      "files": 1
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/xag-opt",
+      "bytes": 45734148,
+      "files": 1852
+    }
+  ],
+  "file_bytes_removed": 3546621395,
+  "recoverable_from": "https://github.com/spandan-kumar/ai-silicon-lab/releases/tag/checkpoint-2026-12-02",
+  "preserved": [
+    "runs/",
+    ".aisl/toolchains/",
+    ".aisl/reproduce/",
+    ".aisl/verification/",
+    "workspace/aes-256-gcm/build/research-tools/",
+    "workspace/aes-256-gcm/build/schedule-venv/"
+  ]
+}

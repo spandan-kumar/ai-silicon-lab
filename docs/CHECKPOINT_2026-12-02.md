@@ -84,13 +84,26 @@ native scans as new December scans.
   applying its patch and restoring untracked inputs. Generated dependency
   installs are reconstructible; no hidden credentials are included.
 
+If the default evidence restore has already populated an external-tool folder
+with untracked inputs, do not clone over it. Clone the pinned upstream into a
+separate fresh directory, apply its reviewed patch there, then copy only the
+archived untracked inputs needed for that tool. Preserve the original inputs
+and avoid overwriting different files. The canonical upstream URLs are labeled
+as inventory-reported; the recorded local commit IDs are directly measured.
+
 ## Cleanup boundary
 
 Only explicit, untracked AES build outputs (excluding `research-tools` and
-`schedule-venv`) and two duplicate restored trees are scheduled for removal.
+`schedule-venv`) and two duplicate restored trees were removed: 112 exact
+targets, totaling 3,546,621,395 regular-file bytes (about 3.5 GB).
 Every removed regular file must match a locally verified archive and an
 uploaded GitHub asset digest first. The actual removal log is
 `experiments/gf16-multiplicative-complexity/records/cleanup-20261202.json`.
+The [publication attestation](../experiments/gf16-multiplicative-complexity/records/checkpoint-publication-20261202.json)
+records GitHub asset digests and validation outcomes. All 25 recovery archives
+and the index are uploaded and verified; the source checkpoint tag points at
+`1dbf14b1c1d88d70da97f17a882d811a50168c1b`. A subsequent branch commit records
+cleanup/publication bookkeeping without changing scientific sources.
 No broad `git clean`, reset, home-directory cleanup, evaluator modification,
 or removal of scientific `runs/`, toolchains or registered worktrees is used.
 Local external-tool edits and the restored permission-error/retry evidence
