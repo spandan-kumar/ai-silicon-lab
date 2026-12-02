@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "campaign_id": "gf16-rank4-prefix-campaign-20261025",
+  "experiment_id": "gf16-multiplicative-complexity",
+  "experiment_revision": 1,
+  "claim": "Classify the r2=4,r3=4 three-AND/four-input scalar prefixes while preserving their full wire spaces and every rank-four quadratic mark.",
+  "prior_art": "experiments/gf16-multiplicative-complexity/research/rank4-prefix-20261025.json",
+  "prior_art_max_age_days": 14,
+  "inputs": [
+    {
+      "path": "workspace/aes-256-gcm/tools/enumerate_rank4_three_gate_prefixes.py",
+      "sha256": "934f68d9ead8efc0254bf0242feddff8bb3daf11253837ae218827f06f8d4d24"
+    },
+    {
+      "path": "workspace/aes-256-gcm/tools/verify_rank4_three_gate_prefixes.py",
+      "sha256": "9fe9d3d5b262d42a7d3bb69b26367fa74a9a478e4cf4829d8532cce5503f1bb8"
+    },
+    {
+      "path": "workspace/aes-256-gcm/tools/run_rank4_frontier_stage.py",
+      "sha256": "a2ff02bf125580e25dfb01ecd8ef2bcfe12217c4bc0a98da2994845566bd726e"
+    },
+    {
+      "path": "workspace/aes-256-gcm/tools/compare_norm_frontier_pair_scans.py",
+      "sha256": "284b809cdb94971b59884afd159b077e487dc1d9ff08e17807079019c7cc8526"
+    },
+    {
+      "path": "workspace/aes-256-gcm/tools/verify_norm_frontier_pairs.py",
+      "sha256": "3f9b39121cc80b86b86310251da6c2bfc6a9630d73e6b6981ee70503c3dd3b91"
+    },
+    {
+      "path": "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+      "sha256": "b63fb5c08281e5ab21a3d4c8a47e8eaefba7094279e8161f5b273875ecf0ae11"
+    },
+    {
+      "path": "runs/aes-norm-frontier-pairs-20261022/scan_norm_frontier_pairs-pilot.cpp",
+      "sha256": "de641059e25ce48b35f4638ed8237ab8276fb489fe0b61f72d896a663ab7a3d0"
+    },
+    {
+      "path": "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+      "sha256": "ec2c69010f44d67856c004b1c1623964d4401511c2e19b01e8cb112b823e6b34"
+    },
+    {
+      "path": "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_norm_frontier_pairs.cpp",
+      "sha256": "a39d67af3cb0bb7edd1ec8bb93af53ab163fbc2e09fdad7e8a3e5ec4cb6851ad"
+    },
+    {
+      "path": "experiments/gf16-multiplicative-complexity/experiment.json",
+      "sha256": "b9af2420ffd761aedf368c74dde4e25ee22f1fbe4324ac02cd0c558caaed4607"
+    },
+    {
+      "path": "experiments/gf16-multiplicative-complexity/PLAN.md",
+      "sha256": "c0f2f5189c8ecf2dbc3bac14dec4689d44bfb037cd25daf7d0d4989a7bdfbe8d"
+    }
+  ],
+  "stages": [
+    {
+      "id": "scalar-producer",
+      "role": "scan",
+      "time_kind": "software",
+      "argv": [
+        "python3",
+        "-B",
+        "{root}/workspace/aes-256-gcm/tools/enumerate_rank4_three_gate_prefixes.py",
+        "--out",
+        "{stage}/census.json",
+        "--frontier-out",
+        "{stage}/frontier.json"
+      ],
+      "outputs": [
+        {
+          "path": "census.json",
+          "equals": {
+            "status": "pass",
+            "counts.operand_pairs": 8064
+          }
+        },
+        {
+          "path": "frontier.json",
+          "equals": {
+            "summary.distinct_fixed_coordinate_W5_spaces": 66,
+            "summary.union_marked_scalar_choices": 84
+          }
+        },
+        {
+          "path": "frontier.tsv"
+        }
+      ]
+    },
+    {
+      "id": "scalar-independent",
+      "role": "replay",
+      "time_kind": "software",
+      "argv": [
+        "python3",
+        "-B",
+        "{root}/workspace/aes-256-gcm/tools/run_rank4_frontier_stage.py",
+        "independent-census",
+        "--run",
+        "{run}",
+        "--out-dir",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "census.json",
+          "equals": {
+            "status": "pass",
+            "producer_comparison.status": "pass"
+          }
+        },
+        {
+          "path": "frontier.json"
+        },
+        {
+          "path": "frontier.tsv"
+        }
+      ]
+    },
+    {
+      "id": "pair-producer",
+      "role": "scan",
+      "time_kind": "software",
+      "argv": [
+        "python3",
+        "-B",
+        "{root}/workspace/aes-256-gcm/tools/run_rank4_frontier_stage.py",
+        "pair-producer",
+        "--run",
+        "{run}",
+        "--out-dir",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "pairs.jsonl"
+        },
+        {
+          "path": "pairs.jsonl.summary.json"
+        }
+      ]
+    },
+    {
+      "id": "pair-independent",
+      "role": "replay",
+      "time_kind": "software",
+      "argv": [
+        "python3",
+        "-B",
+        "{root}/workspace/aes-256-gcm/tools/run_rank4_frontier_stage.py",
+        "pair-independent",
+        "--run",
+        "{run}",
+        "--out-dir",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "pairs.jsonl"
+        }
+      ]
+    },
+    {
+      "id": "every-case-audit",
+      "role": "audit",
+      "time_kind": "software",
+      "argv": [
+        "python3",
+        "-B",
+        "{root}/workspace/aes-256-gcm/tools/run_rank4_frontier_stage.py",
+        "audit",
+        "--run",
+        "{run}",
+        "--out-dir",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "comparison.json",
+          "equals": {
+            "status": "pass",
+            "totals.states": 66,
+            "totals.Q_marks": 84,
+            "Q_statuses.negative": 84
+          }
+        }
+      ]
+    }
+  ]
+}

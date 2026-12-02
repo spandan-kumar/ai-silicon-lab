@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "record_type": "experiment-run",
+  "run_id": "gf16-r4-6-r3-4-closure-20261025",
+  "experiment_id": "gf16-multiplicative-complexity",
+  "experiment_revision": 1,
+  "status": "pass",
+  "measurement_status": "mixed",
+  "agent": {
+    "model": {
+      "provider": "OpenAI",
+      "display_name": "Codex",
+      "canonical_id": null,
+      "identity_status": "alias-only"
+    },
+    "harness": {
+      "name": "Codex desktop",
+      "version": null
+    },
+    "reasoning": {
+      "effort": null,
+      "mode": null
+    },
+    "goal_sha256": "64d12ae540ee7a0f4242e40be2a2927b9c607e0c1b680d0045ff8c238a454b8d",
+    "instruction_hashes": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "c4b62df7ec10112228a0891adc6d6f8167c8601f772ba262a9ea962bd7281478"
+      },
+      {
+        "path": "experiments/registry.json",
+        "sha256": "989fb1d589d766f37b91860464d01eec30ef24d52c8473be66feb2801261de14"
+      },
+      {
+        "path": "experiments/gf16-multiplicative-complexity/PLAN.md",
+        "sha256": "c0f2f5189c8ecf2dbc3bac14dec4689d44bfb037cd25daf7d0d4989a7bdfbe8d"
+      }
+    ],
+    "subagents": [
+      {
+        "name": "/root/rank4_independent_census",
+        "parent": "/root",
+        "model": {
+          "provider": "OpenAI",
+          "display_name": "Codex",
+          "canonical_id": null,
+          "identity_status": "alias-only"
+        },
+        "usage": null,
+        "cost": null
+      },
+      {
+        "name": "/root/rank4_prefix_reduction",
+        "parent": "/root",
+        "model": {
+          "provider": "OpenAI",
+          "display_name": "Codex",
+          "canonical_id": null,
+          "identity_status": "alias-only"
+        },
+        "usage": null,
+        "cost": null
+      },
+      {
+        "name": "/root/rank4_prior_art",
+        "parent": "/root",
+        "model": {
+          "provider": "OpenAI",
+          "display_name": "Codex",
+          "canonical_id": null,
+          "identity_status": "alias-only"
+        },
+        "usage": null,
+        "cost": null
+      }
+    ],
+    "notes": "No per-attempt canonical model/harness/reasoning/usage/cost telemetry exposed. Same-team independent algorithms, not external review."
+  },
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "source": "unavailable"
+  },
+  "time": {
+    "agent_wall_seconds": null,
+    "human_seconds": null,
+    "build_seconds": null,
+    "simulation_seconds": null,
+    "hardware_seconds": null,
+    "source": "mixed",
+    "software_seconds": 5.947138667106628,
+    "notes": "Actual stage wall times measured separately; software enumeration, not RTL or physical time. Agent/token/cost telemetry unavailable."
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "rate_date": null,
+    "source": "unavailable"
+  },
+  "execution": {
+    "candidate_commit": null,
+    "base_commit": "eb731aa53fecadd3c3d0e5d6fb499bf07bd56771",
+    "source_note": "Precommit new sources; exact identities frozen in recipe. Native pair executables reuse prior frozen executed sources and are both pinned, not rebuilt.",
+    "python_version": "Python 3.14.7",
+    "actual_stage_receipts": {
+      "scalar-producer": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 0.32700375001877546,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:45.027498+00:00",
+        "sha256": {
+          "census.json": "274391dc35c6b4ec3e66e3db8c2c139c366c96923183dc030cf528f29ad199bb",
+          "frontier.json": "72ee4ef97f697a43668bb4fdb66f4c5885c6719f5ff4934672efc100e8d53288",
+          "frontier.tsv": "9094d31d02716f51f5b52276a1e681a14c55e587eaea05c2ac36984b1bb3d4fa",
+          "stdout.log": "915a5f53b2122ae4909daa4a3fac3faec4f01569e294a28ba44443fc0c815b30",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "964da5e340ba81135c4b7d475a6e27af5559b37500df5525b1e81c96c063a9ec"
+        }
+      },
+      "scalar-independent": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 1.4863191251643002,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:46.518134+00:00",
+        "sha256": {
+          "census.json": "18c57ce801eb69303d7860c0d13448dff03e2dba1d56fbf12d8ba88da6dd3365",
+          "frontier.json": "cb0713804c12c7978f99ba7c5d12d3b21f7a39bee08d3a608353988e03f86372",
+          "frontier.tsv": "59e316a2bffa79efb50483f98b82a3b23b1f9c89fc7b670cec450be4a7a0d695",
+          "stdout.log": "37aa74175382542d99e64031e874eb6ce544c10e0695e2551374c555bad3657d",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "5a7007e092a83ebe586c79a7e145d70e0f2e609f2ace9a5442b0d48eadcfd662"
+        }
+      },
+      "pair-producer": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 1.5524330828338861,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:48.074897+00:00",
+        "sha256": {
+          "pairs.jsonl": "6bd3487362aa25666f50f3670b0e4becb07e350605c5778bbd37db8dee587e9f",
+          "pairs.jsonl.summary.json": "9bef19f51625e13a9983bc3a27a1e009ce1f6ce3cd018d925426241aa4995266",
+          "stdout.log": "dc4dd49ba1b589909cb22b932530294cd1abb6d40f3f32d1aa925848b4e0a9b5",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "9115030e7aa658d5f39ee0e400139f4b854cd39dc9f23f8309b7717336bd6e2d"
+        }
+      },
+      "pair-independent": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 2.4112028339877725,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:50.489797+00:00",
+        "sha256": {
+          "pairs.jsonl": "48d0010ffd2d54914382687cb6224990a106c1785d7d9b85707ef79df01e3ce3",
+          "stdout.log": "d3011c3228c4d2d886d1d5412ac86cfb5d8366ca561d4225a93fc2797a5c5525",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "1add83894e8fe7fdbc621ccd14637001246a5ba4e89d67709fcd4cf27ef4985e"
+        }
+      },
+      "every-case-audit": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 0.17017987510189414,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:50.663554+00:00",
+        "sha256": {
+          "comparison.json": "d4de529d285caa7b8384cbcde12ea7dddf3364081b0df53801f9a0f2d0ab1a72",
+          "stdout.log": "be9332a6f96dc1ef224d71a4e487d60cf59be8afd78be36ebde10e8e62b8c89f",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "64787857fb298ef99f7db9df73b532dd276d7f8a3c6fcbfe49e94f18739b63c9"
+        }
+      }
+    },
+    "additional_commands": {
+      "producer-census": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/enumerate_rank4_three_gate_prefixes.py",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/producer-census.json",
+          "--frontier-out",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.30398645903915167
+      },
+      "archive-create": {
+        "argv": [
+          "python3",
+          "tools/artifact_bundle.py",
+          "create",
+          "--root",
+          ".",
+          "--manifest",
+          "runs/gf16-rank4-prefix-20261025/bundle-source.json",
+          "--out",
+          ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.13315687514841557
+      },
+      "schema": {
+        "argv": [
+          "./tools/experiment",
+          "validate-run",
+          "experiments/gf16-multiplicative-complexity/records/rank4-prefix-completed-20261025.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.08979724999517202
+      },
+      "analytic-peel-controls": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/verify_rank3_two_gate_peel.py",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/analytic-peel-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.4724272908642888
+      },
+      "pair-regressions": {
+        "argv": [
+          "python3",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_frontier_pair_comparison.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.28338395804166794
+      },
+      "pair-producer": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.tsv",
+          "runs/gf16-rank4-prefix-20261025/pair-producer.jsonl"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.491153874900192
+      },
+      "controls-producer": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+          "--self-test",
+          "runs/gf16-rank4-prefix-20261025/producer-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.03223320795223117
+      },
+      "unit-regressions": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 3.801018209196627
+      },
+      "archive-verify": {
+        "argv": [
+          "python3",
+          "tools/artifact_bundle.py",
+          "verify",
+          ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.0793715831823647
+      },
+      "pair-independent": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.tsv",
+          "runs/gf16-rank4-prefix-20261025/pair-independent.jsonl"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 2.334761541802436
+      },
+      "independent-analytic-controls": {
+        "argv": [
+          "python3",
+          "-B",
+          "runs/gf16-rank4-review-controls-20261025/check_reduction_controls.py",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/independent-analytic-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.08540274994447827
+      },
+      "controls-independent": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+          "--controls",
+          "runs/gf16-rank4-prefix-20261025/independent-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.02439941605553031
+      },
+      "protected-lab": {
+        "argv": [
+          "./lab/status"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.412429417017847
+      },
+      "complete-campaign": {
+        "argv": [
+          "python3",
+          "tools/campaign.py",
+          "run",
+          "--recipe",
+          "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          "runs/gf16-rank4-prefix-campaign-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.254031749907881
+      },
+      "pair-comparison": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/compare_norm_frontier_pair_scans.py",
+          "--input",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.json",
+          "--producer",
+          "runs/gf16-rank4-prefix-20261025/pair-producer.jsonl",
+          "--independent",
+          "runs/gf16-rank4-prefix-20261025/pair-independent.jsonl",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/pair-comparison.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.10120166605338454
+      },
+      "linked-state": {
+        "argv": [
+          "python3",
+          "tools/campaign.py",
+          "status",
+          "--recipe",
+          "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          "runs/gf16-rank4-prefix-campaign-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.08768758364021778
+      },
+      "archive-replayed-state": {
+        "argv": [
+          "python3",
+          ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+          "status",
+          "--root",
+          ".aisl/restores/gf16-rank4-prefix-20261025",
+          "--recipe",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.09617729065939784
+      },
+      "archive-replay-resume": {
+        "argv": [
+          "python3",
+          ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+          "run",
+          "--root",
+          ".aisl/restores/gf16-rank4-prefix-20261025",
+          "--recipe",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 5.769732707645744
+      },
+      "archive-restore": {
+        "argv": [
+          "python3",
+          "tools/artifact_bundle.py",
+          "restore",
+          ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz",
+          "--dest",
+          ".aisl/restores/gf16-rank4-prefix-20261025"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.0872953343205154
+      },
+      "archive-replay": {
+        "argv": [
+          "python3",
+          ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+          "run",
+          "--root",
+          ".aisl/restores/gf16-rank4-prefix-20261025",
+          "--recipe",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 1,
+        "wall_seconds": 1.9732061671093106
+      }
+    }
+  },
+  "result": {
+    "status": "same-team-reviewed-conditional-branch-exclusion",
+    "branch": {
+      "r4": 6,
+      "r3": 4
+    },
+    "covered_r2": [
+      2,
+      3,
+      4
+    ],
+    "global_eight_AND_exclusion": false,
+    "world_first_established": false,
+    "physical_metrics": null,
+    "external_peer_review": false,
+    "proof_assistant_verified": false,
+    "remaining": [
+      "r4=6,r3=5",
+      "r4=7",
+      "Full dependency-tree reconciliation",
+      "Global unrestricted field solution and novelty review",
+      "Actual hardware consequence if mathematical result warrants one"
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "recipe",
+      "path": "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+      "description": "Complete small r2=r3=4 census and necessary continuation audit, not all remaining branches."
+    },
+    {
+      "kind": "result",
+      "path": "experiments/gf16-multiplicative-complexity/records/rank4-prefix-result-20261025.json",
+      "description": "Both complete scalar methods and full per-case necessary-pair audit agree, all66states84marksnegative."
+    },
+    {
+      "kind": "reviewed-proof",
+      "path": "experiments/gf16-multiplicative-complexity/R4_6_R3_4_REDUCTION_REVIEW.md",
+      "description": "Wire-preserving r2=2/3 algebra, exact r2=4 coverage, inherited dependencies, and scoped conditional closure."
+    }
+  ]
+}

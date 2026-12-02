@@ -1,5 +1,18 @@
 # GF(16) research and prior-art ledger
 
+## 2026-12-02 — checkpoint publication refresh
+
+Searched `"GF(16)" "unrestricted" "multiplicative complexity"` and reopened
+the primary [MF-167 author entry](https://slopdealer.com/research/papers/mf-167/)
+and [Morse v1](https://arxiv.org/html/2608.30238v1). The former still reports
+unrestricted reduced-field complexity in `[8,9]`; the latter states a result
+for seven-output unreduced polynomial multiplication. Author evidence packs
+and the Lean development were not executed in this refresh. Search absence
+does not establish novelty, and neither result automatically settles our map.
+Decision: publish a reproducible checkpoint of existing conditional results,
+not a new/global theorem. The old research ledger bytes remain frozen inputs;
+new campaigns require a new dated review and run identity.
+
 ## 2026-10-25 — pre-publication refresh
 
 Before pushing the existing checkpoint, searched `"GF(16)" "unrestricted"

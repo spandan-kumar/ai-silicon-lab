@@ -153,7 +153,10 @@ def create(root: Path, manifest_path: Path, output: Path, *, max_files: int = DE
         total += sizes[path]
         require(total <= max_bytes, "payload size exceeds allowed limit")
     records = []
-    with output.open("xb") as stream, tarfile.open(fileobj=stream, mode="w:gz") as archive:
+    # GNU long-name records preserve canonical paths without PAX extensions,
+    # which the strict reader deliberately rejects. Python's default PAX
+    # writer otherwise creates archives our own verifier cannot read.
+    with output.open("xb") as stream, tarfile.open(fileobj=stream, mode="w:gz", format=tarfile.GNU_FORMAT) as archive:
         for path in manifest["files"]:
             with open_source(root, path) as source:
                 before = os.fstat(source.fileno())

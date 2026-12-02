@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "experiment_id": "gf16-multiplicative-complexity",
+  "experiment_revision": 1,
+  "status": "pass",
+  "scope": "Complete r2=r3=4 scalar census and necessary pair audit only. Other cases require separate mathematical reductions.",
+  "producer_counts": {
+    "operand_pairs": 8064,
+    "product_cosets": 1376,
+    "redundant_product_cosets": 4,
+    "admitted_product_cosets": 81,
+    "rank4_marks": 111,
+    "all_quadratic_cosets": 15,
+    "nonquadratic_cosets": 66
+  },
+  "independent_counts": {
+    "all_unordered_pairs": 8064,
+    "does_not_add_nonlinear_wire": 420,
+    "duplicate_full_W3": 6272,
+    "distinct_W3": 1372,
+    "rank4_marked_W3": 81,
+    "rank4_scalar_marks": 111,
+    "all_quadratic_marked_W3": 15
+  },
+  "producer_comparison": {
+    "status": "pass",
+    "all_per_code_cosets_and_every_scalar_mark_agree": true,
+    "all_lifted_full_wire_spaces_and_Q_mark_sets_agree": true,
+    "all_producer_actual_products_and_decoders_replayed": true,
+    "producer_scalar_witness_truth_rows": 1776,
+    "compared_producer_counts": {
+      "operand_pairs": 8064,
+      "product_cosets": 1376,
+      "redundant_product_cosets": 4,
+      "admitted_product_cosets": 81,
+      "rank4_marks": 111,
+      "all_quadratic_cosets": 15,
+      "nonquadratic_cosets": 66
+    },
+    "states": 66,
+    "Q_marks": 84
+  },
+  "controls": {
+    "status": "pass",
+    "Mobius_direct_truth_controls": 128,
+    "constant_operand_shifts_preserve_full_W3": 24192,
+    "nonlinear_actual_product_control": {
+      "code": 0,
+      "left": 33,
+      "right": 34,
+      "product_anf_hex": "0x7008",
+      "degree": 3
+    },
+    "new_rank4_scalar_in_actual_cubic_prefix": {
+      "code": 1,
+      "left": 8,
+      "right": 16,
+      "old_decoder": 3,
+      "third_gate_anf_hex": "0x800",
+      "scalar_anf_hex": "0x1008",
+      "scalar_polar_rank": 4,
+      "truth_rows": 16
+    }
+  },
+  "mutation_controls": {
+    "status": "pass",
+    "rejected_mutations": {
+      "drop_scalar_case": "rejected-as-required",
+      "drop_admitted_coset": "rejected-as-required",
+      "duplicate_admitted_coset": "rejected-as-required",
+      "drop_scalar_mark": "rejected-as-required",
+      "alter_decoder": "rejected-as-required",
+      "alter_actual_product": "rejected-as-required",
+      "alter_product_multiplicity": "rejected-as-required",
+      "false_all_quadratic_flag": "rejected-as-required",
+      "drop_lifted_state": "rejected-as-required",
+      "duplicate_lifted_state": "rejected-as-required",
+      "drop_Q_mark": "rejected-as-required",
+      "alter_first_source": "rejected-as-required"
+    },
+    "scope": "Deliberate corrupted in-memory fixtures, not research results."
+  },
+  "lift_replay": {
+    "all_quadratic_distinct_W3_skipped": 15,
+    "all_quadratic_marks_skipped": 27,
+    "lifted_scalar_mark_witnesses_replayed": 84,
+    "lifted_witness_truth_rows": 21504
+  },
+  "per_code": [
+    {
+      "code": 0,
+      "all_unordered_pairs": 2016,
+      "does_not_add_nonlinear_wire": 105,
+      "duplicate_full_W3": 1568,
+      "distinct_W3": 343,
+      "rank4_marked_W3": 15,
+      "rank4_scalar_marks": 27,
+      "all_quadratic_marked_W3": 15
+    },
+    {
+      "code": 1,
+      "all_unordered_pairs": 2016,
+      "does_not_add_nonlinear_wire": 105,
+      "duplicate_full_W3": 1568,
+      "distinct_W3": 343,
+      "rank4_marked_W3": 22,
+      "rank4_scalar_marks": 28,
+      "all_quadratic_marked_W3": 0
+    },
+    {
+      "code": 2,
+      "all_unordered_pairs": 2016,
+      "does_not_add_nonlinear_wire": 105,
+      "duplicate_full_W3": 1568,
+      "distinct_W3": 343,
+      "rank4_marked_W3": 22,
+      "rank4_scalar_marks": 28,
+      "all_quadratic_marked_W3": 0
+    },
+    {
+      "code": 3,
+      "all_unordered_pairs": 2016,
+      "does_not_add_nonlinear_wire": 105,
+      "duplicate_full_W3": 1568,
+      "distinct_W3": 343,
+      "rank4_marked_W3": 22,
+      "rank4_scalar_marks": 28,
+      "all_quadratic_marked_W3": 0
+    }
+  ],
+  "pair_comparison": {
+    "status": "pass",
+    "scope": "Exact coverage and every-case comparison of supplied marked frontier only; no other branches or novelty claim.",
+    "totals": {
+      "states": 66,
+      "Q_marks": 84,
+      "left_forms": 540606,
+      "eligible_pairs": 3277056,
+      "nonzero_cosets": 681750,
+      "positive_witness_replays": 0
+    },
+    "Q_statuses": {
+      "negative": 84
+    },
+    "fully_negative_counter_comparisons": 66,
+    "all_input_states_and_marks_checked": true,
+    "input_sha256": "72ee4ef97f697a43668bb4fdb66f4c5885c6719f5ff4934672efc100e8d53288",
+    "source_sha256": "284b809cdb94971b59884afd159b077e487dc1d9ff08e17807079019c7cc8526",
+    "symbolic_helper_sha256": "3f9b39121cc80b86b86310251da6c2bfc6a9630d73e6b6981ee70503c3dd3b91",
+    "producer_sources": [
+      {
+        "path": "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/pairs.jsonl",
+        "sha256": "6bd3487362aa25666f50f3670b0e4becb07e350605c5778bbd37db8dee587e9f",
+        "JSONL_records": 66
+      }
+    ],
+    "independent_sources": [
+      {
+        "path": "/Users/Spandan/Documents/ChatGPT/AI Silicon Lab/runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/pairs.jsonl",
+        "sha256": "48d0010ffd2d54914382687cb6224990a106c1785d7d9b85707ef79df01e3ce3",
+        "JSONL_records": 66
+      }
+    ],
+    "external_peer_review": false,
+    "algorithm_seconds": 0.017778499983251095
+  },
+  "actual_stage_receipts": {
+    "scalar-producer": {
+      "status": "pass",
+      "exit_code": 0,
+      "wall_seconds": 0.32700375001877546,
+      "time_kind": "software",
+      "signals": [],
+      "finished": "2026-10-25T06:57:45.027498+00:00",
+      "sha256": {
+        "census.json": "274391dc35c6b4ec3e66e3db8c2c139c366c96923183dc030cf528f29ad199bb",
+        "frontier.json": "72ee4ef97f697a43668bb4fdb66f4c5885c6719f5ff4934672efc100e8d53288",
+        "frontier.tsv": "9094d31d02716f51f5b52276a1e681a14c55e587eaea05c2ac36984b1bb3d4fa",
+        "stdout.log": "915a5f53b2122ae4909daa4a3fac3faec4f01569e294a28ba44443fc0c815b30",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "launch.json": "964da5e340ba81135c4b7d475a6e27af5559b37500df5525b1e81c96c063a9ec"
+      }
+    },
+    "scalar-independent": {
+      "status": "pass",
+      "exit_code": 0,
+      "wall_seconds": 1.4863191251643002,
+      "time_kind": "software",
+      "signals": [],
+      "finished": "2026-10-25T06:57:46.518134+00:00",
+      "sha256": {
+        "census.json": "18c57ce801eb69303d7860c0d13448dff03e2dba1d56fbf12d8ba88da6dd3365",
+        "frontier.json": "cb0713804c12c7978f99ba7c5d12d3b21f7a39bee08d3a608353988e03f86372",
+        "frontier.tsv": "59e316a2bffa79efb50483f98b82a3b23b1f9c89fc7b670cec450be4a7a0d695",
+        "stdout.log": "37aa74175382542d99e64031e874eb6ce544c10e0695e2551374c555bad3657d",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "launch.json": "5a7007e092a83ebe586c79a7e145d70e0f2e609f2ace9a5442b0d48eadcfd662"
+      }
+    },
+    "pair-producer": {
+      "status": "pass",
+      "exit_code": 0,
+      "wall_seconds": 1.5524330828338861,
+      "time_kind": "software",
+      "signals": [],
+      "finished": "2026-10-25T06:57:48.074897+00:00",
+      "sha256": {
+        "pairs.jsonl": "6bd3487362aa25666f50f3670b0e4becb07e350605c5778bbd37db8dee587e9f",
+        "pairs.jsonl.summary.json": "9bef19f51625e13a9983bc3a27a1e009ce1f6ce3cd018d925426241aa4995266",
+        "stdout.log": "dc4dd49ba1b589909cb22b932530294cd1abb6d40f3f32d1aa925848b4e0a9b5",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "launch.json": "9115030e7aa658d5f39ee0e400139f4b854cd39dc9f23f8309b7717336bd6e2d"
+      }
+    },
+    "pair-independent": {
+      "status": "pass",
+      "exit_code": 0,
+      "wall_seconds": 2.4112028339877725,
+      "time_kind": "software",
+      "signals": [],
+      "finished": "2026-10-25T06:57:50.489797+00:00",
+      "sha256": {
+        "pairs.jsonl": "48d0010ffd2d54914382687cb6224990a106c1785d7d9b85707ef79df01e3ce3",
+        "stdout.log": "d3011c3228c4d2d886d1d5412ac86cfb5d8366ca561d4225a93fc2797a5c5525",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "launch.json": "1add83894e8fe7fdbc621ccd14637001246a5ba4e89d67709fcd4cf27ef4985e"
+      }
+    },
+    "every-case-audit": {
+      "status": "pass",
+      "exit_code": 0,
+      "wall_seconds": 0.17017987510189414,
+      "time_kind": "software",
+      "signals": [],
+      "finished": "2026-10-25T06:57:50.663554+00:00",
+      "sha256": {
+        "comparison.json": "d4de529d285caa7b8384cbcde12ea7dddf3364081b0df53801f9a0f2d0ab1a72",
+        "stdout.log": "be9332a6f96dc1ef224d71a4e487d60cf59be8afd78be36ebde10e8e62b8c89f",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "launch.json": "64787857fb298ef99f7db9df73b532dd276d7f8a3c6fcbfe49e94f18739b63c9"
+      }
+    }
+  },
+  "campaign_state_sha256": "bb201392856d5333c00c8d45098dd9d07663fe016f61f595b8e4d01e4a7ae313",
+  "campaign_seal_sha256": "dec73fa4cc7036cfd636e3ee1438817b87da5371d5b233a0ddb731b7bf7ec10e",
+  "artifacts": [
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/frontier.json",
+      "bytes": 23668,
+      "sha256": "72ee4ef97f697a43668bb4fdb66f4c5885c6719f5ff4934672efc100e8d53288"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/frontier.tsv",
+      "bytes": 7214,
+      "sha256": "9094d31d02716f51f5b52276a1e681a14c55e587eaea05c2ac36984b1bb3d4fa"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/stdout.log",
+      "bytes": 621,
+      "sha256": "915a5f53b2122ae4909daa4a3fac3faec4f01569e294a28ba44443fc0c815b30"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/census.json",
+      "bytes": 34094,
+      "sha256": "274391dc35c6b4ec3e66e3db8c2c139c366c96923183dc030cf528f29ad199bb"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/launch.json",
+      "bytes": 571,
+      "sha256": "964da5e340ba81135c4b7d475a6e27af5559b37500df5525b1e81c96c063a9ec"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/receipt.json",
+      "bytes": 715,
+      "sha256": "43b91489fc61e0d550afe99a8e39159bac9f7d2f181b2db8785237681dbd88db"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/frontier.json",
+      "bytes": 23703,
+      "sha256": "cb0713804c12c7978f99ba7c5d12d3b21f7a39bee08d3a608353988e03f86372"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/frontier.tsv",
+      "bytes": 7214,
+      "sha256": "59e316a2bffa79efb50483f98b82a3b23b1f9c89fc7b670cec450be4a7a0d695"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/stdout.log",
+      "bytes": 4803,
+      "sha256": "37aa74175382542d99e64031e874eb6ce544c10e0695e2551374c555bad3657d"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/census.json",
+      "bytes": 71895,
+      "sha256": "18c57ce801eb69303d7860c0d13448dff03e2dba1d56fbf12d8ba88da6dd3365"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/launch.json",
+      "bytes": 528,
+      "sha256": "5a7007e092a83ebe586c79a7e145d70e0f2e609f2ace9a5442b0d48eadcfd662"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/receipt.json",
+      "bytes": 714,
+      "sha256": "2934a8ef98cade1b51be0adee6b29ffc1fe258d29b5a03fd48a4307d2550638b"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/pairs.jsonl",
+      "bytes": 34665,
+      "sha256": "6bd3487362aa25666f50f3670b0e4becb07e350605c5778bbd37db8dee587e9f"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/stdout.log",
+      "bytes": 508,
+      "sha256": "dc4dd49ba1b589909cb22b932530294cd1abb6d40f3f32d1aa925848b4e0a9b5"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/pairs.jsonl.summary.json",
+      "bytes": 337,
+      "sha256": "9bef19f51625e13a9983bc3a27a1e009ce1f6ce3cd018d925426241aa4995266"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/launch.json",
+      "bytes": 518,
+      "sha256": "9115030e7aa658d5f39ee0e400139f4b854cd39dc9f23f8309b7717336bd6e2d"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/receipt.json",
+      "bytes": 637,
+      "sha256": "b5dabfeeff0e498fc25fd30227deef012ba086f692b23aa10ee3b8a44c0ecd2d"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/pairs.jsonl",
+      "bytes": 38078,
+      "sha256": "48d0010ffd2d54914382687cb6224990a106c1785d7d9b85707ef79df01e3ce3"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/stdout.log",
+      "bytes": 533,
+      "sha256": "d3011c3228c4d2d886d1d5412ac86cfb5d8366ca561d4225a93fc2797a5c5525"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/launch.json",
+      "bytes": 524,
+      "sha256": "1add83894e8fe7fdbc621ccd14637001246a5ba4e89d67709fcd4cf27ef4985e"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/receipt.json",
+      "bytes": 537,
+      "sha256": "c703b5df9b870aa50aebdeeaed75415ba7926edfb10345dca4401421525f69ce"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/comparison.json",
+      "bytes": 1404,
+      "sha256": "d4de529d285caa7b8384cbcde12ea7dddf3364081b0df53801f9a0f2d0ab1a72"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/stdout.log",
+      "bytes": 2187,
+      "sha256": "be9332a6f96dc1ef224d71a4e487d60cf59be8afd78be36ebde10e8e62b8c89f"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/launch.json",
+      "bytes": 513,
+      "sha256": "64787857fb298ef99f7db9df73b532dd276d7f8a3c6fcbfe49e94f18739b63c9"
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/receipt.json",
+      "bytes": 542,
+      "sha256": "935dd12b9b0b3e6fae78d4fcb3c64342d24000def29f631f7c2c0b73a3a33211"
+    }
+  ],
+  "world_first_established": false,
+  "full_GF16_solution": false,
+  "physical_metrics": null,
+  "external_peer_review": false,
+  "previous_goal_turn_classification": "progress",
+  "attempts_note": "Raw independent v1-v3 retained as exploratory checkpoints. v3 control-metadata selectors were accidentally shadowed (63/63); current source and v4/pipeline use correct 33/34. No scientific output counts changed; no old evidence rewritten."
+}

@@ -1,0 +1,548 @@
+{
+  "schema_version": 1,
+  "tag": "checkpoint-2026-12-02",
+  "release_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/tag/checkpoint-2026-12-02",
+  "assets": [
+    {
+      "name": "runs-00",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-00.source.json",
+      "file_count": 1800,
+      "payload_bytes": 66498576,
+      "asset": "runs-00.tar.gz",
+      "sha256": "f34924329ccd8cc47957d9b50c9a97f6e23033fb8a40924176a1a5ca5879012e",
+      "bytes": 5789950,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-00.tar.gz"
+    },
+    {
+      "name": "runs-01",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-01.source.json",
+      "file_count": 1800,
+      "payload_bytes": 3434486,
+      "asset": "runs-01.tar.gz",
+      "sha256": "8a935a2b6695875e0ec0da088948682fab68c4d11d1834aa4ad69832871d0a28",
+      "bytes": 629907,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-01.tar.gz"
+    },
+    {
+      "name": "runs-02",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-02.source.json",
+      "file_count": 1800,
+      "payload_bytes": 76050823,
+      "asset": "runs-02.tar.gz",
+      "sha256": "02930686beabe4a230be0f3f77d1f011b7e72676087d803d8ce8da8e60e43dbe",
+      "bytes": 22431002,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-02.tar.gz"
+    },
+    {
+      "name": "runs-03",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-03.source.json",
+      "file_count": 1800,
+      "payload_bytes": 35663632,
+      "asset": "runs-03.tar.gz",
+      "sha256": "bd3103ce55ad17efabad65597219331131add8057a4da00b89ce0d2a34433881",
+      "bytes": 10868205,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-03.tar.gz"
+    },
+    {
+      "name": "runs-04",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-04.source.json",
+      "file_count": 1381,
+      "payload_bytes": 663839585,
+      "asset": "runs-04.tar.gz",
+      "sha256": "5e8a43fc8b24634174f4e10d388c542d0ad8cd0e4619ede81acf7fa6ba244d46",
+      "bytes": 75263790,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-04.tar.gz"
+    },
+    {
+      "name": "runs-05",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-05.source.json",
+      "file_count": 1800,
+      "payload_bytes": 341538084,
+      "asset": "runs-05.tar.gz",
+      "sha256": "68d8842f79af078586733b47cd7ae64fc2b82c00e09cb7dd250966c7bcf8dd29",
+      "bytes": 16833813,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-05.tar.gz"
+    },
+    {
+      "name": "runs-06",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-06.source.json",
+      "file_count": 1800,
+      "payload_bytes": 154381267,
+      "asset": "runs-06.tar.gz",
+      "sha256": "1a4c4e3bf16e6af57f6aaf34202c87593efd54e86443ed20e7850bd53d70c111",
+      "bytes": 28242618,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-06.tar.gz"
+    },
+    {
+      "name": "runs-07",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-07.source.json",
+      "file_count": 1800,
+      "payload_bytes": 685319600,
+      "asset": "runs-07.tar.gz",
+      "sha256": "ed6323d865a0922bc884f8235ecaa01a3d43df8e047bcbaf377a3fe04f9d425b",
+      "bytes": 81919234,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-07.tar.gz"
+    },
+    {
+      "name": "runs-08",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-08.source.json",
+      "file_count": 1800,
+      "payload_bytes": 220888605,
+      "asset": "runs-08.tar.gz",
+      "sha256": "6eeaf6a165e68fc25283a2523fd6c76d01ee473c34d045f3c8f54c98d61f25f6",
+      "bytes": 29173760,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-08.tar.gz"
+    },
+    {
+      "name": "runs-09",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-09.source.json",
+      "file_count": 1800,
+      "payload_bytes": 8430437,
+      "asset": "runs-09.tar.gz",
+      "sha256": "128c256736269f05d1eaed4913467e3d41171b7e587491e97771f7f7a81c067d",
+      "bytes": 1242550,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-09.tar.gz"
+    },
+    {
+      "name": "runs-10",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-10.source.json",
+      "file_count": 1800,
+      "payload_bytes": 22660339,
+      "asset": "runs-10.tar.gz",
+      "sha256": "390c96cc1531c29c39180a37f94571d994ddff426ad9d4e062a6ec0d2d4e0909",
+      "bytes": 3326116,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-10.tar.gz"
+    },
+    {
+      "name": "runs-11",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-11.source.json",
+      "file_count": 1800,
+      "payload_bytes": 21092506,
+      "asset": "runs-11.tar.gz",
+      "sha256": "9ca43485c81e4232812ecdf6539240d0f70baf9ab72bb07832a0955a04373fc7",
+      "bytes": 1649355,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-11.tar.gz"
+    },
+    {
+      "name": "runs-12",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-12.source.json",
+      "file_count": 1800,
+      "payload_bytes": 259246500,
+      "asset": "runs-12.tar.gz",
+      "sha256": "af99d4846e72d756d9a8273c48c92512d5e7dd449ba839fb8eba7dff9008c576",
+      "bytes": 28157151,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-12.tar.gz"
+    },
+    {
+      "name": "runs-13",
+      "source_manifest": ".aisl/checkpoint-20261202/runs-13.source.json",
+      "file_count": 1031,
+      "payload_bytes": 178919829,
+      "asset": "runs-13.tar.gz",
+      "sha256": "eaf0e0a45ff283049ceb3ff1350defdaa2ffd8cd1c7a65267f9e42f3a952399e",
+      "bytes": 24437659,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/runs-13.tar.gz"
+    },
+    {
+      "name": "restores-00",
+      "source_manifest": ".aisl/checkpoint-20261202/restores-00.source.json",
+      "file_count": 169,
+      "payload_bytes": 335626866,
+      "asset": "restores-00.tar.gz",
+      "sha256": "8724fb816f0c3a3da50ffc4a899317db6b81beaab862e154cae10503eafae334",
+      "bytes": 23738063,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/restores-00.tar.gz"
+    },
+    {
+      "name": "aes-build-00",
+      "source_manifest": ".aisl/checkpoint-20261202/aes-build-00.source.json",
+      "file_count": 69,
+      "payload_bytes": 664926573,
+      "asset": "aes-build-00.tar.gz",
+      "sha256": "c8092a727dbc189d83ae06744128fc017632b0136a8eb7e6d69e25ab9579fd2f",
+      "bytes": 34443031,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/aes-build-00.tar.gz"
+    },
+    {
+      "name": "aes-build-01",
+      "source_manifest": ".aisl/checkpoint-20261202/aes-build-01.source.json",
+      "file_count": 68,
+      "payload_bytes": 817654273,
+      "asset": "aes-build-01.tar.gz",
+      "sha256": "32a4ec5a51fadc46cdd6d3b5baa22d303aa2ae619ee2fd47de9ce791653a3fc2",
+      "bytes": 36632459,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/aes-build-01.tar.gz"
+    },
+    {
+      "name": "aes-build-02",
+      "source_manifest": ".aisl/checkpoint-20261202/aes-build-02.source.json",
+      "file_count": 750,
+      "payload_bytes": 828235314,
+      "asset": "aes-build-02.tar.gz",
+      "sha256": "4cce7b22659b00c94fa45396b18b79064a7a956dfdda0f781f13c21fdd26ff8b",
+      "bytes": 42366550,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/aes-build-02.tar.gz"
+    },
+    {
+      "name": "aes-build-03",
+      "source_manifest": ".aisl/checkpoint-20261202/aes-build-03.source.json",
+      "file_count": 98,
+      "payload_bytes": 814879380,
+      "asset": "aes-build-03.tar.gz",
+      "sha256": "ee3ddaffa93bae5c2b26edfc97f1805e1ccfdf7dedec67afeb2b1fe1c7f90274",
+      "bytes": 28654798,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/aes-build-03.tar.gz"
+    },
+    {
+      "name": "aes-build-04",
+      "source_manifest": ".aisl/checkpoint-20261202/aes-build-04.source.json",
+      "file_count": 1800,
+      "payload_bytes": 85173339,
+      "asset": "aes-build-04.tar.gz",
+      "sha256": "2ff3ad176249ec3f457bfc06fe9e3dd60663b5be096faf19791a56afdfcb1545",
+      "bytes": 6305570,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/aes-build-04.tar.gz"
+    },
+    {
+      "name": "aes-build-05",
+      "source_manifest": ".aisl/checkpoint-20261202/aes-build-05.source.json",
+      "file_count": 57,
+      "payload_bytes": 125650,
+      "asset": "aes-build-05.tar.gz",
+      "sha256": "261b8ff811f13d64b26761a37885c39674af43834dc254153c26dd5c5687b198",
+      "bytes": 8695,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/aes-build-05.tar.gz"
+    },
+    {
+      "name": "external-context-00",
+      "source_manifest": ".aisl/checkpoint-20261202/external-context-00.source.json",
+      "file_count": 25,
+      "payload_bytes": 692496,
+      "asset": "external-context-00.tar.gz",
+      "sha256": "9c07cd78386edb23976889da121205d3be4e539f659180ea8b14db98161d6dc1",
+      "bytes": 68663,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/external-context-00.tar.gz"
+    },
+    {
+      "name": "gf16-frontier-finalization-20261023.tar",
+      "asset": "gf16-frontier-finalization-20261023.tar.gz",
+      "sha256": "a4afb61a92314758d045851629bc9295b7fd221b53245b803b990beec2466086",
+      "bytes": 23554773,
+      "local_path": ".aisl/archives/gf16-frontier-finalization-20261023.tar.gz",
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/gf16-frontier-finalization-20261023.tar.gz"
+    },
+    {
+      "name": "gf16-rank4-prefix-20261025.tar",
+      "asset": "gf16-rank4-prefix-20261025.tar.gz",
+      "sha256": "3da28abbaaacc472f341ea3573e4eb1f9f65ae39befe2097476e825ece89225c",
+      "bytes": 143162,
+      "local_path": ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz",
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/gf16-rank4-prefix-20261025.tar.gz"
+    },
+    {
+      "name": "checkpoint-session",
+      "asset": "checkpoint-session.tar.gz",
+      "sha256": "49931bbfc7817cbca8da305b14495109adffe6d3a5c6c3d4ca6b4c006fa4ad98",
+      "bytes": 30524,
+      "download_url": "https://github.com/spandan-kumar/ai-silicon-lab/releases/download/checkpoint-2026-12-02/checkpoint-session.tar.gz"
+    }
+  ],
+  "cleanup_targets": [
+    ".aisl/restores/gf16-frontier-finalization-20261023",
+    ".aisl/restores/gf16-rank4-prefix-20261025",
+    "workspace/aes-256-gcm/build/KAT_AES.zip",
+    "workspace/aes-256-gcm/build/aes256_iterative_sim",
+    "workspace/aes-256-gcm/build/aes256_key_schedule_sim",
+    "workspace/aes-256-gcm/build/aes256_parallel_sim",
+    "workspace/aes-256-gcm/build/aes_gcm_balanced_sim",
+    "workspace/aes-256-gcm/build/aes_gcm_balanced_ultrawide_sim",
+    "workspace/aes-256-gcm/build/aes_gcm_balanced_wide_sim",
+    "workspace/aes-256-gcm/build/aes_gcm_balanced_xwide_sim",
+    "workspace/aes-256-gcm/build/aes_gcm_iterative_sim",
+    "workspace/aes-256-gcm/build/aes_gcm_parallel_sim",
+    "workspace/aes-256-gcm/build/aes_gcm_ultrawide_sim",
+    "workspace/aes-256-gcm/build/aes_gcm_wide_sim",
+    "workspace/aes-256-gcm/build/aes_sbox_sim",
+    "workspace/aes-256-gcm/build/asic-balanced-wider",
+    "workspace/aes-256-gcm/build/asic-balanced-xwide",
+    "workspace/aes-256-gcm/build/asic-smoke",
+    "workspace/aes-256-gcm/build/asic-sweep",
+    "workspace/aes-256-gcm/build/asic-synth",
+    "workspace/aes-256-gcm/build/asic-synth-decrypt-overlap",
+    "workspace/aes-256-gcm/build/asic-synth-decrypt-overlap-karatsuba",
+    "workspace/aes-256-gcm/build/asic-synth-dual-baseline",
+    "workspace/aes-256-gcm/build/asic-synth-karatsuba",
+    "workspace/aes-256-gcm/build/asic-synth-karatsuba-correct",
+    "workspace/aes-256-gcm/build/asic-synth-overlap",
+    "workspace/aes-256-gcm/build/asic-synth-overlap-both",
+    "workspace/aes-256-gcm/build/asic-synth-overlap-both-karatsuba",
+    "workspace/aes-256-gcm/build/asic-synth-overlap-karatsuba",
+    "workspace/aes-256-gcm/build/cocoalma-a29-failed",
+    "workspace/aes-256-gcm/build/dual-hardened-repeat13",
+    "workspace/aes-256-gcm/build/dual-hardened-repeat13.stderr.log",
+    "workspace/aes-256-gcm/build/dual-hardened-repeat13.stdout.log",
+    "workspace/aes-256-gcm/build/exploration",
+    "workspace/aes-256-gcm/build/gate-balanced-wide-exploratory.txt",
+    "workspace/aes-256-gcm/build/gate-verify",
+    "workspace/aes-256-gcm/build/gate-verify-decrypt-overlap",
+    "workspace/aes-256-gcm/build/gate-verify-decrypt-overlap-karatsuba",
+    "workspace/aes-256-gcm/build/gate-verify-overlap-both",
+    "workspace/aes-256-gcm/build/gate-verify-overlap-both-karatsuba",
+    "workspace/aes-256-gcm/build/gcmtestvectors.zip",
+    "workspace/aes-256-gcm/build/generated",
+    "workspace/aes-256-gcm/build/logs",
+    "workspace/aes-256-gcm/build/masked-sbox-formal-smoke",
+    "workspace/aes-256-gcm/build/masked-sbox-formal-smoke-a29",
+    "workspace/aes-256-gcm/build/masked-sbox-fullverif",
+    "workspace/aes-256-gcm/build/masked-sbox-fullverif-classic",
+    "workspace/aes-256-gcm/build/masked-sbox-gate-smoke",
+    "workspace/aes-256-gcm/build/masked-sbox-schedule-candidate",
+    "workspace/aes-256-gcm/build/masked-sbox-schedule-classic",
+    "workspace/aes-256-gcm/build/masked-sbox-schedule-exact-candidate",
+    "workspace/aes-256-gcm/build/masked-sbox-schedule-exact-classic",
+    "workspace/aes-256-gcm/build/masked-sbox-schedule-sweep",
+    "workspace/aes-256-gcm/build/masked-sbox-security",
+    "workspace/aes-256-gcm/build/masked-sbox-smoke",
+    "workspace/aes-256-gcm/build/masked-sbox-smoke-a29",
+    "workspace/aes-256-gcm/build/masked-sbox-study",
+    "workspace/aes-256-gcm/build/masked-sbox-tool-mapping-20260920",
+    "workspace/aes-256-gcm/build/masked-sbox-tool-mapping-20260920.stderr.log",
+    "workspace/aes-256-gcm/build/masked-sbox-tool-mapping-20260920.stdout.log",
+    "workspace/aes-256-gcm/build/masked-sbox-tool-proof-20260920.stderr.log",
+    "workspace/aes-256-gcm/build/masked-sbox-tool-proof-20260920.stdout.log",
+    "workspace/aes-256-gcm/build/masked-sbox-tool-replay-20260920",
+    "workspace/aes-256-gcm/build/masked-sbox-tool-replay-20260920.stderr.log",
+    "workspace/aes-256-gcm/build/masked-sbox-tool-replay-20260920.stdout.log",
+    "workspace/aes-256-gcm/build/measure-schedule-candidate.stderr.log",
+    "workspace/aes-256-gcm/build/measure-schedule-candidate.stdout.log",
+    "workspace/aes-256-gcm/build/measure-schedule-classic.stderr.log",
+    "workspace/aes-256-gcm/build/measure-schedule-classic.stdout.log",
+    "workspace/aes-256-gcm/build/measure_schedule.py",
+    "workspace/aes-256-gcm/build/nist_subset.json",
+    "workspace/aes-256-gcm/build/obj_iterative",
+    "workspace/aes-256-gcm/build/openssl_baseline",
+    "workspace/aes-256-gcm/build/port-hardening-check.stderr.log",
+    "workspace/aes-256-gcm/build/port-hardening-check.stdout.log",
+    "workspace/aes-256-gcm/build/repeatability",
+    "workspace/aes-256-gcm/build/results-preview.json",
+    "workspace/aes-256-gcm/build/sbox-circuit-smoke",
+    "workspace/aes-256-gcm/build/sbox-circuit-study",
+    "workspace/aes-256-gcm/build/schedule-exact-candidate.stderr.log",
+    "workspace/aes-256-gcm/build/schedule-exact-candidate.stdout.log",
+    "workspace/aes-256-gcm/build/schedule-exact-classic.stderr.log",
+    "workspace/aes-256-gcm/build/schedule-exact-classic.stdout.log",
+    "workspace/aes-256-gcm/build/schedule-fullverif-candidate.stderr.log",
+    "workspace/aes-256-gcm/build/schedule-fullverif-candidate.stdout.log",
+    "workspace/aes-256-gcm/build/schedule-fullverif-classic.stderr.log",
+    "workspace/aes-256-gcm/build/schedule-fullverif-classic.stdout.log",
+    "workspace/aes-256-gcm/build/schedule-tools-measure-help.log",
+    "workspace/aes-256-gcm/build/schedule-tools-optimize-help.log",
+    "workspace/aes-256-gcm/build/schedule-tools-verify-help.log",
+    "workspace/aes-256-gcm/build/schedule_exact.py",
+    "workspace/aes-256-gcm/build/schedule_probe.py",
+    "workspace/aes-256-gcm/build/schedule_sweep.py",
+    "workspace/aes-256-gcm/build/self-equivalence-smoke-20260920",
+    "workspace/aes-256-gcm/build/synth",
+    "workspace/aes-256-gcm/build/synth-balanced-wider",
+    "workspace/aes-256-gcm/build/synth-balanced-xwide",
+    "workspace/aes-256-gcm/build/synth-canright",
+    "workspace/aes-256-gcm/build/synth-decrypt-overlap",
+    "workspace/aes-256-gcm/build/synth-decrypt-overlap-karatsuba",
+    "workspace/aes-256-gcm/build/synth-ghash-sweep",
+    "workspace/aes-256-gcm/build/synth-karatsuba",
+    "workspace/aes-256-gcm/build/synth-karatsuba-correct",
+    "workspace/aes-256-gcm/build/synth-karatsuba-v2",
+    "workspace/aes-256-gcm/build/synth-nist-slp",
+    "workspace/aes-256-gcm/build/synth-overlap",
+    "workspace/aes-256-gcm/build/synth-overlap-both",
+    "workspace/aes-256-gcm/build/synth-overlap-both-karatsuba",
+    "workspace/aes-256-gcm/build/synth-overlap-karatsuba",
+    "workspace/aes-256-gcm/build/technology",
+    "workspace/aes-256-gcm/build/verify_schedule.py",
+    "workspace/aes-256-gcm/build/xag-opt"
+  ],
+  "source_patches": [
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/Circuits",
+      "url": null,
+      "commit": "4e23832e62f490aeffd8770b1285d99056b5f8bf",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework",
+      "url": null,
+      "commit": "11e6b783f179cb9089a08be597d5974e99966e3a",
+      "status": " M main.py\n?? code_formal/NIST29_AD5_G140.py\n?? code_formal/NIST29_AD6_G138.py\n?? code_target_imps/NIST29_AD5_G140.py\n?? code_target_imps/NIST29_AD6_G138.py\n?? log/NIST29_AD5_G140_RNBP_core00_000.txt\n?? log/NIST29_AD5_G140_RNBP_core01_000.txt\n?? log/NIST29_AD6_G138_38H_single_000.txt\n?? log/NIST29_AD6_G138_RNBP_core00_000.txt\n?? log/NIST29_AD6_G138_RNBP_core00_001.txt\n?? log/NIST29_AD6_G138_RNBP_core00_002.txt\n?? log/NIST29_AD6_G138_RNBP_core00_003.txt\n?? log/NIST29_AD6_G138_RNBP_core01_000.txt\n?? log/NIST29_AD6_G138_RNBP_core01_001.txt\n?? log/NIST29_AD6_G138_RNBP_core01_002.txt\n?? log/NIST29_AD6_G138_RNBP_core01_003.txt\n?? log/NIST29_AD6_G138_RNBP_core02_000.txt\n?? log/NIST29_AD6_G138_RNBP_core02_001.txt\n",
+      "patch": ".aisl/checkpoint-20261202/patches/1.patch",
+      "untracked_preserved": [
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/code_formal/NIST29_AD5_G140.py",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/code_formal/NIST29_AD6_G138.py",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/code_target_imps/NIST29_AD5_G140.py",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/code_target_imps/NIST29_AD6_G138.py",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD5_G140_RNBP_core00_000.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD5_G140_RNBP_core01_000.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_38H_single_000.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core00_000.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core00_001.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core00_002.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core00_003.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core01_000.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core01_001.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core01_002.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core01_003.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core02_000.txt",
+        "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core02_001.txt"
+      ]
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/S-box_29-AND",
+      "url": null,
+      "commit": "e77b1e3b4deabc5f4f0eded32992587e706480ab",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/SAIREDA",
+      "url": null,
+      "commit": "f29af69b30309db669c70014ed70e4938c51c71e",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/SBP",
+      "url": null,
+      "commit": "f3880c8f87085e3eead3029593cee781e94ee60a",
+      "status": "?? SBP/algorithm/SBPs/Joltik.txt\n?? SBP/algorithm/SBPs/sbp_local\n",
+      "untracked_preserved": [
+        "workspace/aes-256-gcm/build/research-tools/SBP/SBP/algorithm/SBPs/Joltik.txt",
+        "workspace/aes-256-gcm/build/research-tools/SBP/SBP/algorithm/SBPs/sbp_local"
+      ]
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/SILVER",
+      "url": null,
+      "commit": "0a3c85fc5a60d76eedb84d996473df28fc18ef42",
+      "status": "?? deps/\n?? src/verify_required.cpp\n?? test/hpc/hpc2_aisl.nl\n",
+      "untracked_preserved": [
+        "workspace/aes-256-gcm/build/research-tools/SILVER/src/verify_required.cpp",
+        "workspace/aes-256-gcm/build/research-tools/SILVER/test/hpc/hpc2_aisl.nl"
+      ]
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/SILVER/deps/sylvan",
+      "url": null,
+      "commit": "5e9da9782885f6215f6b509ac250212df30aaf70",
+      "status": " M src/lace.h\n",
+      "patch": ".aisl/checkpoint-20261202/patches/6.patch",
+      "untracked_preserved": []
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/find-shortest-slp",
+      "url": null,
+      "commit": "2b18161da2ac43a0465bb8d3216b9a77dcae6609",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/fullverif",
+      "url": null,
+      "commit": "227f31215d8269c3b78bb0ebaebf6a1db6bc198e",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/masselot-aes29",
+      "url": null,
+      "commit": "5b7c0a1c690bd030fb82ec87e2b6f1818ec2fef1",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/mockturtle",
+      "url": null,
+      "commit": "0886ebfdd101ce1110daf3d60b96d72edd3143ea",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": "workspace/aes-256-gcm/build/research-tools/present_hpc",
+      "url": null,
+      "commit": "27795c698db2e01f589bc4401ecadd99103c5914",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": ".aisl/toolchains/orangecrab/src/litedram",
+      "url": null,
+      "commit": "3cf585a60a37113f18a9f6c6f3ee774be521623e",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": ".aisl/toolchains/orangecrab/src/litex",
+      "url": null,
+      "commit": "6c793c27f94a5df3836cd5cc5a69db6160354bc9",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": ".aisl/toolchains/orangecrab/src/litex-boards",
+      "url": null,
+      "commit": "b8424ee7487281c29750c75ffee4532d56db5015",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": ".aisl/toolchains/orangecrab/src/migen",
+      "url": null,
+      "commit": "e19524c963a8342952840983047557707fbe0b6a",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": ".aisl/toolchains/orangecrab/src/nextpnr",
+      "url": null,
+      "commit": "dec04b3b6494c8b14e8a91701dd9186c6e0ff7d9",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": ".aisl/toolchains/orangecrab/src/pythondata-cpu-vexriscv",
+      "url": null,
+      "commit": "642ecfed1c84460555d6d803d660cc60cfc1ecb6",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": ".aisl/toolchains/orangecrab/src/pythondata-software-compiler_rt",
+      "url": null,
+      "commit": "6eb76609c9627bf26635e57c63fb22cda7115887",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": ".aisl/toolchains/orangecrab/src/pythondata-software-picolibc",
+      "url": null,
+      "commit": "6a13ccce7c575b32c102dd9dc52178505b81fe39",
+      "status": "",
+      "untracked_preserved": []
+    },
+    {
+      "path": ".aisl/toolchains/orangecrab/src/pythondata-software-picolibc/pythondata_software_picolibc/data",
+      "url": null,
+      "commit": "16ff442da4b92e28d0753fabed18ad4a15254498",
+      "status": "",
+      "untracked_preserved": []
+    }
+  ],
+  "validation_scope": "Integrity-checked snapshot, not a fresh theorem, novelty or physical certification.",
+  "preserved_locally": [
+    "runs/",
+    ".aisl/toolchains/",
+    ".aisl/reproduce/",
+    ".aisl/verification/",
+    "workspace/aes-256-gcm/build/research-tools/",
+    "workspace/aes-256-gcm/build/schedule-venv/"
+  ]
+}

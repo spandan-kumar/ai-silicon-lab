@@ -77,6 +77,19 @@ class ArtifactBundleTests(unittest.TestCase):
             verify_or_restore(self.bundle, destination)
         self.assertEqual("keep", sentinel.read_text())
 
+    def test_long_canonical_path_roundtrip_without_pax(self):
+        relative = 'runs/' + 'long-campaign-' * 7 + '/result-with-a-long-descriptive-name.json'
+        source = self.root / relative
+        source.parent.mkdir(parents=True)
+        source.write_bytes(b'{"status":"pass","long_path":true}\n')
+        self.write_manifest([relative])
+        self.make()
+        destination = self.base / 'long-path-restored'
+        verify_or_restore(self.bundle, destination)
+        self.assertEqual(source.read_bytes(), (destination / relative).read_bytes())
+        with tarfile.open(self.bundle) as archive:
+            self.assertTrue(all(not member.pax_headers for member in archive))
+
     def test_traversal_and_sensitive_source_paths(self):
         for path in ("../outside", "/tmp/outside", "runs/../outside", "runs//result.json",
                      "runs\\result.json", ".env", "runs/.env.production", ".ssh/id_rsa",

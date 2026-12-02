@@ -1,5 +1,8 @@
 # AI Silicon Lab
 
+For a context reset or a fresh machine, start with [RESUME.md](RESUME.md) and
+the [December 2 recovery checkpoint](docs/CHECKPOINT_2026-12-02.md).
+
 AI Silicon Lab is an open-ended hardware/software research workspace for a
 versioned program of computer-architecture, RTL, simulation, verification,
 synthesis, and hardware/software co-design experiments.

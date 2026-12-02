@@ -1,0 +1,217 @@
+[
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/Circuits",
+    "url": null,
+    "commit": "4e23832e62f490aeffd8770b1285d99056b5f8bf",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/usnistgov/Circuits",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework",
+    "url": null,
+    "commit": "11e6b783f179cb9089a08be597d5974e99966e3a",
+    "status": " M main.py\n?? code_formal/NIST29_AD5_G140.py\n?? code_formal/NIST29_AD6_G138.py\n?? code_target_imps/NIST29_AD5_G140.py\n?? code_target_imps/NIST29_AD6_G138.py\n?? log/NIST29_AD5_G140_RNBP_core00_000.txt\n?? log/NIST29_AD5_G140_RNBP_core01_000.txt\n?? log/NIST29_AD6_G138_38H_single_000.txt\n?? log/NIST29_AD6_G138_RNBP_core00_000.txt\n?? log/NIST29_AD6_G138_RNBP_core00_001.txt\n?? log/NIST29_AD6_G138_RNBP_core00_002.txt\n?? log/NIST29_AD6_G138_RNBP_core00_003.txt\n?? log/NIST29_AD6_G138_RNBP_core01_000.txt\n?? log/NIST29_AD6_G138_RNBP_core01_001.txt\n?? log/NIST29_AD6_G138_RNBP_core01_002.txt\n?? log/NIST29_AD6_G138_RNBP_core01_003.txt\n?? log/NIST29_AD6_G138_RNBP_core02_000.txt\n?? log/NIST29_AD6_G138_RNBP_core02_001.txt\n",
+    "patch": ".aisl/checkpoint-20261202/patches/1.patch",
+    "untracked_preserved": [
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/code_formal/NIST29_AD5_G140.py",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/code_formal/NIST29_AD6_G138.py",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/code_target_imps/NIST29_AD5_G140.py",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/code_target_imps/NIST29_AD6_G138.py",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD5_G140_RNBP_core00_000.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD5_G140_RNBP_core01_000.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_38H_single_000.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core00_000.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core00_001.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core00_002.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core00_003.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core01_000.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core01_001.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core01_002.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core01_003.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core02_000.txt",
+      "workspace/aes-256-gcm/build/research-tools/Extended-BP-Framework/log/NIST29_AD6_G138_RNBP_core02_001.txt"
+    ],
+    "canonical_upstream": "https://github.com/lemontrr/Extended-BP-Framework",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/S-box_29-AND",
+    "url": null,
+    "commit": "e77b1e3b4deabc5f4f0eded32992587e706480ab",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/umizame/S-box_29-AND",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/SAIREDA",
+    "url": null,
+    "commit": "f29af69b30309db669c70014ed70e4938c51c71e",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/Chair-for-Security-Engineering/SAIREDA",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/SBP",
+    "url": null,
+    "commit": "f3880c8f87085e3eead3029593cee781e94ee60a",
+    "status": "?? SBP/algorithm/SBPs/Joltik.txt\n?? SBP/algorithm/SBPs/sbp_local\n",
+    "untracked_preserved": [
+      "workspace/aes-256-gcm/build/research-tools/SBP/SBP/algorithm/SBPs/Joltik.txt",
+      "workspace/aes-256-gcm/build/research-tools/SBP/SBP/algorithm/SBPs/sbp_local"
+    ],
+    "canonical_upstream": "https://github.com/demirmehmet0/SBP",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/SILVER",
+    "url": null,
+    "commit": "0a3c85fc5a60d76eedb84d996473df28fc18ef42",
+    "status": "?? deps/\n?? src/verify_required.cpp\n?? test/hpc/hpc2_aisl.nl\n",
+    "untracked_preserved": [
+      "workspace/aes-256-gcm/build/research-tools/SILVER/src/verify_required.cpp",
+      "workspace/aes-256-gcm/build/research-tools/SILVER/test/hpc/hpc2_aisl.nl"
+    ],
+    "canonical_upstream": "https://github.com/Chair-for-Security-Engineering/SILVER",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/SILVER/deps/sylvan",
+    "url": null,
+    "commit": "5e9da9782885f6215f6b509ac250212df30aaf70",
+    "status": " M src/lace.h\n",
+    "patch": ".aisl/checkpoint-20261202/patches/6.patch",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/trolando/sylvan",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/find-shortest-slp",
+    "url": null,
+    "commit": "2b18161da2ac43a0465bb8d3216b9a77dcae6609",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/thomwiggers/find-shortest-slp",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/fullverif",
+    "url": null,
+    "commit": "227f31215d8269c3b78bb0ebaebf6a1db6bc198e",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/cassiersg/fullverif",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/masselot-aes29",
+    "url": null,
+    "commit": "5b7c0a1c690bd030fb82ec87e2b6f1818ec2fef1",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/NicolasMasselot/research-bet-002-aes29-pipeline-resynthesis",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/mockturtle",
+    "url": null,
+    "commit": "0886ebfdd101ce1110daf3d60b96d72edd3143ea",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/lsils/mockturtle",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": "workspace/aes-256-gcm/build/research-tools/present_hpc",
+    "url": null,
+    "commit": "27795c698db2e01f589bc4401ecadd99103c5914",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/cassiersg/present_hpc",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": ".aisl/toolchains/orangecrab/src/litedram",
+    "url": null,
+    "commit": "3cf585a60a37113f18a9f6c6f3ee774be521623e",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/enjoy-digital/litedram",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": ".aisl/toolchains/orangecrab/src/litex",
+    "url": null,
+    "commit": "6c793c27f94a5df3836cd5cc5a69db6160354bc9",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/enjoy-digital/litex",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": ".aisl/toolchains/orangecrab/src/litex-boards",
+    "url": null,
+    "commit": "b8424ee7487281c29750c75ffee4532d56db5015",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/litex-hub/litex-boards",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": ".aisl/toolchains/orangecrab/src/migen",
+    "url": null,
+    "commit": "e19524c963a8342952840983047557707fbe0b6a",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/m-labs/migen",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": ".aisl/toolchains/orangecrab/src/nextpnr",
+    "url": null,
+    "commit": "dec04b3b6494c8b14e8a91701dd9186c6e0ff7d9",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/YosysHQ/nextpnr",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": ".aisl/toolchains/orangecrab/src/pythondata-cpu-vexriscv",
+    "url": null,
+    "commit": "642ecfed1c84460555d6d803d660cc60cfc1ecb6",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/litex-hub/pythondata-cpu-vexriscv",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": ".aisl/toolchains/orangecrab/src/pythondata-software-compiler_rt",
+    "url": null,
+    "commit": "6eb76609c9627bf26635e57c63fb22cda7115887",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/litex-hub/pythondata-software-compiler_rt",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": ".aisl/toolchains/orangecrab/src/pythondata-software-picolibc",
+    "url": null,
+    "commit": "6a13ccce7c575b32c102dd9dc52178505b81fe39",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/litex-hub/pythondata-software-picolibc",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  },
+  {
+    "path": ".aisl/toolchains/orangecrab/src/pythondata-software-picolibc/pythondata_software_picolibc/data",
+    "url": null,
+    "commit": "16ff442da4b92e28d0753fabed18ad4a15254498",
+    "status": "",
+    "untracked_preserved": [],
+    "canonical_upstream": "https://github.com/litex-hub/picolibc",
+    "source_note": "Canonical URL reported by read-only inventory. Current command surface exposes a nonportable mirror origin; not independently network-resolved in this capture. Local revision is measured; preserve patches and source."
+  }
+]

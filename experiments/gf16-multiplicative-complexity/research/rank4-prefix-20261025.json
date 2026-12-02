@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "claim": "Classify the r2=4,r3=4 three-AND/four-input scalar prefixes while preserving their full wire spaces and every rank-four quadratic mark.",
+  "novelty_status": "unverified",
+  "reviewed_on": "2026-10-25",
+  "searches": [
+    {"query": "\"multiplicative complexity\" \"three\" \"bent\" four variables quadratic circuits", "date": "2026-10-25"},
+    {"query": "\"multiplicative complexity\" \"quadratic\" \"Mirwald\" \"Schnorr\" circuits every", "date": "2026-10-25"},
+    {"query": "Calik Sonmez Turan Peralta Boolean functions multiplicative complexity 3 4 classification", "date": "2026-10-25"},
+    {"query": "\"three\" \"AND gates\" \"quadratic\" \"four variables\" wire", "date": "2026-10-25"},
+    {"query": "\"Boolean Functions with Multiplicative Complexity 3 and 4\" \"Table 1\"", "date": "2026-10-25"},
+    {"query": "\"multiplicative complexity\" \"wire\" \"quadratic\" \"bent\"", "date": "2026-10-25"},
+    {"query": "\"quadratic\" \"three-AND\" \"four\" Boolean", "date": "2026-10-25"},
+    {"query": "\"multiplicative complexity\" \"quadratic\" \"nonlinear intermediate\" \"four\"", "date": "2026-10-25"},
+    {"query": "\"GF(16)\" \"r3\" \"multiplicative\"", "date": "2026-10-25"}
+  ],
+  "sources": [
+    {
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=916439",
+      "title": "Sonmez Turan-Peralta, The Multiplicative Complexity of Boolean Functions on Four and Five Variables",
+      "version_or_section": "NIST author manuscript; Section 3.1, Table 2, PDF page 6",
+      "verified_fact": "The four-variable scalar affine classes and AND-optimal circuits are already classified. The rank-four quadratic representative x1*x2+x3*x4 has multiplicative complexity two. All three classes requiring three AND gates in that table have algebraic degree four.",
+      "limitation": "This is scalar-function classification and an optimal-circuit construction, not a classification of all nonminimal three-AND implementations of the rank-four quadratic. It does not justify replacing a three-wire prefix while retaining its entire available wire space or arbitrary suffix. Such a replacement would need a separate proof."
+    },
+    {
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=928931",
+      "title": "Calik-Sonmez Turan-Peralta, Boolean Functions with Multiplicative Complexity 3 and 4",
+      "version_or_section": "2020 journal paper, DOI 10.1007/s12095-020-00445-z; introduction and Table 1, also author preprint ePrint 2019/1364",
+      "verified_fact": "The paper identifies the 24 scalar affine-equivalence classes of exact multiplicative complexity three and 1277 of complexity four. Its dimension-four MC-three part consists of three quartic scalar classes. The introduction recalls quadratic scalar complexity through canonical paired products.",
+      "limitation": "Exact MC-three functions are different objects from rank-four quadratic scalars computed nonoptimally with three gates. The paper's scalar equivalence relation does not by itself preserve all intermediate wire functions. NIST PDF initially opened but subsequent section fetches timed out; Table 1 and the introduction were also obtained through indexed primary-source text. The ePrint PDF direct fetch returned HTTP 403."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1407.6169v3",
+      "title": "Boyar-Find, Multiplicative Complexity of Vector Valued Boolean Functions",
+      "version_or_section": "arXiv:1407.6169v3, February 22, 2018; Section 1.1 circuit definitions, related-work paragraph on Mirwald-Schnorr, Section 4 Open Problems",
+      "verified_fact": "The authors separate unrestricted XOR-AND, quadratic, and bilinear circuits. They report optimal quadratic circuits for one/two quadratic outputs and explicitly distinguish the general multi-output question. The finite-field caveat prevents importing infinite-field quadraticization without justification.",
+      "limitation": "Existence of an equally cheap quadratic realization is not a theorem that an arbitrary actual nonlinear circuit has the same wire flag as that realization. Nor does it cover a four-output GF(16) map by a two-output theorem. Its historical open-question statement is not evidence of present-day novelty. The original Mirwald-Schnorr proof was not inspected because the publisher returned HTTP 403."
+    },
+    {
+      "url": "https://slopdealer.com/research/papers/mf-167/",
+      "title": "MF-167 author entry: Exact quadratic multiplicative complexity of GF(2^4) multiplication and polymul_4",
+      "version_or_section": "Published and last reviewed September 4, 2026; Result, Method, Discussion, Attribution, Evidence pack",
+      "verified_fact": "The author-posted entry claims quadratic complexity nine for reduced GF(16) multiplication and leaves unrestricted reduced-field complexity in [8,9]. The entry itself labels priority for the stronger quadratic bound unverified. Its method is a restricted rank-two-product cover argument.",
+      "limitation": "The stated restricted-model result is prior art to compare, not a newly established result of this search. It neither classifies every nonlinear three-AND prefix nor preserves arbitrary old-wire flags. The separate evidence-pack inspection below did not furnish a complete executable lower-bound proof. Its unrestricted polynomial-product bracket also must not override the different later Morse result without reconciliation."
+    },
+    {
+      "url": "https://slopdealer.com/research/papers/mf-167/evidence.zip",
+      "title": "MF-167 evidence pack, inspected without executing external code",
+      "version_or_section": "Downloaded October 25, 2026; SHA-256 d5a73896abe8e07f5727cd00f017e8bf4fe1e390f40531f4bf6a02aded926b44; manifest.json and bundled receipts",
+      "verified_fact": "Local ZIP inspection found eight bundled receipt entries and verified all eight SHA-256 hashes and byte counts against the manifest. The manifest marks the planted-control receipt family m3_control_s1..s7.json absent. Sweep JSONs report no seven-product cover. The bundled REPORT.md instead contains an unrelated ZKGolf V2 external-methods report, matching the manifest's unrelated source path.",
+      "limitation": "Hash agreement confirms integrity relative to that manifest, not correctness or completeness of the mathematics. The pack does not include the missing planted controls or a full enumeration-source replay; symmetry.py alone is not the sweep implementation. The mislabeled REPORT.md cannot be treated as the promised GF(16) proof section. No downloaded program was executed."
+    },
+    {
+      "url": "https://slopdealer.com/research/papers/mf-165/",
+      "title": "MF-165 author entry: Equality of multiplicative and quadratic complexity for 3-spaces on at most 5 variables",
+      "version_or_section": "Published and last reviewed September 4, 2026; Result, Method, Discussion, Attribution",
+      "verified_fact": "The author claims MC equals quadratic MC for three-dimensional quadratic output spaces on at most five inputs. The method description explicitly includes reaching circuits with cubic or quartic intermediate gates, then compares the attainable quadratic output spaces. It also reports a four-variable three-space quadratic-complexity-four phenomenon.",
+      "limitation": "This author-posted finite enumeration was not independently replayed here. Equality of the optimal costs for an output space does not identify or preserve every circuit's intermediate wire space. A three-dimensional quadratic output space on at most five inputs is not the full eight-input GF(16) target. Its priority audit is explicitly incomplete."
+    },
+    {
+      "url": "https://arxiv.org/html/2608.30238v1",
+      "title": "Morse, Unrestricted Boolean Multiplicative Complexity of Four-Term Binary Polynomial Multiplication",
+      "version_or_section": "arXiv:2608.30238v1, August 31, 2026; abstract, Sections 2, 3.2, 5, and 9; formalization statement",
+      "verified_fact": "The author states unrestricted complexity nine for the eight-input, seven-output unreduced polynomial product. Its flag viewpoint, Boolean idempotence, and explicit first-entry replacement lemma are relevant comparison points: replacement requires equality of the adjoining wire spans. The purely quadratic-prefix proof uses special rational-place directions of the polynomial target.",
+      "limitation": "The reduced four-output GF(16) map has different target geometry and no automatic lower-bound transfer from the unreduced product. Its first-entry replacement applies when a target has a direct one-AND realization, not an arbitrary two-AND rank-four scalar replacing a three-gate prefix. The Lean build, axiom audit, and immutable release were not executed in this task."
+    }
+  ],
+  "inaccessible_sources": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/0304397592902358",
+      "title": "Mirwald-Schnorr, The multiplicative complexity of quadratic Boolean forms (1992)",
+      "observed_access": "Direct publisher fetch returned HTTP 403 on October 25, 2026.",
+      "limitation": "No newly verified strong wire-preserving theorem is attributed to the uninspected original. Later primary papers support only the specific scalar/two-output statements recorded above."
+    }
+  ],
+  "decision": {
+    "action": "continue",
+    "rationale": "The bounded primary-source search supplies known scalar classifications and important model distinctions, but no inspected theorem closes the exact full-wire-space prefix question. Continue with an independently checked finite inventory of the actual r2=4,r3=4 gate states and every rank-four quadratic mark, rather than reproducing the already known scalar optimum. Preserve affine shifts, old-wire offsets, nonlinear intermediates, and coordinate transport; a scalar-equivalent replacement alone is insufficient. Neither this search absence nor the proposed inventory establishes novelty or a global GF(16) lower bound."
+  }
+}

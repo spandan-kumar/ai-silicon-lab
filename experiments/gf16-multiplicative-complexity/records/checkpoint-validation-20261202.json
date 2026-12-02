@@ -1,0 +1,638 @@
+{
+  "schema_version": 1,
+  "record_type": "experiment-run",
+  "run_id": "checkpoint-validation-20261202",
+  "experiment_id": "gf16-multiplicative-complexity",
+  "experiment_revision": 1,
+  "status": "pass",
+  "measurement_status": "mixed",
+  "agent": {
+    "model": {
+      "provider": "OpenAI",
+      "display_name": "Codex",
+      "canonical_id": null,
+      "identity_status": "alias-only"
+    },
+    "harness": {
+      "name": "Codex desktop",
+      "version": null
+    },
+    "reasoning": {
+      "effort": null,
+      "mode": null
+    },
+    "goal_sha256": "cc2e3189619fa89e5eb8786471e0d49e347279a7021ecc51540b3aa6592fa0c1",
+    "instruction_hashes": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "c4b62df7ec10112228a0891adc6d6f8167c8601f772ba262a9ea962bd7281478"
+      },
+      {
+        "path": "experiments/registry.json",
+        "sha256": "989fb1d589d766f37b91860464d01eec30ef24d52c8473be66feb2801261de14"
+      },
+      {
+        "path": "experiments/gf16-multiplicative-complexity/PLAN.md",
+        "sha256": "c0f2f5189c8ecf2dbc3bac14dec4689d44bfb037cd25daf7d0d4989a7bdfbe8d"
+      }
+    ],
+    "subagents": [
+      {
+        "name": "/root/checkpoint_inventory",
+        "parent": "/root",
+        "model": {
+          "provider": "OpenAI",
+          "display_name": "Codex",
+          "canonical_id": null,
+          "identity_status": "alias-only"
+        },
+        "usage": null,
+        "cost": null
+      }
+    ],
+    "notes": "No per-attempt canonical model/harness/reasoning/usage/cost telemetry exposed. Same-team independent algorithms, not external review."
+  },
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "source": "unavailable"
+  },
+  "time": {
+    "agent_wall_seconds": null,
+    "human_seconds": null,
+    "build_seconds": null,
+    "simulation_seconds": null,
+    "hardware_seconds": null,
+    "software_audit_seconds": 17.910935207968578,
+    "source": "mixed",
+    "notes": "Actual command wall times retained; other telemetry unavailable."
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "rate_date": null,
+    "source": "unavailable"
+  },
+  "execution": {
+    "candidate_commit": null,
+    "base_commit": "eb731aa53fecadd3c3d0e5d6fb499bf07bd56771",
+    "source_note": "Precommit December checkpoint: October sources and exact uncommitted research files captured; source and asset digests retained. No invented new native scans.",
+    "python_version": "Python 3.14.7",
+    "actual_stage_receipts": {
+      "scalar-producer": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 0.32700375001877546,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:45.027498+00:00",
+        "sha256": {
+          "census.json": "274391dc35c6b4ec3e66e3db8c2c139c366c96923183dc030cf528f29ad199bb",
+          "frontier.json": "72ee4ef97f697a43668bb4fdb66f4c5885c6719f5ff4934672efc100e8d53288",
+          "frontier.tsv": "9094d31d02716f51f5b52276a1e681a14c55e587eaea05c2ac36984b1bb3d4fa",
+          "stdout.log": "915a5f53b2122ae4909daa4a3fac3faec4f01569e294a28ba44443fc0c815b30",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "964da5e340ba81135c4b7d475a6e27af5559b37500df5525b1e81c96c063a9ec"
+        }
+      },
+      "scalar-independent": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 1.4863191251643002,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:46.518134+00:00",
+        "sha256": {
+          "census.json": "18c57ce801eb69303d7860c0d13448dff03e2dba1d56fbf12d8ba88da6dd3365",
+          "frontier.json": "cb0713804c12c7978f99ba7c5d12d3b21f7a39bee08d3a608353988e03f86372",
+          "frontier.tsv": "59e316a2bffa79efb50483f98b82a3b23b1f9c89fc7b670cec450be4a7a0d695",
+          "stdout.log": "37aa74175382542d99e64031e874eb6ce544c10e0695e2551374c555bad3657d",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "5a7007e092a83ebe586c79a7e145d70e0f2e609f2ace9a5442b0d48eadcfd662"
+        }
+      },
+      "pair-producer": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 1.5524330828338861,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:48.074897+00:00",
+        "sha256": {
+          "pairs.jsonl": "6bd3487362aa25666f50f3670b0e4becb07e350605c5778bbd37db8dee587e9f",
+          "pairs.jsonl.summary.json": "9bef19f51625e13a9983bc3a27a1e009ce1f6ce3cd018d925426241aa4995266",
+          "stdout.log": "dc4dd49ba1b589909cb22b932530294cd1abb6d40f3f32d1aa925848b4e0a9b5",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "9115030e7aa658d5f39ee0e400139f4b854cd39dc9f23f8309b7717336bd6e2d"
+        }
+      },
+      "pair-independent": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 2.4112028339877725,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:50.489797+00:00",
+        "sha256": {
+          "pairs.jsonl": "48d0010ffd2d54914382687cb6224990a106c1785d7d9b85707ef79df01e3ce3",
+          "stdout.log": "d3011c3228c4d2d886d1d5412ac86cfb5d8366ca561d4225a93fc2797a5c5525",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "1add83894e8fe7fdbc621ccd14637001246a5ba4e89d67709fcd4cf27ef4985e"
+        }
+      },
+      "every-case-audit": {
+        "status": "pass",
+        "exit_code": 0,
+        "wall_seconds": 0.17017987510189414,
+        "time_kind": "software",
+        "signals": [],
+        "finished": "2026-10-25T06:57:50.663554+00:00",
+        "sha256": {
+          "comparison.json": "d4de529d285caa7b8384cbcde12ea7dddf3364081b0df53801f9a0f2d0ab1a72",
+          "stdout.log": "be9332a6f96dc1ef224d71a4e487d60cf59be8afd78be36ebde10e8e62b8c89f",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "launch.json": "64787857fb298ef99f7db9df73b532dd276d7f8a3c6fcbfe49e94f18739b63c9"
+        }
+      }
+    },
+    "additional_commands": {
+      "producer-census": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/enumerate_rank4_three_gate_prefixes.py",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/producer-census.json",
+          "--frontier-out",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.30398645903915167
+      },
+      "archive-create": {
+        "argv": [
+          "python3",
+          "tools/artifact_bundle.py",
+          "create",
+          "--root",
+          ".",
+          "--manifest",
+          "runs/gf16-rank4-prefix-20261025/bundle-source.json",
+          "--out",
+          ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.13315687514841557
+      },
+      "schema": {
+        "argv": [
+          "./tools/experiment",
+          "validate-run",
+          "experiments/gf16-multiplicative-complexity/records/rank4-prefix-completed-20261025.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.08979724999517202
+      },
+      "analytic-peel-controls": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/verify_rank3_two_gate_peel.py",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/analytic-peel-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.4724272908642888
+      },
+      "pair-regressions": {
+        "argv": [
+          "python3",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_frontier_pair_comparison.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.28338395804166794
+      },
+      "pair-producer": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.tsv",
+          "runs/gf16-rank4-prefix-20261025/pair-producer.jsonl"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.491153874900192
+      },
+      "controls-producer": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+          "--self-test",
+          "runs/gf16-rank4-prefix-20261025/producer-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.03223320795223117
+      },
+      "unit-regressions": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 3.801018209196627
+      },
+      "archive-verify": {
+        "argv": [
+          "python3",
+          "tools/artifact_bundle.py",
+          "verify",
+          ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.0793715831823647
+      },
+      "pair-independent": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.tsv",
+          "runs/gf16-rank4-prefix-20261025/pair-independent.jsonl"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 2.334761541802436
+      },
+      "independent-analytic-controls": {
+        "argv": [
+          "python3",
+          "-B",
+          "runs/gf16-rank4-review-controls-20261025/check_reduction_controls.py",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/independent-analytic-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.08540274994447827
+      },
+      "controls-independent": {
+        "argv": [
+          "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+          "--controls",
+          "runs/gf16-rank4-prefix-20261025/independent-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.02439941605553031
+      },
+      "protected-lab": {
+        "argv": [
+          "./lab/status"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.412429417017847
+      },
+      "complete-campaign": {
+        "argv": [
+          "python3",
+          "tools/campaign.py",
+          "run",
+          "--recipe",
+          "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          "runs/gf16-rank4-prefix-campaign-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.254031749907881
+      },
+      "pair-comparison": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/compare_norm_frontier_pair_scans.py",
+          "--input",
+          "runs/gf16-rank4-prefix-20261025/producer-frontier.json",
+          "--producer",
+          "runs/gf16-rank4-prefix-20261025/pair-producer.jsonl",
+          "--independent",
+          "runs/gf16-rank4-prefix-20261025/pair-independent.jsonl",
+          "--out",
+          "runs/gf16-rank4-prefix-20261025/pair-comparison.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.10120166605338454
+      },
+      "linked-state": {
+        "argv": [
+          "python3",
+          "tools/campaign.py",
+          "status",
+          "--recipe",
+          "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          "runs/gf16-rank4-prefix-campaign-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.08768758364021778
+      },
+      "archive-replayed-state": {
+        "argv": [
+          "python3",
+          ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+          "status",
+          "--root",
+          ".aisl/restores/gf16-rank4-prefix-20261025",
+          "--recipe",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.09617729065939784
+      },
+      "archive-replay-resume": {
+        "argv": [
+          "python3",
+          ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+          "run",
+          "--root",
+          ".aisl/restores/gf16-rank4-prefix-20261025",
+          "--recipe",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 5.769732707645744
+      },
+      "archive-restore": {
+        "argv": [
+          "python3",
+          "tools/artifact_bundle.py",
+          "restore",
+          ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz",
+          "--dest",
+          ".aisl/restores/gf16-rank4-prefix-20261025"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.0872953343205154
+      },
+      "archive-replay": {
+        "argv": [
+          "python3",
+          ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+          "run",
+          "--root",
+          ".aisl/restores/gf16-rank4-prefix-20261025",
+          "--recipe",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+          "--record",
+          ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+          "--run-dir",
+          ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+          "--as-of",
+          "2026-10-25"
+        ],
+        "exit_code": 1,
+        "wall_seconds": 1.9732061671093106
+      }
+    },
+    "commands": {
+      "schema": {
+        "argv": [
+          "./tools/experiment",
+          "check"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.19595583295449615,
+        "stdout_sha256": "b910f9af288643a6f0f579293a1d951c2f6e20938be309db186be7959f5ebfb7",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "peel-controls": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/verify_rank3_two_gate_peel.py",
+          "--out",
+          "runs/checkpoint-20261202/peel-controls.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.25233545794617385,
+        "stdout_sha256": "5baf15bfd2e678c8dc01161abceb191de1c399c4156da7f2c8512e1e5934a3d1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "rank4-census": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/verify_rank4_three_gate_prefixes.py",
+          "--producer-inventory",
+          "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/census.json",
+          "--producer-frontier",
+          "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/frontier.json",
+          "--out",
+          "runs/checkpoint-20261202/rank4-census.json",
+          "--frontier-out",
+          "runs/checkpoint-20261202/rank4-frontier.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.7381885839859024,
+        "stdout_sha256": "84eeb083ecd6d9bb4865869ac99b18b2b3f1d3ca4f956e0cdeb5a246c9c9bcf1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "archive-tests-fixed": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_artifact_bundle.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.06325300002936274,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "8a58f9a8f6a9f03c49e8434527eba55c9d4ec4073a0fbe0c71942a10afe6a9c4"
+      },
+      "full-audit": {
+        "argv": [
+          "python3",
+          "-B",
+          "workspace/aes-256-gcm/tools/finalize_frontier_campaign.py",
+          "--campaign",
+          "experiments/gf16-multiplicative-complexity/campaigns/frontier-pairs.json",
+          "--out",
+          "runs/checkpoint-20261202/full-comparison.json"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 17.910935207968578,
+        "stdout_sha256": "f13ac4a39edd8c136c9608af082cc97cfaec18acde7df4ecbb7bde2c1c6fcba2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.9300462499959394,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "6bf025d9a81fb0ecb838e6c7a13b99db885f0500f8780148099c1092283a9e4f"
+      },
+      "two-and-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_two_and*.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.7573083749739453,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "0fb1eb6b1b920a7463d7293656c354cd100fe97efed3a637247db9ed965d2513"
+      },
+      "restore-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_restore_checkpoint.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.18720858404412866,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "88f70a02566e257c3003ef3686819afac09f0b8477805f037c3fd48b5a0fcde6"
+      },
+      "protected-lab": {
+        "argv": [
+          "./lab/status"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 6.398184207966551,
+        "stdout_sha256": "0f63bded82e1fde28a2ef01ae6a2089623284cbb4b987fd68dec0059211391c1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "pair-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_frontier_pair_comparison.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.12557583395391703,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "a45849a51c9f2b45b577c56ca3baf3449fc7a3a4292036f921ac474f955eaf29"
+      },
+      "stage-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_sbox_stage_splice.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 0.7432104999898002,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "f27c06e1d3a594382c78d7f74a4dcde732d13b4a4741505df4e88ae617ee0801"
+      },
+      "finalizer-tests": {
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "workspace/aes-256-gcm/tools",
+          "-p",
+          "test_frontier_finalization.py",
+          "-v"
+        ],
+        "exit_code": 0,
+        "wall_seconds": 1.2846433749655262,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "3f8ed35a13bf7c3e9cc4ecd588f85381d712baa825fab7ab56f81db27a836208"
+      }
+    }
+  },
+  "result": {
+    "status": "checkpoint-validation-pass",
+    "scientific_pins_rehashed": 73,
+    "historical_seals_rechecked": 2,
+    "fresh_full_audit_counts_agree": true,
+    "fresh_scalar_census_and_algebra_controls_pass": true,
+    "prior_art_freshness": "October ledgers remain historical; not considered fresh December campaign gates.",
+    "global_solution": false,
+    "novelty": "unverified",
+    "physical_metrics": null
+  },
+  "evidence": [
+    {
+      "kind": "recovery",
+      "path": "RESUME.md",
+      "description": "Current research question, actual remainder and recovery entry point."
+    },
+    {
+      "kind": "assets",
+      "path": "experiments/gf16-multiplicative-complexity/records/checkpoint-assets-20261202.json",
+      "description": "Hash-pinned release assets; publication state verified separately."
+    }
+  ]
+}

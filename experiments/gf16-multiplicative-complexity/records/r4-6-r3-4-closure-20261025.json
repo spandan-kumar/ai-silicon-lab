@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "experiment_id": "gf16-multiplicative-complexity",
+  "experiment_revision": 1,
+  "status": "same-team-reviewed-conditional-branch-exclusion",
+  "branch": {
+    "r4": 6,
+    "r3": 4
+  },
+  "covered_r2": [
+    2,
+    3,
+    4
+  ],
+  "algebra": {
+    "r2_2": "Two-variable W2 is quadratic; the two-fresh quadratic decoder forces quadratic third wire.",
+    "r2_3": "Full W2 affine-translation normal form ab,abz. Affine fresh factor gives W3=span(ab,abz,ell*w); rank4 scalar forces ab+ell*w. Reorder all five actual products preserving W5 and make Q available by four.",
+    "r2_4": "Complete four-topology census, all nonzero factor pairs and old offsets, exact full-space dedup and union of scalar marks; independent complete necessary-pair scans all negative."
+  },
+  "mathematical_dependencies": [
+    {
+      "path": "experiments/gf16-multiplicative-complexity/R4_6_R3_4_REDUCTION_REVIEW.md",
+      "sha256": "cccda8ce51c21a0bfd852328c3f8da78f70055e6752e82a4454bd16d08238cd9",
+      "bytes": 14600
+    },
+    {
+      "path": "experiments/aes-256-gcm/GF16_EARLY_SCALAR_BOUND.md",
+      "sha256": "341f17f5d97e859fc35a1d9d35dbe8ab364e380ea8e3f2ee492ffdf4b23d9dec",
+      "bytes": 9678
+    },
+    {
+      "path": "experiments/aes-256-gcm/GF16_FIVE_GATE_INPUT_NORMAL_FORM.md",
+      "sha256": "13deebeb9d2071ffbd4eb3fa9fe2af1f5299d8212d6d048ca4efb3829306f8bd",
+      "bytes": 11200
+    },
+    {
+      "path": "experiments/aes-256-gcm/GF16_QUINTIC_PREFIX_BOUND.md",
+      "sha256": "c17dd2e67edee91b3e58cb5649f77f41b96a7d52770aeaf73a061d46affa801e",
+      "bytes": 12674
+    },
+    {
+      "path": "experiments/aes-256-gcm/GF16_QUARTIC_PREFIX_FRONTIER.md",
+      "sha256": "6429025d1d79b78f00d4b32bf7445f7b47a070c3c10ff819c9d646528d4a7f42",
+      "bytes": 19639
+    },
+    {
+      "path": "workspace/aes-256-gcm/tools/verify_rank3_two_gate_peel.py",
+      "sha256": "3120eb0fa6c9200c33b75e2dcc7b2640058ae16ae9a6feaa5ac6465d9cd36257",
+      "bytes": 8280
+    },
+    {
+      "path": "runs/gf16-rank4-review-controls-20261025/check_reduction_controls.py",
+      "sha256": "4669a5d255a80ae88e82103270de727d3c187ccdefc4700a7e802d3ced57375f",
+      "bytes": 5232
+    }
+  ],
+  "analytic_controls": [
+    {
+      "path": "runs/gf16-rank4-prefix-20261025/analytic-peel-controls.json",
+      "sha256": "ef54efa6f9f8fbc1b8f6249edbfd1cecd4c1d5c1092203fa0e3fa783243d2b29",
+      "bytes": 1004
+    },
+    {
+      "path": "runs/gf16-rank4-prefix-20261025/independent-analytic-controls.json",
+      "sha256": "733a345d38de162ae621fa94673f92dddf3fd8e60e0f58ed98b1ae9cde7ced9a",
+      "bytes": 502
+    }
+  ],
+  "analytic_control_reports": [
+    {
+      "argv": [
+        "workspace/aes-256-gcm/tools/verify_rank3_two_gate_peel.py",
+        "--out",
+        "runs/gf16-rank4-prefix-20261025/analytic-peel-controls.json"
+      ],
+      "experiment_id": "gf16-multiplicative-complexity",
+      "experiment_revision": 1,
+      "independence": "Standalone truth-table/Mobius code; reviewed algebra remains a separate mathematical dependency, not external review or formalization.",
+      "nonlinear_r2_4_counterexample_truth_rows": 16,
+      "r2_3_W2_translation_controls": 9216,
+      "r2_3_full_256_row_W5_reorders": 512,
+      "r2_3_rank4_decoders": 512,
+      "r2_3_third_product_cases": 1024,
+      "scope": "Normalized r2=2/r2=3 algebraic identities and full W5 reorder controls only; no global GF16 lower bound or priority claim.",
+      "software_wall_seconds": 0.40749699994921684,
+      "source_sha256": "8c468a67a5198b7a0fd8b42e861c2f9fb9a043d81f9c2c24e86c31c63a0bed33",
+      "status": "pass",
+      "two_fresh_product_decoder_cases": 512,
+      "two_fresh_quadratic_decoders": 128,
+      "two_fresh_rank4_decoders": 64
+    },
+    {
+      "status": "pass",
+      "nonquadratic_rank3_second_gate_variants_with_constants": 384,
+      "all_normalized_by_ab_translations_and_old_space_corrections": true,
+      "canonical_r2_3_third_gate_W3_checks": 28,
+      "rank4_scalar_hits": 16,
+      "scope": "Finite three/four-input controls for reviewed analytic normalization only; not global coverage or a pair-continuation result",
+      "source_sha256": "4669a5d255a80ae88e82103270de727d3c187ccdefc4700a7e802d3ced57375f",
+      "algorithm_seconds": 0.010743749793618917
+    }
+  ],
+  "numerical_result": {
+    "path": "experiments/gf16-multiplicative-complexity/records/rank4-prefix-result-20261025.json",
+    "sha256": "294a303669d030ba830a005163ff3eb30c7efe603fc965b3322f08d8a39ec5f3",
+    "bytes": 16205
+  },
+  "actual_command_records": {
+    "producer-census": {
+      "argv": [
+        "python3",
+        "-B",
+        "workspace/aes-256-gcm/tools/enumerate_rank4_three_gate_prefixes.py",
+        "--out",
+        "runs/gf16-rank4-prefix-20261025/producer-census.json",
+        "--frontier-out",
+        "runs/gf16-rank4-prefix-20261025/producer-frontier.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.30398645903915167
+    },
+    "archive-create": {
+      "argv": [
+        "python3",
+        "tools/artifact_bundle.py",
+        "create",
+        "--root",
+        ".",
+        "--manifest",
+        "runs/gf16-rank4-prefix-20261025/bundle-source.json",
+        "--out",
+        ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.13315687514841557
+    },
+    "schema": {
+      "argv": [
+        "./tools/experiment",
+        "validate-run",
+        "experiments/gf16-multiplicative-complexity/records/rank4-prefix-completed-20261025.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.08979724999517202
+    },
+    "analytic-peel-controls": {
+      "argv": [
+        "python3",
+        "-B",
+        "workspace/aes-256-gcm/tools/verify_rank3_two_gate_peel.py",
+        "--out",
+        "runs/gf16-rank4-prefix-20261025/analytic-peel-controls.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.4724272908642888
+    },
+    "pair-regressions": {
+      "argv": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "workspace/aes-256-gcm/tools",
+        "-p",
+        "test_frontier_pair_comparison.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.28338395804166794
+    },
+    "pair-producer": {
+      "argv": [
+        "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+        "runs/gf16-rank4-prefix-20261025/producer-frontier.tsv",
+        "runs/gf16-rank4-prefix-20261025/pair-producer.jsonl"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 1.491153874900192
+    },
+    "controls-producer": {
+      "argv": [
+        "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+        "--self-test",
+        "runs/gf16-rank4-prefix-20261025/producer-controls.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.03223320795223117
+    },
+    "unit-regressions": {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 3.801018209196627
+    },
+    "archive-verify": {
+      "argv": [
+        "python3",
+        "tools/artifact_bundle.py",
+        "verify",
+        ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0793715831823647
+    },
+    "pair-independent": {
+      "argv": [
+        "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+        "runs/gf16-rank4-prefix-20261025/producer-frontier.tsv",
+        "runs/gf16-rank4-prefix-20261025/pair-independent.jsonl"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 2.334761541802436
+    },
+    "independent-analytic-controls": {
+      "argv": [
+        "python3",
+        "-B",
+        "runs/gf16-rank4-review-controls-20261025/check_reduction_controls.py",
+        "--out",
+        "runs/gf16-rank4-prefix-20261025/independent-analytic-controls.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.08540274994447827
+    },
+    "controls-independent": {
+      "argv": [
+        "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+        "--controls",
+        "runs/gf16-rank4-prefix-20261025/independent-controls.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.02439941605553031
+    },
+    "protected-lab": {
+      "argv": [
+        "./lab/status"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 6.412429417017847
+    },
+    "complete-campaign": {
+      "argv": [
+        "python3",
+        "tools/campaign.py",
+        "run",
+        "--recipe",
+        "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+        "--record",
+        "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+        "--run-dir",
+        "runs/gf16-rank4-prefix-campaign-20261025",
+        "--as-of",
+        "2026-10-25"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 6.254031749907881
+    },
+    "pair-comparison": {
+      "argv": [
+        "python3",
+        "-B",
+        "workspace/aes-256-gcm/tools/compare_norm_frontier_pair_scans.py",
+        "--input",
+        "runs/gf16-rank4-prefix-20261025/producer-frontier.json",
+        "--producer",
+        "runs/gf16-rank4-prefix-20261025/pair-producer.jsonl",
+        "--independent",
+        "runs/gf16-rank4-prefix-20261025/pair-independent.jsonl",
+        "--out",
+        "runs/gf16-rank4-prefix-20261025/pair-comparison.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.10120166605338454
+    },
+    "linked-state": {
+      "argv": [
+        "python3",
+        "tools/campaign.py",
+        "status",
+        "--recipe",
+        "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+        "--record",
+        "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+        "--run-dir",
+        "runs/gf16-rank4-prefix-campaign-20261025",
+        "--as-of",
+        "2026-10-25"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.08768758364021778
+    },
+    "archive-replayed-state": {
+      "argv": [
+        "python3",
+        ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+        "status",
+        "--root",
+        ".aisl/restores/gf16-rank4-prefix-20261025",
+        "--recipe",
+        ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+        "--record",
+        ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+        "--run-dir",
+        ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+        "--as-of",
+        "2026-10-25"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.09617729065939784
+    },
+    "archive-replay-resume": {
+      "argv": [
+        "python3",
+        ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+        "run",
+        "--root",
+        ".aisl/restores/gf16-rank4-prefix-20261025",
+        "--recipe",
+        ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+        "--record",
+        ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+        "--run-dir",
+        ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+        "--as-of",
+        "2026-10-25"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 5.769732707645744
+    },
+    "archive-restore": {
+      "argv": [
+        "python3",
+        "tools/artifact_bundle.py",
+        "restore",
+        ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz",
+        "--dest",
+        ".aisl/restores/gf16-rank4-prefix-20261025"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0872953343205154
+    },
+    "archive-replay": {
+      "argv": [
+        "python3",
+        ".aisl/restores/gf16-rank4-prefix-20261025/tools/campaign.py",
+        "run",
+        "--root",
+        ".aisl/restores/gf16-rank4-prefix-20261025",
+        "--recipe",
+        ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+        "--record",
+        ".aisl/restores/gf16-rank4-prefix-20261025/experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+        "--run-dir",
+        ".aisl/restores/gf16-rank4-prefix-20261025/runs/replay-20261025",
+        "--as-of",
+        "2026-10-25"
+      ],
+      "exit_code": 1,
+      "wall_seconds": 1.9732061671093106
+    }
+  },
+  "same_team_reviewers": [
+    "/root",
+    "/root/rank4_prefix_reduction",
+    "/root/rank4_skeptical_review"
+  ],
+  "archive": {
+    "path": ".aisl/archives/gf16-rank4-prefix-20261025.tar.gz",
+    "sha256": "3da28abbaaacc472f341ea3573e4eb1f9f65ae39befe2097476e825ece89225c",
+    "bytes": 143162,
+    "raw_manifest": {
+      "schema_version": 1,
+      "campaign_id": "gf16-rank4-prefix-campaign-20261025",
+      "files": [
+        "experiments/gf16-multiplicative-complexity/PLAN.md",
+        "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+        "experiments/gf16-multiplicative-complexity/experiment.json",
+        "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+        "experiments/gf16-multiplicative-complexity/research/rank4-prefix-20261025.json",
+        "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_norm_frontier_pairs.cpp",
+        "runs/aes-norm-frontier-pairs-20261022/independent/full-v1/verify_pairs",
+        "runs/aes-norm-frontier-pairs-20261022/scan_norm_frontier_pairs-pilot.cpp",
+        "runs/aes-norm-frontier-pairs-20261022/scan_pairs_pilot",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/comparison.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/launch.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/receipt.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/stderr.log",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/every-case-audit/0001/stdout.log",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/launch.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/pairs.jsonl",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/receipt.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/stderr.log",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-independent/0001/stdout.log",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/launch.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/pairs.jsonl",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/pairs.jsonl.summary.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/receipt.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/stderr.log",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/pair-producer/0001/stdout.log",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/census.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/frontier.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/frontier.tsv",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/launch.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/receipt.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/stderr.log",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-independent/0001/stdout.log",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/census.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/frontier.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/frontier.tsv",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/launch.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/receipt.json",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/stderr.log",
+        "runs/gf16-rank4-prefix-campaign-20261025/attempts/scalar-producer/0001/stdout.log",
+        "tools/campaign.py",
+        "tools/experiment_registry.py",
+        "workspace/aes-256-gcm/tools/compare_norm_frontier_pair_scans.py",
+        "workspace/aes-256-gcm/tools/enumerate_rank4_three_gate_prefixes.py",
+        "workspace/aes-256-gcm/tools/run_rank4_frontier_stage.py",
+        "workspace/aes-256-gcm/tools/verify_norm_frontier_pairs.py",
+        "workspace/aes-256-gcm/tools/verify_rank4_three_gate_prefixes.py"
+      ],
+      "replay_argv": [
+        "python3",
+        "tools/campaign.py",
+        "run",
+        "--recipe",
+        "experiments/gf16-multiplicative-complexity/campaigns/rank4-prefix-20261025.json",
+        "--record",
+        "experiments/gf16-multiplicative-complexity/records/rank4-prefix-attempt-20261025.json",
+        "--run-dir",
+        "runs/rank4-fresh-replay",
+        "--as-of",
+        "2026-10-25"
+      ]
+    },
+    "restored_replay_status": "pass",
+    "restored_counters_match": true,
+    "uploaded": false,
+    "initial_failure_retained": "Restoration intentionally strips execute permissions. First replay failed PermissionError at pair-producer, exit1. Reviewed binaries were explicitly chmod u+x, then same failed run resumed in a fresh stage attempt and every-case audit passed."
+  },
+  "remaining": [
+    "r4=6,r3=5",
+    "r4=7",
+    "Full dependency-tree reconciliation",
+    "Global unrestricted field solution and novelty review",
+    "Actual hardware consequence if mathematical result warrants one"
+  ],
+  "global_eight_AND_exclusion": false,
+  "improved_AES": false,
+  "world_first_established": false,
+  "physical_metrics": null,
+  "external_peer_review": false,
+  "proof_assistant_verified": false,
+  "previous_goal_turn_classification": "progress",
+  "notes": "Current goal made more true by one additional conditional branch exclusion, not declared complete or redefined."
+}
