@@ -1,0 +1,14 @@
+{
+ "schema_version":1,"experiment_id":"protocol-forge","revision":1,
+ "title":"Learn and replay timed wire transducers","domain":"programmable-protocol-asic","status":"in-progress",
+ "objective":"Can constant-time pulse-response hardware execute previously unseen, inferred stateful protocols under overlapping deadlines?",
+ "scope":{"baseline":"Loom 2aa19973b5d4165ede327b79b4943e6e405f0ceb","target":"IHP CMOS5L 8x4, 40 MHz design target","limit":"Digital functional simulations and synthesis. No physical claims."},
+ "design_space":{"open":true,"boundary":"Host may learn and compile before the run. Only loaded RTL reacts thereafter."},
+ "workloads":[{"id":"width-response","role":"differential","source":"PLAN.md"},{"id":"peer-challenges","role":"counterexamples","source":"workspace/protocol-forge/attacks"}],
+ "correctness":{"oracle":"Sample-exact comparison against a chronological reference and an independent replay. Compare output enables. Fail on X."},
+ "metrics":[{"id":"exact-pin-traces"},{"id":"mapped-area-um2"},{"id":"configuration-length"},{"id":"training-queries"}],
+ "gates":[{"id":"pin-agreement"},{"id":"synthesis"},{"id":"independent-audit"},{"id":"future-tt-signoff"}],
+ "phases":[{"id":"baseline"},{"id":"design"},{"id":"peer-review"},{"id":"replay"}],
+ "provenance_requirements":["source and evidence hashes","agent and candidate attribution","explicit unknown telemetry"],
+ "research":[{"title":"Jane Street competition","url":"https://tinytapeout.com/competitions/jane-street-tt-protocol-emulator/","fact":"Post-fabrication programmability, examples and a passing TT layout are required for an entry."}]
+}

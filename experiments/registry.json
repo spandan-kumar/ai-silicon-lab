@@ -16,6 +16,13 @@
       "path": "aes-256-gcm/experiment.json",
       "status": "specified",
       "kind": "cryptographic-accelerator"
+    },
+    {
+      "experiment_id": "protocol-forge",
+      "title": "Learn and replay timed wire transducers",
+      "path": "protocol-forge/experiment.json",
+      "status": "in-progress",
+      "kind": "programmable-protocol-asic"
     }
   ]
 }
