@@ -121,8 +121,10 @@ class ExperimentRegistryTests(unittest.TestCase):
         self.assertTrue(validate_manifest(manifest, path))
         registry = load_json(EXPERIMENTS_DIR / "registry.json")
         registry["schema_version"] = True
-        with patch("experiment_registry.load_json", side_effect=[registry, manifest,
-                   load_json(EXPERIMENTS_DIR / "aes-256-gcm" / "experiment.json")]):
+        def load_with_bad_registry(path):
+            return registry if path == EXPERIMENTS_DIR / "registry.json" else load_json(path)
+
+        with patch("experiment_registry.load_json", side_effect=load_with_bad_registry):
             _, issues = load_registry()
         self.assertTrue(any("registry.json: schema_version" in issue for issue in issues))
 

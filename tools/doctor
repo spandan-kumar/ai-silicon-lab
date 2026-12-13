@@ -1,0 +1,9 @@
+#!/bin/sh
+# Execute the protected status checks with a modern dialect for Verilator.
+set -eu
+cd "$(dirname "$0")/.."
+case " ${CXXFLAGS:-} " in
+    *" -std="*) ;;
+    *) export CXXFLAGS="${CXXFLAGS:-} -std=c++17" ;;
+esac
+exec ./lab/status "$@"
