@@ -1,0 +1,7 @@
+# Discovering a Mealy machine through resets
+
+Call `audit.refine(machine.Learner(query))`. A query gets a list of widths and returns one [mask, delay, duration] for each. The adapter in ../guard.py recovers these from nonoverlapping responses at the pins. Start with state zero. Each state is represented by an access word from reset and classified by the observable responses to a growing set of suffixes. Distinguishing two prefixes adds a discriminator. A ninth separated state exceeds the configured limit. The search checks all ordered pairs from reset and selected longer words. It has no general equivalence oracle.
+
+The audit step is essential. The frozen algorithm at 8c45cb1 sometimes asks a question during bisection and then forgets to check its answer. In test_audit.py this creates a four-state hypothesis that fails on [1,2,2] despite already seeing that prefix. The wrapper replays the retained prefix tree, makes the mismatching residual a global discriminator and checks again. For the regression, 1,430 additional queries recover seven states and product equivalence. The wrapper still cannot distinguish targets that agree on every query.
+
+From this directory run `python3 -m unittest discover` and `python3 cost.py`. The hidden-key example in cost.py explicitly receives an oracle word in a second demonstration. That local example is separate from the twenty scored red devices.

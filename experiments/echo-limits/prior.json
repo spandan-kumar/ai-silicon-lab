@@ -1,0 +1,11 @@
+{
+ "schema_version":1,
+ "claim":"An independent finite challenge refutes 16 of 17 incorrect baseline acceptances on 20 designed devices. Eight memory teachers have product-equivalent recovered models that run on two separate RTL and mapped implementations. One hidden prefix still escapes.",
+ "novelty_status":"unverified",
+ "reviewed_on":"2026-12-13",
+ "searches":[{"query":"active learning Mealy machines counterexample handling distinguishing suffixes Rivest Schapire W method Aarts Mealy testing conformance","date":"2026-12-13"}],
+ "sources":[
+   {"url":"https://proceedings.mlr.press/v21/aarts12a/aarts12a.pdf","title":"Aarts et al., Learning and Testing the Bounded Retransmission Protocol","verified_fact":"An inferred model can be checked against a reference model or used to drive conformance tests.","limitation":"No completeness guarantee for our discovery probes or timing model."},
+   {"url":"https://tinytapeout.com/competitions/jane-street-tt-protocol-emulator/","title":"Tiny Tapeout competition","verified_fact":"The competition concerns a programmable protocol emulator with supporting software.","limitation":"Standalone synthesis does not validate a full entry."}],
+ "decision":{"action":"continue","rationale":"Evaluate evidence of failure and recovery. Treat learner techniques and transition compression as research implementations without claiming invention."}
+}
