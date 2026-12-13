@@ -34,6 +34,12 @@ jobs:
           python3 workspace/protocol-forge/portable.py
           python3 -m unittest discover -s workspace/protocol-forge -p test_audit.py
           python3 -m unittest discover -s workspace/protocol-forge/learner -p test_learn.py
+      - name: Verify Echo limits and exercise inference regressions
+        run: |
+          ./tools/experiment validate-run experiments/echo-limits/records/result.json --verify-evidence
+          python3 workspace/echo-limits/verify.py
+          python3 -m unittest discover -s workspace/echo-limits -p test_checkpoint.py
+          python3 -m unittest discover -s workspace/echo-limits/infer
   wire-tests:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -50,3 +56,9 @@ jobs:
           python3 teach.py specimen ribbon
           python3 ledger/peer_check.py
           python3 ribbon/peer.py
+      - name: Learn from clocked devices and run the eight-state schedulers
+        run: |
+          python3 workspace/echo-limits/live.py
+          python3 workspace/echo-limits/expanded/test_expanded.py
+          python3 workspace/echo-limits/packed/test_packed.py
+          python3 workspace/echo-limits/rescan.py --rtl

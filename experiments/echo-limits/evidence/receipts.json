@@ -1,0 +1,91 @@
+{
+  "map": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 1.8622923330403864,
+    "time_kind": "build",
+    "signals": [],
+    "finished": "2026-12-13T11:35:23.898791+00:00",
+    "sha256": {
+      "result.json": "e2fc26cc9c9dedbc8ddaf3bcbd5d300abde7b1406e2ac77de0357b34d9f17811",
+      "ribbon/cells.v": "fb5e74a06413f2c85620b4b593435ac7103e748ca72294fd8c4234337c84ed2f",
+      "ribbon/map.log": "3d873e4bf329c907050c1dfb23115e252a4b3e4eed3d5dfa9760db034e3dd899",
+      "ribbon/map.json": "b7f431d3898d930706679bd2f8229de4f09ccecf0d91265f557a02773f251370",
+      "expanded/cells.v": "88a1b57d4adf4aa909f6bf94839f6ebada90a28835395a01c555c504be475237",
+      "expanded/map.log": "044921bee9ec11036d0d8c85bfbfcb3b3b1d41a8002d5a72eccb2cbea049793a",
+      "expanded/map.json": "c0d302e60251c233550b4cfd4e0649229f6c5ada807fb8475b84299c80519c10",
+      "packed/cells.v": "78c5854610b41cfe190671a6ce977dae0cf1c4a7343e175e5baa576f103aa89d",
+      "packed/map.log": "3d03ea31f17c93c99d574ae597990978aede98bb9710a172ae93dcca04c19c93",
+      "packed/map.json": "2f4ad07997b988596c44f7a63e84f225a3be17d9085f12a71de16b68ae212046",
+      "stdout.log": "7c682e553425ec701d18ee1dd777d0f577ecae713a994b743e752cc16a7cf6ea",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "e1c9538252e46bc0cf92c34cc6090913ebf579fa91c8574d60b82b37f69340ff"
+    },
+    "stdout.log": "{\"ribbon\": {\"top\": \"candidate\", \"area_um2\": 21691.0008, \"pdk\": \"e73adb4045731ddec21634146d536380057f6a26\", \"yosys\": \"Yosys 0.68+post (git sha1 c12172fbae8af5e20f6fb52e3d4e92d56ed587b6, Release, AppleClang clang++ 21.0.0.21000101)\", \"netlist_sha256\": \"b120040d8f02da8ff32fd5b5ce78eb8f129f156f645dcdc746efb4d5306e5919\", \"sources\": [\"cd7ce0e88219f282702e3da14ef1c90cc53bfb1a03126a86a70c699af32cf8a1\"], \"warnings\": []}, \"packed\": {\"top\": \"candidate\", \"area_um2\": 38758.7214, \"pdk\": \"e73adb4045731ddec21634146d536380057f6a26\", \"yosys\": \"Yosys 0.68+post (git sha1 c12172fbae8af5e20f6fb52e3d4e92d56ed587b6, Release, AppleClang clang++ 21.0.0.21000101)\", \"netlist_sha256\": \"9921e152055d64858732112551b221e0bcadc7428d6d3f9d03e825dbfe361a0a\", \"sources\": [\"4a51198d368cecca410831365162756a77de6be83c4458693da202eab47d5f1b\"], \"warnings\": []}, \"expanded\": {\"top\": \"candidate\", \"area_um2\": 99789.5052, \"pdk\": \"e73adb4045731ddec21634146d536380057f6a26\", \"yosys\": \"Yosys 0.68+post (git sha1 c12172fbae8af5e20f6fb52e3d4e92d56ed587b6, Release, AppleClang clang++ 21.0.0.21000101)\", \"netlist_sha256\": \"90ba08280a625cd1624ab96ae392b01fcfdc16a06ac59ed7222766bbb8b95351\", \"sources\": [\"f86eaae85290ff06ed7bbad03fc295e88f78a6baa6cdb7d3fdf0acf73255d193\"], \"warnings\": []}}\n",
+    "stderr.log": ""
+  },
+  "scan": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 9.71400750009343,
+    "time_kind": "software",
+    "signals": [],
+    "finished": "2026-12-13T11:35:33.617277+00:00",
+    "sha256": {
+      "result.json": "1855308ad2c050c1046fd2510cfa845d9d05c69593aa75f849d40656d99ab87b",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "92807c4a3143c784578b2ee8d3a24667e50654da8024ae6e3eb78e7c61148a5b"
+    },
+    "stdout.log": "",
+    "stderr.log": ""
+  },
+  "rtl": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 1.781671250006184,
+    "time_kind": "simulation",
+    "signals": [],
+    "finished": "2026-12-13T11:35:35.402440+00:00",
+    "sha256": {
+      "result.json": "9b48e655712555bae29a909f4818c907f794974e196e431517909cac35059b85",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "2b081e47c27e0893493e9174b0c5f10e746d3fc22bb6ea3a440cd1956a52a865"
+    },
+    "stdout.log": "",
+    "stderr.log": ""
+  },
+  "cells": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 71.03963741706684,
+    "time_kind": "simulation",
+    "signals": [],
+    "finished": "2026-12-13T11:36:46.447627+00:00",
+    "sha256": {
+      "result.json": "9b48e655712555bae29a909f4818c907f794974e196e431517909cac35059b85",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "ef1518d31741c3e302dec48bee95c939b03c8bbc70f23b5debe81da88c809fcf"
+    },
+    "stdout.log": "",
+    "stderr.log": ""
+  },
+  "audit": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 0.11903266608715057,
+    "time_kind": "software",
+    "signals": [],
+    "finished": "2026-12-13T11:36:46.578575+00:00",
+    "sha256": {
+      "result.json": "3420d70370b0b2b10653a00e33b933c874dd2a90dea11f0ec02f1751d17c051e",
+      "stdout.log": "05509c1219b767b133c471fa894473ffb99eebccd0c7703daba69b8ac2e6bebb",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "fafd126157384234bfdc8d7158b5cbae90bbcde240cc642226367d617deffe16"
+    },
+    "stdout.log": "{\"status\": \"pass\", \"cases\": 20, \"controls\": 3, \"outcomes\": {\"original\": {\"contradiction\": 16, \"rejected\": 3, \"miss\": 1}, \"extended\": {\"equivalent\": 7, \"contradiction\": 11, \"miss\": 1, \"rejected\": 1}, \"refined\": {\"equivalent\": 8, \"rejected\": 2, \"miss\": 1, \"contradiction\": 9}}, \"per_backend\": {\"packed\": {\"loads\": 30, \"ticks\": 120556, \"refused\": [\"control-ring\", \"control-wide\"], \"wire_errors\": [[\"memory-prefix\", 0]]}, \"expanded\": {\"loads\": 33, \"ticks\": 134261, \"refused\": [\"control-wide\"], \"wire_errors\": [[\"memory-prefix\", 0]]}}, \"area_um2\": {\"ribbon\": 21691.0008, \"expanded\": 99789.5052, \"packed\": 38758.7214}}\n",
+    "stderr.log": ""
+  }
+}

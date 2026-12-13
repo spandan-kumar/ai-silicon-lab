@@ -31,3 +31,19 @@ The date above reproduces an existing checkpoint. Refresh the claim-specific pri
 * `workspace/protocol-forge/portable.py` demonstrates a domain-specific trace exporter and offline rechecker. Port the mechanism, not the particular pin oracle, to other workloads.
 
 Run `python3 -m unittest discover -s tools -p 'test_*.py' -v` for supervisor, failure, restart, tamper, interruption and validator controls. Reused scripts and run receipts detect accidental corruption. No cryptographic trust is claimed against an actor able to rewrite source and evidence together.
+
+## Budgeting a black-box probe
+
+Use [ProbeMeter](probe_meter.py) around any resettable byte-wide simulator. Give discovery and validation separate meters and save both reports. Pass a list of byte values to the wrapper. The reset callback must return one byte per clock. Every call starts fresh.
+
+```python
+from probe_meter import ProbeMeter, BudgetExceeded
+capture = ProbeMeter(my_reset_callback, max_calls=1000, max_ticks=500000, allowed={0,2,4,6})
+try:
+    answer = capture([0,1,0,0])
+except BudgetExceeded:
+    outcome = "inconclusive"
+print(capture.report())
+```
+
+Budget is checked before invoking the target. Malformed replies consume budget. The digest starts with the NUL-terminated ASCII domain aisl.reset-probe.v1. Each valid capture appends the unsigned 64-bit big-endian length, stimulus and response. The length preserves reset boundaries. A digest detects drift when repeating observations. Save failing samples and replayable inputs separately. [Echo Limits](../experiments/echo-limits/STATUS.md) includes a live Verilog adapter and corruption controls.

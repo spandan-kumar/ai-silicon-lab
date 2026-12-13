@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "record_type": "experiment-run",
+  "agent": {
+    "model": {
+      "provider": "OpenAI",
+      "display_name": "GPT-6",
+      "canonical_id": null,
+      "identity_status": "alias-only"
+    },
+    "harness": {
+      "name": "Codex",
+      "version": null,
+      "environment": "desktop"
+    },
+    "reasoning": {
+      "effort": null,
+      "mode": null,
+      "context": null
+    },
+    "goal_sha256": "62e3c23e30034349fbd6decac52b5baca579f4229d23ac93a72b0deefaed1de0",
+    "instruction_hashes": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "55a0c86976b675178801e1169510eec0df6e9a2c8efcaaeebe05825833e33a20"
+      },
+      {
+        "path": "experiments/registry.json",
+        "sha256": "b62408386db5bf75577d55ac128888102172b7870b5e7e5db2527deb80c0fe0b"
+      },
+      {
+        "path": "experiments/echo-limits/experiment.json",
+        "sha256": "f19c6fbe17778d51c4bf0e42398bdd27603add100197c74cc3c5562b93258af4"
+      },
+      {
+        "path": "experiments/echo-limits/PLAN.md",
+        "sha256": "62e3c23e30034349fbd6decac52b5baca579f4229d23ac93a72b0deefaed1de0"
+      }
+    ],
+    "skills": [],
+    "subagents": [
+      {
+        "name": "ledger",
+        "parent": "root",
+        "role": "memory adversaries and independent controls",
+        "model": "inherited",
+        "tokens": null,
+        "cost": null,
+        "seconds": null
+      },
+      {
+        "name": "ribbon",
+        "parent": "root",
+        "role": "timing adversaries followed by two RTL and compiler designs",
+        "model": "inherited",
+        "tokens": null,
+        "cost": null,
+        "seconds": null
+      },
+      {
+        "name": "learner",
+        "parent": "root",
+        "role": "state inference, replay audit and regression controls",
+        "model": "inherited",
+        "tokens": null,
+        "cost": null,
+        "seconds": null
+      }
+    ],
+    "attribution_source": "Codex desktop family alias only. Individual timings, reasoning controls, exact model, token counts and costs unavailable. Public goal is the frozen PLAN. Parent built guard, integration, meter, workload, audit, replay and host."
+  },
+  "time": {
+    "agent_wall_seconds": null,
+    "human_seconds": null,
+    "build_seconds": null,
+    "simulation_seconds": null,
+    "synthesis_seconds": null,
+    "hardware_seconds": null,
+    "source": "unavailable",
+    "notes": "No individual agent or human timings exposed. Stage durations and tool execution times are retained by the campaign."
+  },
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "source": "unavailable",
+    "notes": "Per-attempt usage telemetry is not exposed to this session."
+  },
+  "cost": {
+    "amount": null,
+    "currency": null,
+    "rate_date": null,
+    "source": "unavailable",
+    "notes": "No billing telemetry or pinned price source is exposed."
+  },
+  "run_id": "limits-r1-result",
+  "experiment_id": "echo-limits",
+  "experiment_revision": 1,
+  "status": "pass",
+  "measurement_status": "mixed",
+  "execution": {
+    "candidate_commit": "c3d8ef4dce4f3eaa079466d7e4c7692e71b54be1",
+    "starting_point": "d5dd7aac876644e2879d4ce328e15066dca4d0ea",
+    "scope": "Twenty independent adversaries, pin-only learning, refinement, synthesis and replay.",
+    "lab_run_ids": [
+      "limits-r1"
+    ]
+  },
+  "result": {
+    "area_um2": {
+      "expanded": 99789.5052,
+      "packed": 38758.7214,
+      "ribbon": 21691.0008
+    },
+    "cases": 20,
+    "controls": 3,
+    "outcomes": {
+      "extended": {
+        "contradiction": 11,
+        "equivalent": 7,
+        "miss": 1,
+        "rejected": 1
+      },
+      "original": {
+        "contradiction": 16,
+        "miss": 1,
+        "rejected": 3
+      },
+      "refined": {
+        "contradiction": 9,
+        "equivalent": 8,
+        "miss": 1,
+        "rejected": 2
+      }
+    },
+    "per_backend": {
+      "expanded": {
+        "loads": 33,
+        "refused": [
+          "control-wide"
+        ],
+        "ticks": 134261,
+        "wire_errors": [
+          [
+            "memory-prefix",
+            0
+          ]
+        ]
+      },
+      "packed": {
+        "loads": 30,
+        "refused": [
+          "control-ring",
+          "control-wide"
+        ],
+        "ticks": 120556,
+        "wire_errors": [
+          [
+            "memory-prefix",
+            0
+          ]
+        ]
+      }
+    },
+    "status": "pass"
+  },
+  "evidence": [
+    {
+      "kind": "campaign-output",
+      "path": "experiments/echo-limits/evidence/audit.json.gz",
+      "sha256": "4199fb121c90abd697ea0f5d047ec95daa442147dc73d18768fea04545ece253",
+      "description": "Echo limits revision 1 audit.json.gz"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/echo-limits/evidence/cells.json.gz",
+      "sha256": "106a30ba9a6458506170f3389f6202a8987fdb1670b47cb7412a934906c47593",
+      "description": "Echo limits revision 1 cells.json.gz"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/echo-limits/evidence/identity.json",
+      "sha256": "b9d4bf6452b6846018a97e65106c46f4add499b284cab1bb4c5d54f57f9d175d",
+      "description": "Echo limits revision 1 identity.json"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/echo-limits/evidence/map.json.gz",
+      "sha256": "4301eaef48da036be693a5accf3816019eab4832cacd1208c64ff40613cfbfe8",
+      "description": "Echo limits revision 1 map.json.gz"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/echo-limits/evidence/receipts.json",
+      "sha256": "94c3c8a2642adf799f1b8070714d1de18751f73cd116927d8449178e7b7e7cd5",
+      "description": "Echo limits revision 1 receipts.json"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/echo-limits/evidence/rtl.json.gz",
+      "sha256": "106a30ba9a6458506170f3389f6202a8987fdb1670b47cb7412a934906c47593",
+      "description": "Echo limits revision 1 rtl.json.gz"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/echo-limits/evidence/scan.json.gz",
+      "sha256": "d91ea30117f2c6a1ebfaa0e42f0442b6d8e8ba7c4daec8859b41683aba1448c5",
+      "description": "Echo limits revision 1 scan.json.gz"
+    }
+  ]
+}

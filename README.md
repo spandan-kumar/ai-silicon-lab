@@ -12,6 +12,10 @@ The first experiment is a verified Doom-capable computer. The lab also now
 contains the specification and research plan for an AES-256-GCM accelerator;
 future experiments can use the same registry, evidence, and provenance model.
 
+## Echo Limits · finding a wrong answer before loading a chip
+
+[See the adversarial scorecard](experiments/echo-limits/STATUS.md). Two independent teams built twenty devices outside the original learner's assumptions. Recompute the results from the saved pin traces with `python3 workspace/echo-limits/verify.py`. With Icarus installed, run `python3 workspace/echo-limits/live.py` to learn directly from clocked Verilog.
+
 ## Protocol Forge · timed peripheral learning
 
 [Start with the measured checkpoint](experiments/protocol-forge/STATUS.md).
