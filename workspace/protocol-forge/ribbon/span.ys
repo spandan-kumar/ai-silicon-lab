@@ -1,0 +1,11 @@
+read_verilog -sv candidate.v
+proc
+opt_clean
+expose w:running w:active w:clear w:lo w:hi w:mask w:ribbon0 w:ribbon1
+read_verilog -sv span.v
+prep -top span_miter -flatten
+memory_map
+opt_clean
+check -assert
+# No assumed initial conditions. One arbitrary clock edge must satisfy the recurrence.
+sat -verify -seq 2 -prove-skip 1 -prove ok 1
