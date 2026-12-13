@@ -13,7 +13,7 @@ import arena
 from learner.learn import learn_pins
 
 
-def transfer(teacher,student,p,seed,student_sources=None):
+def transfer(teacher,student,p,seed,student_sources=None,transcript=None):
     digest=hashlib.sha256()
     queries=0
     clocks=0
@@ -28,6 +28,8 @@ def transfer(teacher,student,p,seed,student_sources=None):
                 dut.stdin.write(line)
                 dut.stdin.flush()
                 _,output=arena.decode(dut.stdout.readline(),len(samples))
+                if transcript is not None:
+                    transcript.append(dict(input=bytes(samples).hex(),output=output.hex()))
                 digest.update(bytes(samples)+output)
                 queries+=1
                 clocks+=len(output)

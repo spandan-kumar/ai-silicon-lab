@@ -91,7 +91,7 @@ def build(name,work,source=None):
     path = BASE/name
     compile_fn = runpy.run_path(str(path/'compile.py'))['commands']
     exe = Path(work)/'sim'
-    args = ['iverilog','-g2012','-s','tb','-o',str(exe),str(BASE/'tb.sv')]
+    args = ['iverilog','-DFUNCTIONAL','-DSIM','-g2012','-s','tb','-o',str(exe),str(BASE/'tb.sv')]
     args += [str(f) for f in (source or [path/'candidate.v'])]
     subprocess.run(args, check=True,timeout=60)
     return compile_fn,exe

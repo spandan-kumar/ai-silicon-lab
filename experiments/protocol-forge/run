@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/../.."
+dir=experiments/protocol-forge
+exec python3 tools/campaign.py "${1:-run}" --recipe "$dir/recipe.json" \
+  --record "$dir/records/attempt.json" --run-dir "runs/${2:-forge-r1}" --as-of 2026-12-13

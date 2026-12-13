@@ -1,0 +1,16 @@
+{
+ "schema_version":1,
+ "claim":"Two schedulers agree with independent pin oracles over the frozen corpus, and inferred profiles reproduce four specified transfers.",
+ "novelty_status":"unverified",
+ "reviewed_on":"2026-12-13",
+ "searches":[
+   {"query":"active learning Mealy machines conformance testing W method two states LearnLib observation table original paper Mealy machines black box","date":"2026-12-13"},
+   {"query":"site:xmos.com timed output ports xcore timer timed output port timestamp","date":"2026-12-13"},
+   {"query":"active automata learning mealy state identification distinguishing suffixes membership queries LearnLib Rivest Steffen TTT paper","date":"2026-12-13"}],
+ "sources":[
+   {"url":"https://proceedings.mlr.press/v21/aarts12a/aarts12a.pdf","title":"Aarts et al., active learning and model-based testing, section 3","verified_fact":"Black-box systems can be queried to infer Mealy machine models.","limitation":"Does not establish our pulse-width model or placement results."},
+   {"url":"https://www.xmos.com/documentation/XM-015254-AN/pdf/AN03001_v1.0.0.pdf","title":"XMOS AN03001 v1.0.0 timed outputs","verified_fact":"Port counters can schedule output changes.","limitation":"No cycle or area comparison with this learned interval-union workload."},
+   {"url":"https://ksuenaga.github.io/papers/paper/Active_Learning_of_Symbolic_Mealy_Automata.pdf","title":"Active Learning of Symbolic Mealy Automata, section 2","verified_fact":"A predicate alphabet can use interval guards.","limitation":"Prior art for symbolic learning, no priority claim for the triple probes."},
+   {"url":"https://tinytapeout.com/competitions/jane-street-tt-protocol-emulator/","title":"Tiny Tapeout competition criteria","verified_fact":"Requires general reprogrammability, software, examples and a clean physical run.","limitation":"No numeric ranking function and no physical evidence for Echo."}],
+ "decision":{"action":"continue","rationale":"Established components motivate a testable combination of a bounded learner, pulse scheduler and independent cross-architecture replay. No exhaustive literature or unpublished-entry search. No claim of priority."}
+}
