@@ -12,6 +12,16 @@ The first experiment is a verified Doom-capable computer. The lab also now
 contains the specification and research plan for an AES-256-GCM accelerator;
 future experiments can use the same registry, evidence, and provenance model.
 
+## Protocol Forge · timed peripheral learning
+
+[Start with the measured checkpoint](experiments/protocol-forge/STATUS.md).
+Two agents designed different programmable schedulers and wrote tests for
+each other. A third inferred a state machine from raw pin observations.
+A reducer isolated a missed deadline in a baseline program. The
+[reusable lab tools](tools/CAMPAIGNS.md) run, resume and audit experiments.
+Check the retained traces without EDA tools with
+`python3 workspace/protocol-forge/portable.py`.
+
 ## Experiment 002: AES-256-GCM
 
 The accelerator implementation and ongoing chip-design research live on
@@ -36,7 +46,7 @@ world-first research goal; no improved record-setting AES circuit is claimed.
 Start with:
 
 ```sh
-./lab/status
+./tools/doctor
 ```
 
 Fresh autonomous coding sessions should read [`AGENTS.md`](AGENTS.md) first.

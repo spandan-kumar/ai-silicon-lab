@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "record_type": "experiment-run",
+  "agent": {
+    "model": {
+      "provider": "OpenAI",
+      "display_name": "GPT-6",
+      "canonical_id": null,
+      "identity_status": "alias-only"
+    },
+    "harness": {
+      "name": "Codex",
+      "version": null,
+      "environment": "desktop"
+    },
+    "reasoning": {
+      "effort": null,
+      "mode": null,
+      "context": null
+    },
+    "goal_sha256": "345582ce5eaeed5ca47a090dfdf89dd1cd3f03cb168e690e6156074b94cd7aef",
+    "instruction_hashes": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "55a0c86976b675178801e1169510eec0df6e9a2c8efcaaeebe05825833e33a20"
+      },
+      {
+        "path": "experiments/registry.json",
+        "sha256": "f2c575877418c83005735ed56a3fde517a79fe75b57bfaf57b5a180d0f90dfd6"
+      },
+      {
+        "path": "experiments/protocol-forge/experiment.json",
+        "sha256": "499cb28b6dd0cfdc4122fef9b03a0a757b63fd8c63322124e7851c6d27706c25"
+      },
+      {
+        "path": "experiments/protocol-forge/PLAN.md",
+        "sha256": "345582ce5eaeed5ca47a090dfdf89dd1cd3f03cb168e690e6156074b94cd7aef"
+      }
+    ],
+    "skills": [],
+    "subagents": [
+      {
+        "name": "ledger",
+        "parent": "root",
+        "role": "history scheduler and Ribbon attacks",
+        "model": "inherited",
+        "tokens": null,
+        "cost": null,
+        "seconds": null
+      },
+      {
+        "name": "ribbon",
+        "parent": "root",
+        "role": "future bitmap and Ledger attacks",
+        "model": "inherited",
+        "tokens": null,
+        "cost": null,
+        "seconds": null
+      },
+      {
+        "name": "learner",
+        "parent": "root",
+        "role": "pin-only model inference and pathological cases",
+        "model": "inherited",
+        "tokens": null,
+        "cost": null,
+        "seconds": null
+      }
+    ],
+    "attribution_source": "Codex desktop family alias only. Exact model, individual times, reasoning controls, token counts and costs unavailable. Public goal is the frozen PLAN. Parent built arena, control, specimen, audit and Echo integration."
+  },
+  "time": {
+    "agent_wall_seconds": null,
+    "human_seconds": null,
+    "build_seconds": null,
+    "simulation_seconds": null,
+    "synthesis_seconds": null,
+    "hardware_seconds": null,
+    "source": "unavailable",
+    "notes": "No individual agent or human timings exposed. Stage durations and tool execution times are retained by the campaign."
+  },
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "source": "unavailable",
+    "notes": "Per-attempt usage telemetry is not exposed to this session."
+  },
+  "cost": {
+    "amount": null,
+    "currency": null,
+    "rate_date": null,
+    "source": "unavailable",
+    "notes": "No billing telemetry or pinned price source is exposed."
+  },
+  "run_id": "forge-r1-attempt",
+  "experiment_id": "protocol-forge",
+  "experiment_revision": 1,
+  "status": "draft",
+  "measurement_status": "unavailable",
+  "execution": {
+    "candidate_commit": "eefdd0b00e46108020b193b38a7216a61a7a0636",
+    "starting_point": "69e0cdac94d40351038b1fcbb62439dae6d24120",
+    "scope": "Two independent RTL challengers, pin-only training and regression."
+  },
+  "result": {},
+  "evidence": []
+}

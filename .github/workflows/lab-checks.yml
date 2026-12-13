@@ -28,3 +28,25 @@ jobs:
         run: python3 -m unittest discover -s workspace/verification -p 'test_*.py' -v
       - name: Validate registry and saved provenance
         run: ./tools/experiment --json check
+      - name: Recompute the Protocol Forge checkpoint and test corruption controls
+        run: |
+          ./tools/experiment validate-run experiments/protocol-forge/records/result.json --verify-evidence
+          python3 workspace/protocol-forge/portable.py
+          python3 -m unittest discover -s workspace/protocol-forge -p test_audit.py
+          python3 -m unittest discover -s workspace/protocol-forge/learner -p test_learn.py
+  wire-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Rebuild candidates and test the pins
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+          cd workspace/protocol-forge
+          python3 arena.py ledger ribbon --seed 20261213 --count 36
+          python3 teach.py specimen ribbon
+          python3 ledger/peer_check.py
+          python3 ribbon/peer.py

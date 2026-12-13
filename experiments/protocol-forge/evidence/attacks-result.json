@@ -1,0 +1,108 @@
+[
+  {
+    "cwd": "ledger",
+    "command": [
+      "verilator",
+      "--lint-only",
+      "-Wall",
+      "candidate.v"
+    ],
+    "exit_code": 0,
+    "seconds": 0.08881341596134007,
+    "stdout_sha256": "f74fa3488250b1dd3cac18b90a7f540f85468959485e281cea44ecbc2cd3bf02"
+  },
+  {
+    "cwd": "ribbon",
+    "command": [
+      "verilator",
+      "--lint-only",
+      "-Wall",
+      "candidate.v"
+    ],
+    "exit_code": 0,
+    "seconds": 0.04515491588972509,
+    "stdout_sha256": "207eeff1b7b06410be290bd42839e0935e49ca40dfe81f19c029b3a830bb150b"
+  },
+  {
+    "cwd": "ribbon",
+    "command": [
+      "yosys",
+      "span.ys"
+    ],
+    "exit_code": 0,
+    "seconds": 0.17230070801451802,
+    "stdout_sha256": "977fa8222f43f963ca63f8b9d1ee9e511ad8a63b082e54eb913b9c1dfb65ff09"
+  },
+  {
+    "cwd": "ledger",
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "interval_check.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.2725060838274658,
+    "stdout_sha256": "bc28d8c89075bbbe747052c046b6dcbfe1d8208f67942c705f0f6302ac347eaa"
+  },
+  {
+    "cwd": "ledger",
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "peer_check.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.3197248338256031,
+    "stdout_sha256": "9ddad72ded9c959889547334a34b6baf38ae512f05cdb4e7a68b8eaecf326aba"
+  },
+  {
+    "cwd": "ribbon",
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "peer.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.41835520789027214,
+    "stdout_sha256": "e946fe10f0f82e5819909b01f6980b7bda81017a450d38e94a2c16ae1fe69671"
+  },
+  {
+    "cwd": "ribbon",
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "sweep.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.7942842920310795,
+    "stdout_sha256": "0019f8ff0ee261631853b3519ae4b54084d7c92b8dc29bbcaebc12063ace94b0"
+  },
+  {
+    "cwd": "learner",
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "-m",
+      "unittest",
+      "-v"
+    ],
+    "exit_code": 0,
+    "seconds": 1.8554891250096262,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "cwd": "learner",
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "stress.py"
+    ],
+    "exit_code": 0,
+    "seconds": 5.679869374958798,
+    "stdout_sha256": "a0b456561df5b8c983097d9415fa180e4dfcb104a7a5491ea09571a6b433d9b3"
+  },
+  {
+    "cwd": "learner",
+    "command": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "stress.py"
+    ],
+    "exit_code": 0,
+    "seconds": 5.777303375070915,
+    "stdout_sha256": "a0b456561df5b8c983097d9415fa180e4dfcb104a7a5491ea09571a6b433d9b3"
+  }
+]

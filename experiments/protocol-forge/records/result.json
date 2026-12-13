@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "record_type": "experiment-run",
+  "agent": {
+    "model": {
+      "provider": "OpenAI",
+      "display_name": "GPT-6",
+      "canonical_id": null,
+      "identity_status": "alias-only"
+    },
+    "harness": {
+      "name": "Codex",
+      "version": null,
+      "environment": "desktop"
+    },
+    "reasoning": {
+      "effort": null,
+      "mode": null,
+      "context": null
+    },
+    "goal_sha256": "345582ce5eaeed5ca47a090dfdf89dd1cd3f03cb168e690e6156074b94cd7aef",
+    "instruction_hashes": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "55a0c86976b675178801e1169510eec0df6e9a2c8efcaaeebe05825833e33a20"
+      },
+      {
+        "path": "experiments/registry.json",
+        "sha256": "f2c575877418c83005735ed56a3fde517a79fe75b57bfaf57b5a180d0f90dfd6"
+      },
+      {
+        "path": "experiments/protocol-forge/experiment.json",
+        "sha256": "499cb28b6dd0cfdc4122fef9b03a0a757b63fd8c63322124e7851c6d27706c25"
+      },
+      {
+        "path": "experiments/protocol-forge/PLAN.md",
+        "sha256": "345582ce5eaeed5ca47a090dfdf89dd1cd3f03cb168e690e6156074b94cd7aef"
+      }
+    ],
+    "skills": [],
+    "subagents": [
+      {
+        "name": "ledger",
+        "parent": "root",
+        "role": "history scheduler and Ribbon attacks",
+        "model": "inherited",
+        "tokens": null,
+        "cost": null,
+        "seconds": null
+      },
+      {
+        "name": "ribbon",
+        "parent": "root",
+        "role": "future bitmap and Ledger attacks",
+        "model": "inherited",
+        "tokens": null,
+        "cost": null,
+        "seconds": null
+      },
+      {
+        "name": "learner",
+        "parent": "root",
+        "role": "pin-only model inference and pathological cases",
+        "model": "inherited",
+        "tokens": null,
+        "cost": null,
+        "seconds": null
+      }
+    ],
+    "attribution_source": "Codex desktop family alias only. Exact model, individual times, reasoning controls, token counts and costs unavailable. Public goal is the frozen PLAN. Parent built arena, control, specimen, audit and Echo integration."
+  },
+  "time": {
+    "agent_wall_seconds": null,
+    "human_seconds": null,
+    "build_seconds": null,
+    "simulation_seconds": 19.20056820800528,
+    "synthesis_seconds": 0.800982290878892,
+    "hardware_seconds": null,
+    "source": "mixed",
+    "notes": "Measured supervisor stage wall time. Synthesis includes setup and I/O. Simulation includes RTL compilation, host and comparisons. Peer checks and final audit timed separately in receipts. Agent, human and hardware time unavailable."
+  },
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "source": "unavailable",
+    "notes": "Per-attempt usage telemetry is not exposed to this session."
+  },
+  "cost": {
+    "amount": null,
+    "currency": null,
+    "rate_date": null,
+    "source": "unavailable",
+    "notes": "No billing telemetry or pinned price source is exposed."
+  },
+  "run_id": "forge-r1-result",
+  "experiment_id": "protocol-forge",
+  "experiment_revision": 1,
+  "status": "pass",
+  "measurement_status": "mixed",
+  "execution": {
+    "candidate_commit": "eefdd0b00e46108020b193b38a7216a61a7a0636",
+    "starting_point": "69e0cdac94d40351038b1fcbb62439dae6d24120",
+    "scope": "Two independent RTL challengers, pin-only training and regression.",
+    "lab_run_ids": [
+      "forge-r1"
+    ]
+  },
+  "result": {
+    "status": "pass",
+    "cases": 48,
+    "samples_per_design_per_backend": 184157,
+    "pulses_per_design_per_backend": 4488,
+    "area_um2": {
+      "ledger": 30865.7412,
+      "ribbon": 21691.0008
+    },
+    "trace_digest": "be8b5322072ea980697c1ca48c76a968c06e2b906196667445d9830104e44afe"
+  },
+  "evidence": [
+    {
+      "kind": "campaign-output",
+      "path": "experiments/protocol-forge/evidence/attacks-result.json",
+      "sha256": "8b2fe4df5d35ce709c3d6d51d41645c2a96f5044046136d8507eda0c3b1d6e4b",
+      "description": "Protocol Forge revision 1 attacks-result.json"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/protocol-forge/evidence/audit-result.json",
+      "sha256": "84a3b05ff90e211f50fc93b62fa271fd080959bd8e27da8e53369cdfbeeb0c98",
+      "description": "Protocol Forge revision 1 audit-result.json"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/protocol-forge/evidence/cells-pins.jsonl.gz",
+      "sha256": "2e7fa3d49c6eee881612a03016190eaa2ba740aab9c4214b7e1f0959278b359b",
+      "description": "Protocol Forge revision 1 cells-pins.jsonl.gz"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/protocol-forge/evidence/identity.json",
+      "sha256": "23bd24f78b65ddc832632524736f9e3a20cd5c6f7ed031ec97600912c3816974",
+      "description": "Protocol Forge revision 1 identity.json"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/protocol-forge/evidence/map-result.json",
+      "sha256": "f8ba845f9c73ca9a027502b74167dc5944e173ff7683f8d640188681d52e8f2c",
+      "description": "Protocol Forge revision 1 map-result.json"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/protocol-forge/evidence/receipts.json",
+      "sha256": "7a33a748c37b48f52f7d6bcaa5ce7ea01a8d54133f57c57722eca323cbce6007",
+      "description": "Protocol Forge revision 1 receipts.json"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/protocol-forge/evidence/rtl-pins.jsonl.gz",
+      "sha256": "ecbccd442cd63cc8fa8ea437babf7755dbaf2ea595448eb06d156ee20535c3a3",
+      "description": "Protocol Forge revision 1 rtl-pins.jsonl.gz"
+    },
+    {
+      "kind": "campaign-output",
+      "path": "experiments/protocol-forge/evidence/train-result.json",
+      "sha256": "60b240261204a22e261ec8a67d4d310dd434225f2fd927aa166c3bc7adb1f5e9",
+      "description": "Protocol Forge revision 1 train-result.json"
+    }
+  ]
+}

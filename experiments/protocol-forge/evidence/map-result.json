@@ -1,0 +1,28 @@
+{
+  "maps": {
+    "ledger": {
+      "top": "candidate",
+      "area_um2": 30865.7412,
+      "pdk": "e73adb4045731ddec21634146d536380057f6a26",
+      "yosys": "Yosys 0.68+post (git sha1 c12172fbae8af5e20f6fb52e3d4e92d56ed587b6, Release, AppleClang clang++ 21.0.0.21000101)",
+      "netlist_sha256": "6e2e372beeb6481ab5515a17d93b1ebc9c63457e4d7ae215abbfbcad2fe2d85a",
+      "sources": [
+        "f41c35dd2abeb74f6bee3ed11ae762afea2b3c895b1787162f93cdba59a91423"
+      ],
+      "warnings": []
+    },
+    "ribbon": {
+      "top": "candidate",
+      "area_um2": 21691.0008,
+      "pdk": "e73adb4045731ddec21634146d536380057f6a26",
+      "yosys": "Yosys 0.68+post (git sha1 c12172fbae8af5e20f6fb52e3d4e92d56ed587b6, Release, AppleClang clang++ 21.0.0.21000101)",
+      "netlist_sha256": "b120040d8f02da8ff32fd5b5ce78eb8f129f156f645dcdc746efb4d5306e5919",
+      "sources": [
+        "cd7ce0e88219f282702e3da14ef1c90cc53bfb1a03126a86a70c699af32cf8a1"
+      ],
+      "warnings": []
+    }
+  },
+  "icarus": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]"
+}

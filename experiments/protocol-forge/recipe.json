@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "campaign_id": "forge-r1",
+  "experiment_id": "protocol-forge",
+  "experiment_revision": 1,
+  "claim": "Two schedulers agree with independent pin oracles over the frozen corpus, and inferred profiles reproduce four specified transfers.",
+  "prior_art": "experiments/protocol-forge/prior.json",
+  "prior_art_max_age_days": 14,
+  "inputs": [
+    {
+      "path": "workspace/protocol-forge/arena.py",
+      "sha256": "8dd74d91bb43840acf03fea9fd9f45d7345dbda6b6eac6ff53ab0ef1c14ad4eb"
+    },
+    {
+      "path": "workspace/protocol-forge/attacks/ledger.py",
+      "sha256": "b778d06c9e19785421559e8c4e13c62b8ad7d25125cde9939626709175c2292f"
+    },
+    {
+      "path": "workspace/protocol-forge/attacks/ribbon.py",
+      "sha256": "98e85b120a09b2715b499fe2d94efeab2ba724508cc82eb64a94af1f535f2228"
+    },
+    {
+      "path": "workspace/protocol-forge/audit.py",
+      "sha256": "1c2cac16b86c37371598621d0961891fc0670d1cfa353352de9268637c99a5d1"
+    },
+    {
+      "path": "workspace/protocol-forge/checks.py",
+      "sha256": "e8bd0dc4d46ac8d7d28962264e547a577b901a434273e1263c02d8e75d7068f8"
+    },
+    {
+      "path": "workspace/protocol-forge/export.py",
+      "sha256": "226ac49108481efc08de3e040c46b48980ffc9ee4a9ed893a691ce3ad517543f"
+    },
+    {
+      "path": "workspace/protocol-forge/learner/README.md",
+      "sha256": "6bd721c65a629841b451f4660767ea654d0a96bde4046f9126af8e120b1b2586"
+    },
+    {
+      "path": "workspace/protocol-forge/learner/challenges.py",
+      "sha256": "bc65ad389ac2d8478ba4f6d5a606fdfd93a40fffacc0153871fb537d6940fada"
+    },
+    {
+      "path": "workspace/protocol-forge/learner/learn.py",
+      "sha256": "0209dc675c1f0763d327109ab7703325bd1928643e7f624a4dc42e9ded4e8126"
+    },
+    {
+      "path": "workspace/protocol-forge/learner/stress.py",
+      "sha256": "036d68eac702e929ba5d30ad8b9986307ef443c7827934466a6dbb56a5a38c57"
+    },
+    {
+      "path": "workspace/protocol-forge/learner/test_learn.py",
+      "sha256": "623b6a2d8b3a2c6474dde2763ff938140a3d7f84e81e4fb9964bb6ca3794291a"
+    },
+    {
+      "path": "workspace/protocol-forge/ledger/README.md",
+      "sha256": "0b3583376a8db9c0fe5944ae0cc013280fd517f0b4f4eae8b4ebe8da0f330386"
+    },
+    {
+      "path": "workspace/protocol-forge/ledger/candidate.v",
+      "sha256": "f41c35dd2abeb74f6bee3ed11ae762afea2b3c895b1787162f93cdba59a91423"
+    },
+    {
+      "path": "workspace/protocol-forge/ledger/compile.py",
+      "sha256": "05e1622cac5c73738eb6599e422aeca4a3ea796fa1a2694b19e409f3adb2e11f"
+    },
+    {
+      "path": "workspace/protocol-forge/ledger/interval.v",
+      "sha256": "2bfb575d2d5e84cad332c6c3026f699019d7ded8a15b41c5c5486f3949c10f86"
+    },
+    {
+      "path": "workspace/protocol-forge/ledger/interval_check.py",
+      "sha256": "c985b2f27053b6611b561ffceceb44814b90211a8952649141cd02e6884d170d"
+    },
+    {
+      "path": "workspace/protocol-forge/ledger/peer_check.py",
+      "sha256": "c5e19d264c05e7b478af3fe08a7158d932a672686f68dbe9b4ce00d7a734033c"
+    },
+    {
+      "path": "workspace/protocol-forge/ribbon/README.md",
+      "sha256": "35459193b82c6ead3ac49dcc7ebc2ff629959ce4c37746be3dd3f34a8eb7cc27"
+    },
+    {
+      "path": "workspace/protocol-forge/ribbon/candidate.v",
+      "sha256": "cd7ce0e88219f282702e3da14ef1c90cc53bfb1a03126a86a70c699af32cf8a1"
+    },
+    {
+      "path": "workspace/protocol-forge/ribbon/compile.py",
+      "sha256": "a3328b1b0535b9dc41cd81c24622e22ce9993009d82568447f71887fb2723b87"
+    },
+    {
+      "path": "workspace/protocol-forge/ribbon/peer.py",
+      "sha256": "35cb89593d00c6fd2209061ba2d83a1ef36fa0c4754567bdc6fbb2358d602b0f"
+    },
+    {
+      "path": "workspace/protocol-forge/ribbon/span.v",
+      "sha256": "b32baa3a00531041e39589cf09bf82ccb1eb1f87402ce61829ab4d281f37a87e"
+    },
+    {
+      "path": "workspace/protocol-forge/ribbon/span.ys",
+      "sha256": "3516a28725dab79052a8712c8805c07aad1041d90de1ece3e2cb7651fdb4e9fd"
+    },
+    {
+      "path": "workspace/protocol-forge/ribbon/sweep.py",
+      "sha256": "6929074a177adce97dcc68ac6aa4ab24864da2cbb3e154dc170685d7bbcae340"
+    },
+    {
+      "path": "workspace/protocol-forge/specimen/candidate.v",
+      "sha256": "36469cc401e017fdb6078514859ad96e954258944dc59c08177afffd6fe70b41"
+    },
+    {
+      "path": "workspace/protocol-forge/specimen/compile.py",
+      "sha256": "818aee92af930bbf774a304273ce9f41de6f74cd3461569f0a95073c4d07493c"
+    },
+    {
+      "path": "workspace/protocol-forge/study.py",
+      "sha256": "a625311e900790d507ccf34351068e6117066d9f41a4c9eb87198665c55edfcf"
+    },
+    {
+      "path": "workspace/protocol-forge/tb.sv",
+      "sha256": "effea3498fa41e6ca046f7583f716e27e62d9939331f98d25478ffb5222e6ecc"
+    },
+    {
+      "path": "workspace/protocol-forge/teach.py",
+      "sha256": "6ed2d820a9628a3e8aafe616b6d213ee3839cdc2d46e2583d53cce3755fba52e"
+    },
+    {
+      "path": "workspace/protocol-forge/zero/LICENSE-MIT",
+      "sha256": "7c1bdbd9d730502d26f6c2c7e2e84011edddd563ef57abcfc8d367670e5316e6"
+    },
+    {
+      "path": "workspace/protocol-forge/zero/compile.py",
+      "sha256": "d70646a175d378bf147669d01f6811b39434775045d34ec0a4bbb1e405290e69"
+    },
+    {
+      "path": "workspace/protocol-forge/zero/engine.v",
+      "sha256": "ad45e1c50299733bc01b0c740a8574966192aa319bcbe058f92fc5ec4c1ff660"
+    },
+    {
+      "path": "workspace/protocol-forge/zero/fifo.v",
+      "sha256": "d36ba45f092a6cd310523cf86229a8391b22485fa9b88b917afa31e304743a79"
+    },
+    {
+      "path": "workspace/protocol-forge/zero/project.v",
+      "sha256": "d7801f17932bc65dcb846f7cec9ff6da9b1b8f3d9c07fa50b26db06091d07620"
+    },
+    {
+      "path": "workspace/protocol-forge/zero/wrapper.v",
+      "sha256": "055f2ee31b9ef26916f0d9d1832e1f25b462cad0e1ceda04f1536a950af8ef29"
+    },
+    {
+      "path": "experiments/protocol-forge/PLAN.md",
+      "sha256": "345582ce5eaeed5ca47a090dfdf89dd1cd3f03cb168e690e6156074b94cd7aef"
+    },
+    {
+      "path": "experiments/protocol-forge/experiment.json",
+      "sha256": "499cb28b6dd0cfdc4122fef9b03a0a757b63fd8c63322124e7851c6d27706c25"
+    },
+    {
+      "path": "tools/experiment_registry.py",
+      "sha256": "e17375c285aaa1583505807e2ce29128829d308b199657b68158fddafca73b0e"
+    },
+    {
+      "path": "tools/ihp_map.py",
+      "sha256": "1162606ab255503fbbafa8fb80c0a7c9063c58beff787dd5834cb5025a05757b"
+    },
+    {
+      "path": "tools/shrink_trace.py",
+      "sha256": "a1794adb490f855585829d0f6b4529ef4081c359393174ab4f5827223941068b"
+    }
+  ],
+  "stages": [
+    {
+      "id": "map",
+      "role": "build",
+      "time_kind": "build",
+      "argv": [
+        "python3",
+        "-B",
+        "workspace/protocol-forge/study.py",
+        "map",
+        "{run}",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "result.json"
+        },
+        {
+          "path": "ribbon/cells.v"
+        },
+        {
+          "path": "ribbon/map.log"
+        },
+        {
+          "path": "ribbon/map.json"
+        },
+        {
+          "path": "ledger/cells.v"
+        },
+        {
+          "path": "ledger/map.log"
+        },
+        {
+          "path": "ledger/map.json"
+        }
+      ]
+    },
+    {
+      "id": "rtl",
+      "role": "scan",
+      "time_kind": "simulation",
+      "argv": [
+        "python3",
+        "-B",
+        "workspace/protocol-forge/study.py",
+        "rtl",
+        "{run}",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "result.json"
+        },
+        {
+          "path": "pins.jsonl"
+        }
+      ]
+    },
+    {
+      "id": "cells",
+      "role": "replay",
+      "time_kind": "simulation",
+      "argv": [
+        "python3",
+        "-B",
+        "workspace/protocol-forge/study.py",
+        "cells",
+        "{run}",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "result.json"
+        },
+        {
+          "path": "pins.jsonl"
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "role": "scan",
+      "time_kind": "simulation",
+      "argv": [
+        "python3",
+        "-B",
+        "workspace/protocol-forge/study.py",
+        "train",
+        "{run}",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "result.json"
+        }
+      ]
+    },
+    {
+      "id": "attacks",
+      "role": "replay",
+      "time_kind": "software",
+      "argv": [
+        "python3",
+        "-B",
+        "workspace/protocol-forge/checks.py",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "result.json"
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "role": "audit",
+      "time_kind": "software",
+      "argv": [
+        "python3",
+        "-B",
+        "workspace/protocol-forge/audit.py",
+        "{run}",
+        "{stage}"
+      ],
+      "outputs": [
+        {
+          "path": "result.json",
+          "equals": {
+            "status": "pass",
+            "cases": 48
+          }
+        }
+      ]
+    }
+  ]
+}

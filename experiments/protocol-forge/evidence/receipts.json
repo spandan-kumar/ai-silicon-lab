@@ -1,0 +1,94 @@
+{
+  "rtl": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 2.644722416996956,
+    "time_kind": "simulation",
+    "signals": [],
+    "finished": "2026-12-13T11:06:13.611413+00:00",
+    "sha256": {
+      "result.json": "a2d96706d21e2eda9ec4bffec75d790442e13c36fe24a232b2c5fbaa63260373",
+      "pins.jsonl": "5f5bb378bf3e6bfc675171b87771acec392152f06717cc9f7d03cf0a6b7432b8",
+      "stdout.log": "a1c1ed8866c1faa86d17ef7b0fef944b5c3e243943199606c3e2ab3e47fbd6d3",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "378a80794be6cfffc5d0339142d0a4299c22ae9ba3752013458a5ae16b87414e"
+    }
+  },
+  "cells": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 14.092173291137442,
+    "time_kind": "simulation",
+    "signals": [],
+    "finished": "2026-12-13T11:06:27.707461+00:00",
+    "sha256": {
+      "result.json": "2116b609f5d089c2ead3ff6c58befbe72a311ee768528b727f6f094cc318c4fb",
+      "pins.jsonl": "f4bafb3cea850cd2c458003113dcdb03735e0a504e45f444043dc6aabcff9cc5",
+      "stdout.log": "a1c1ed8866c1faa86d17ef7b0fef944b5c3e243943199606c3e2ab3e47fbd6d3",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "d77265122beb75b3566de8bd48a5777a601fe1cb5d7ab820b6edd3add0c8efb8"
+    }
+  },
+  "map": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 0.800982290878892,
+    "time_kind": "build",
+    "signals": [],
+    "finished": "2026-12-13T11:06:10.963210+00:00",
+    "sha256": {
+      "result.json": "f8ba845f9c73ca9a027502b74167dc5944e173ff7683f8d640188681d52e8f2c",
+      "ribbon/cells.v": "fb5e74a06413f2c85620b4b593435ac7103e748ca72294fd8c4234337c84ed2f",
+      "ribbon/map.log": "3b25aeee6ac95ac97bfd03fc775f70068919ab2e06d29741064b794a42c851a7",
+      "ribbon/map.json": "b7f431d3898d930706679bd2f8229de4f09ccecf0d91265f557a02773f251370",
+      "ledger/cells.v": "65fc381ee545bfa5483199e3edd81c6ec27632a8409c4eeb4bb0b60f45ca94fc",
+      "ledger/map.log": "83edd43711fcc1f735eb70ecbf5f52c6422221290caa555bfa1d97a46ec819f6",
+      "ledger/map.json": "3c752cfbdf398bc6678c99c9ee892ebb17df7b5556eb698f12b0ece275d97d27",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "a9078a83a6f3ae27d82986e9063f5b43d6a70389b1c9b879d28ef59b690dfd82"
+    }
+  },
+  "train": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 2.4636724998708814,
+    "time_kind": "simulation",
+    "signals": [],
+    "finished": "2026-12-13T11:06:30.181087+00:00",
+    "sha256": {
+      "result.json": "60b240261204a22e261ec8a67d4d310dd434225f2fd927aa166c3bc7adb1f5e9",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "1b4b44976b3b2dac93b02ed0101b5b135a47d606e86a29cc0a4fe6f5df48fd49"
+    }
+  },
+  "attacks": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 15.453019333072007,
+    "time_kind": "software",
+    "signals": [],
+    "finished": "2026-12-13T11:06:45.637345+00:00",
+    "sha256": {
+      "result.json": "8b2fe4df5d35ce709c3d6d51d41645c2a96f5044046136d8507eda0c3b1d6e4b",
+      "stdout.log": "75bc7dcd6d905d0ff04f3355f0269f057b802a2924a33d05b8be72e96de7e469",
+      "stderr.log": "d9809625348dde1df5aa63b17cd0c432428d4a37a04ac5671382ce5cc0790bea",
+      "launch.json": "9aba58f2ac96c28e3f3ede92113bedbb6e748ec8ce69e3ddcd96ffb843441823"
+    }
+  },
+  "audit": {
+    "status": "pass",
+    "exit_code": 0,
+    "wall_seconds": 0.16067949985153973,
+    "time_kind": "software",
+    "signals": [],
+    "finished": "2026-12-13T11:06:45.806082+00:00",
+    "sha256": {
+      "result.json": "84a3b05ff90e211f50fc93b62fa271fd080959bd8e27da8e53369cdfbeeb0c98",
+      "stdout.log": "5eef8acea7e9fba089615f05bb0e86d2565d31f80202ffb9e6ced65697f92635",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "launch.json": "5d05c25c3d70837de91d0412f20ea1db30e4da613a2ca78df75fd38c66a0573d"
+    }
+  }
+}
