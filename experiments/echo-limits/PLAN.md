@@ -1,0 +1,11 @@
+# Echo limits · revision 1
+
+Can a learner tell when a device lies outside Echo's assumptions? Keep the earlier experiment, its tests, and the Echo hardware at b31ac99 frozen. All new work under workspace/echo-limits. No analog, hardware frequency, universal conformance or priority claim. Python 3.9+, stdlib, digital pin traces.
+
+## Red teams
+
+Each of memory and timing supplies devices.py with cases() yielding (name, probe, witness), unique ASCII slug name, deterministic reset-per-call probe(list of 0 or 1 per tick) returning bytes of equal length on pins (0,2,4,6), witness a nonempty list of (width, gap_after) pairs, integers with 1<=width<=63 and gap>=2. The harness starts each word with 12 low ticks and appends 66 low ticks after the last gap. Each witness must demonstrate an actual wrong pin prediction after learn_pins returns a table OR a baseline training rejection. Add a variety of real failure mechanisms including at least one hard evasive case. Devices must be causal, reusable, unknown to the learner. No peeking at its code for the new experiment, no attacks on tooling. Frozen v1 can be inspected. Include one simulation-only Verilog model per team for one such case. Supply module adversary(input clk, input rst_n, input pin, output [7:0] pins), filename adversary.v and constant RTL_CASE equal to the corresponding name. Synchronous active-low reset for 6 clocks, observe pins after each rising edge, F is first low sampled clock. No dependencies on other team files. Save test commands and scope. Do not commit or edit outside your folder.
+
+## Learning
+
+A host sees a resettable probe. Infer general deterministic settled-symbol Mealy machines over widths 1..63 with up to eight observable states and no shared cut assumptions. No knowledge of teachers or witnesses. Validate independently with isolated words, variable gaps and collisions. Refuse to emit Echo commands on failed validation or nonrepresentable tables, distinguish finite evidence from equivalence. Preserve missing detections, costs, minimized counterexamples, and paired positive controls. Never use the evaluation witness as a discovery query. Compare original learner and a bounded diagnostic suite before any witness is opened. Root handles commits and evidence. Test hidden-state exploration, falsification, replay, and corruption controls. Retain previous runs.

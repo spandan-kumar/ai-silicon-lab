@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "experiment_id": "echo-limits",
+  "revision": 1,
+  "title": "Finding the limits of pin-only protocol inference",
+  "status": "in-progress",
+  "domain": "protocol-inference",
+  "objective": "Measure silent acceptance and the limits of extended state inference on unseen pulse devices.",
+  "scope": {
+    "baseline": "tt-loom b31ac99",
+    "timing": "discrete clocks"
+  },
+  "design_space": {
+    "open": true
+  },
+  "workloads": [
+    {
+      "id": "memory",
+      "role": "red-team",
+      "source": "workspace/echo-limits/memory/devices.py"
+    },
+    {
+      "id": "timing",
+      "role": "red-team",
+      "source": "workspace/echo-limits/timing/devices.py"
+    }
+  ],
+  "correctness": {
+    "oracle": "independent pins, held-out witnesses, state product where available"
+  },
+  "metrics": [
+    {
+      "id": "silent-acceptance"
+    },
+    {
+      "id": "probe-cost"
+    },
+    {
+      "id": "recovered-states"
+    }
+  ],
+  "gates": [
+    {
+      "id": "baseline"
+    },
+    {
+      "id": "validation"
+    },
+    {
+      "id": "replay"
+    }
+  ],
+  "phases": [
+    {
+      "id": "challenge"
+    },
+    {
+      "id": "inference"
+    },
+    {
+      "id": "audit"
+    }
+  ],
+  "provenance_requirements": [
+    "agent attribution",
+    "input and output hashes",
+    "null unknown telemetry"
+  ],
+  "research": [
+    {
+      "title": "Active learning and model-based testing",
+      "url": "https://proceedings.mlr.press/v21/aarts12a/aarts12a.pdf",
+      "fact": "Black-box query learning for Mealy machines"
+    }
+  ]
+}

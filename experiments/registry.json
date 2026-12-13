@@ -23,6 +23,13 @@
       "path": "protocol-forge/experiment.json",
       "status": "in-progress",
       "kind": "programmable-protocol-asic"
+    },
+    {
+      "experiment_id": "echo-limits",
+      "title": "Finding the limits of pin-only protocol inference",
+      "path": "echo-limits/experiment.json",
+      "status": "in-progress",
+      "kind": "protocol-inference"
     }
   ]
 }
